@@ -18,7 +18,7 @@ Use this workflow to ingest post-upload performance metrics from your published 
 
 ## Analysis & Quality Gates
 
-### 1. Hook Gate (0-3 seconds)
+### 1. Hook Gate (0-4 seconds)
 *   **Target:** View Rate (Stayed to Watch) $\ge$ 70% (Swipe-away rate $\le$ 30%).
 *   **Evaluation:**
     *   If Swipe-away is $\le$ 30%: The Hook-Ahead flash + harvesting hook succeeded. Retain this hook template/style for future episodes in this series.
@@ -28,10 +28,10 @@ Use this workflow to ingest post-upload performance metrics from your published 
 ### 2. Retention Spine Gate (3s to end)
 *   **Target:** Average View Duration (AVD) $\ge$ 70%.
 *   **Evaluation:** Map the retention drop-offs to the 5-Beat story spine:
-    *   **Drop-off at 0-3s:** Sourcing hook pacing was too slow. Recommend speeding up harvesting cuts to under 0.8s.
-    *   **Drop-off at 3-10s:** The transition to the kitchen felt like a scenic drag. Instruct future scripts to merge the transition and early prep into the same cuts.
-    *   **Drop-off at 10-20s (Obstacle/Pattern Interrupt):** The mid-video obstacle was weak, or the 15-20s comment overlay was too invasive. Recommend smaller text overlays or higher-impact interrupts (e.g., spice spill, sudden thunder).
-    *   **Drop-off at 20-35s (Cooking Climax):** Pacing lacked visual contrast or the ASMR sounds weren't satisfying. Recommend louder sizzling, color-change transformations, or steam reveals.
+    *   **Drop-off at 0-4s:** Sourcing hook pacing was too slow. Recommend speeding up harvesting cuts to under 0.8s.
+    *   **Drop-off at 4-12s:** The transition to the kitchen felt like a scenic drag. Instruct future scripts to merge the transition and early prep into the same cuts.
+    *   **Drop-off at 12-25s (Obstacle/Pattern Interrupt):** The mid-video obstacle was weak, or the 18-22s comment overlay was too invasive. Recommend smaller text overlays or higher-impact interrupts (e.g., spice spill, sudden thunder).
+    *   **Drop-off at 25-45s (Cooking Climax):** Pacing lacked visual contrast or the ASMR sounds weren't satisfying. Recommend louder sizzling, color-change transformations, or steam reveals.
     *   **Drop-off at Plating/Serving:** The loop-back device was too abrupt, or the video felt "finished" too early, triggering a swipe-away. Adjust the Action-Loop in future episodes.
 
 ### 3. Engagement & Comment Gate
@@ -71,7 +71,7 @@ Your output response must contain exactly two execution blocks. Do not add intro
 
 ### BLOCK 1: ANALYTICS PERFORMANCE & OPTIMIZATION REPORT
 *   **Episode Performance Summary:** [Short recap of views, watch rate, and AVD against channel benchmarks]
-*   **Hook Gate Evaluation:** [Detailed analysis of the 0-3s segment, swipe-away rate, and frame-1 effectiveness]
+*   **Hook Gate Evaluation:** [Detailed analysis of the 0-4s segment, swipe-away rate, and frame-1 effectiveness]
 *   **Retention Spine Diagnostics:** [Beat-by-beat drop-off analysis. Identify exactly where viewers left and why]
 *   **Foley & ASMR Feedback:** [Audience response to scene-locked sounds and the minimal Hindi VO if used]
 *   **Engagement Audit:** [Comment count, responses to visual overlays, and how to improve the next comment trigger]

@@ -2,7 +2,7 @@
 
 This repository contains a prompt-driven workflow for creating cozy, Ghibli-inspired Indian vegetarian YouTube Shorts. It is designed as a repeatable content engine: choose the next unused food concept from a JSON state file, generate a character-led trend analysis package, then expand it into a complete portrait video production brief.
 
-The workflow is optimized for YouTube posting, with `Stayed to watch >80%` used as an internal creative target. This is not a guaranteed platform outcome; it is a production standard for sharpening first-frame clarity, first motion, story curiosity, pacing, payoff, and replay loop while using one of three fixed Shorts lengths: 35, 42, or 50 seconds.
+The workflow is optimized for YouTube posting, with `Stayed to watch >80%` used as an internal creative target. This is not a guaranteed platform outcome; it is a production standard for sharpening first-frame clarity, first motion, story curiosity, pacing, payoff, and replay loop while using one of four fixed Shorts lengths: 40, 45, 50, or 60 seconds.
 
 ## Repository Structure
 
@@ -112,12 +112,12 @@ That workflow creates a complete Shorts production package:
 - Attached character reference image usage for consistent character identity.
 - Story template rationale and character archetype rationale.
 - Three first-hook candidates and one best hook choice.
-- 35, 42, or 50 second story-first scene structure.
+- 40, 45, 50, or 60 second story-first scene structure.
 - Independent AI video generator prompts with exact part timestamps.
 - Character continuity sheet.
 - Retention handoff with frame-1 image, first motion, visible sound source, overlay, 3-second reason-to-stay, swipe-away risk, first-frame fix, and loop-back device.
 - 5-beat story spine and retention beat map every 5-7 seconds.
-- Mid-video re-hook between 18-25 seconds.
+- Mid-video re-hook between 28-35 seconds.
 - Title/frame/overlay alignment check.
 - Visual comment trigger built into the ending.
 - Environmental gathering sequence before cooking.
@@ -187,7 +187,7 @@ Recommended history entry shape:
   "character_archetype": "Grandmother",
   "best_hook_type": "weather/problem hook",
   "frame_1_score": 9,
-  "recommended_length_seconds": 42
+  "recommended_length_seconds": 45
 }
 ```
 
@@ -199,7 +199,7 @@ After upload, append one entry to `post_upload_analytics`:
   "episode": 2,
   "combination_used": "2+C+Y+S9+C7",
   "upload_title": "Rainy Night Dal Tadka on Chulha",
-  "video_length_seconds": 42,
+  "video_length_seconds": 45,
   "first_hook_type": "weather/problem hook",
   "story_template": "Damp Chulha Challenge",
   "character_archetype": "Village Cook",
@@ -223,8 +223,8 @@ All generated content should follow these constraints:
 
 - Indian vegetarian food only.
 - Portrait 9:16 format.
-- 35, 42, or 50 seconds total. Do not generate 28-second, 30-second, 40-second, or other durations.
-- Four or five self-contained parts, with timing adjusted to the selected 35s, 42s, or 50s length.
+- 40, 45, 50, or 60 seconds total. Do not generate 28-second, 30-second, 35-second, or other durations.
+- Four or five self-contained parts, with timing adjusted to the selected 40s, 45s, 50s, or 60s length.
 - Ghibli-inspired, soft painted, non-photoreal visual style.
 - Every generated still and video prompt must explicitly preserve high contrast, vibrant Indian colors, painterly textures, volumetric light, stylized characters, and appetizing food texture.
 - A story-fit charismatic lead character or character pair selected for the episode, such as a grandmother, mother-child pair, elderly couple, young woman, husband-wife pair, siblings, village cook, or another emotionally strong Indian vegetarian food lead.
@@ -245,12 +245,12 @@ All generated content should follow these constraints:
 - Every story must compare three first-hook candidates before production: character action hook, food texture hook, and weather/problem hook.
 - The best hook must be chosen before writing the final video asset bundle, with a clear swipe-away risk and first-frame fix.
 - Every story must include a `frame_1_score` from 1-10. Scores below 8 must be rejected and revised before production.
-- Every story must choose `recommended_length_seconds` as exactly 35, 42, or 50, with a clear reason and a cut plan if pacing feels slow.
-- Every story must include one pattern interrupt between 12-18 seconds, such as a lid jump, papad break, lamp flicker, spice tin spill, steam reveal, rolling ingredient, or sudden weather action.
+- Every story must choose `recommended_length_seconds` as exactly 40, 45, 50, or 60, with a clear reason and a cut plan if pacing feels slow.
+- Every story must include one pattern interrupt between 15-20 seconds, such as a lid jump, papad break, lamp flicker, spice tin spill, steam reveal, rolling ingredient, or sudden weather action.
 - Every story must end with a visual comment choice, not only a pinned comment, such as papad vs achar, ghee or no ghee, clay handi vs iron kadhai, or soft rice vs grainy rice.
 - Every story must include AI artifact guardrails: no changing character face, no extra hands, no melting utensils, no food morphing into unrelated objects, no text artifacts, and no mouth movement.
 - Every Short needs a fresh retention beat every 5-7 seconds.
-- Every Short must follow the 5-beat spine: 0-3s hook/problem, 3-10s lead character reaction and collection start, 10-20s obstacle/playful task with 12-18s pattern interrupt, 20-35s cooking transformation with a mid-video re-hook, and a final serving payoff, visual comment trigger, and loop-back within the selected 35s, 42s, or 50s duration.
+- Every Short must follow the 5-beat spine: 0-4s hook/problem, 4-12s lead character reaction and collection start, 12-25s obstacle/playful task with 15-20s pattern interrupt, 25-45s cooking transformation with a mid-video re-hook between 28-35s, and a final serving payoff, visual comment trigger, and loop-back within the selected 40s, 45s, 50s, or 60s duration.
 - The title, first frame, and first overlay must promise the same dish, mood, and story problem.
 - No spoken audio of any kind: no narration, voiceover, dialogue, whispering, verbal calls, crowd chatter, market chatter, radio voices, lyrics, chanting, singing with words, TTS, lip-sync, mouth-moving speech, or generated speech artifacts.
 - Every sound must be tied to a visible object or action.

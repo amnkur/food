@@ -1,13 +1,13 @@
 {
   "series_metadata": {
     "current_active_series": "Monsoon Comforts",
-    "current_episode_index": 3,
+    "current_episode_index": 4,
     "total_episodes_in_series": 5
   },
   "matrix_variables": {
     "core_vegetarian_dishes": [
       {"id": 1, "name": "Masala Khichdi", "status": "active"},
-      {"id": 2, "name": "Dal Tadka", "status": "available"},
+      {"id": 2, "name": "Dal Tadka", "status": "active"},
       {"id": 3, "name": "Aloo Chokha", "status": "available"},
       {"id": 4, "name": "Crispy Papad", "status": "available"},
       {"id": 5, "name": "Paneer Lifafa Paratha", "status": "available"},
@@ -80,25 +80,42 @@
       {"id": 72, "name": "Fresh Moongfali Boil (pulling peanut bushes from soil)", "status": "available"},
       {"id": 73, "name": "Makhana Kheer (collecting thorny foxnut pods from pond)", "status": "available"},
       {"id": 74, "name": "Ganne Ka Ras (cutting thick sugarcane stalks with machete)", "status": "available"},
-      {"id": 75, "name": "Ber (Jujube) Candy (shaking thorny ber tree)", "status": "available"}
+      {"id": 75, "name": "Ber (Jujube) Candy (shaking thorny ber tree)", "status": "available"},
+      {"id": 75, "name": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai", "status": "available"}
     ],
     "weather_mood_layers": [
       {"id": "A", "type": "Heavy Monsoon Rain", "status": "available"},
       {"id": "B", "type": "Golden Rural Sunrise", "status": "available"},
-      {"id": "C", "type": "Rainy Midnight Storm", "status": "available"},
-      {"id": "D", "type": "Foggy Winter Morning", "status": "available"}
+      {"id": "C", "type": "Rainy Midnight Storm", "status": "active"},
+      {"id": "D", "type": "Foggy Winter Morning", "status": "available"},
+      {"id": "E", "type": "Misty Mountain Drizzle", "status": "available"},
+      {"id": "F", "type": "Dusty Summer Afternoon Sesta", "status": "available"},
+      {"id": "G", "type": "Cozy Autumn Twilight", "status": "available"},
+      {"id": "H", "type": "Winter Hearth Night", "status": "available"},
+      {"id": "I", "type": "Overcast Pre-Rain Breeze", "status": "available"},
+      {"id": "J", "type": "Warm Spring Morning", "status": "available"}
     ],
     "traditional_utensil_accents": [
       {"id": "X", "tool": "Traditional Clay Handi", "status": "available"},
       {"id": "Y", "tool": "Heavy Black Iron Kadhai", "status": "available"},
       {"id": "Z", "tool": "Vintage Brass Tadka Pan", "status": "available"},
-      {"id": "W", "tool": "Rustic Carved Wooden Ladle", "status": "available"}
+      {"id": "W", "tool": "Rustic Carved Wooden Ladle", "status": "available"},
+      {"id": "U", "tool": "Traditional Stone Sil-Batta (Grinding Slab)", "status": "available"},
+      {"id": "V", "tool": "Vintage Brass Masala Dani (Spice Box)", "status": "available"},
+      {"id": "T", "tool": "Hand-carved Wooden Mathani (Buttermilk Churner)", "status": "available"},
+      {"id": "S", "tool": "Cast Iron Roti Tawa (Flat Griddle)", "status": "available"},
+      {"id": "R", "tool": "Stone Khal-Dasta (Mortar and Pestle)", "status": "available"},
+      {"id": "P", "tool": "Hand-woven Bamboo Winnowing Basket (Supa)", "status": "available"},
+      {"id": "N1", "tool": "Lalten (Kerosene Lantern)", "status": "active"},
+      {"id": "N2", "tool": "Vintage Transistor Radio", "status": "available"},
+      {"id": "N3", "tool": "Hand-woven Palm Leaf Fan (Pankha)", "status": "available"},
+      {"id": "N4", "tool": "Clay Surahi (Water Pot)", "status": "available"}
     ],
     "story_templates": [
       {"id": "S1", "name": "Storm Outside, Warmth Inside", "status": "available"},
       {"id": "S2", "name": "Grandmother's Secret Fix", "status": "available"},
       {"id": "S3", "name": "Ingredient Almost Lost", "status": "available"},
-      {"id": "S4", "name": "Power Cut Cooking", "status": "available"},
+      {"id": "S4", "name": "Power Cut Cooking", "status": "active"},
       {"id": "S5", "name": "Festival Prep Rush", "status": "available"},
       {"id": "S6", "name": "Unexpected Guest Plate", "status": "available"},
       {"id": "S7", "name": "Childhood Memory Recreated", "status": "available"},
@@ -108,7 +125,8 @@
       {"id": "S11", "name": "Race Against Rain (Harvesting hook)", "status": "available"},
       {"id": "S12", "name": "The Stubborn Root Challenge", "status": "available"},
       {"id": "S13", "name": "Secret Backyard Treasure Hunt", "status": "available"},
-      {"id": "S14", "name": "Morning Dew Plucking Rush", "status": "available"}
+      {"id": "S14", "name": "Morning Dew Plucking Rush", "status": "available"},
+      {"id": "S15", "name": "Evening Snacks", "status": "available"}
     ],
     "character_archetypes": [
       {"id": "C1", "name": "Grandmother", "status": "available"},
@@ -116,9 +134,14 @@
       {"id": "C3", "name": "Elderly Couple", "status": "available"},
       {"id": "C4", "name": "Young Woman", "status": "available"},
       {"id": "C5", "name": "Husband-Wife Pair", "status": "available"},
-      {"id": "C6", "name": "Siblings", "status": "available"},
+      {"id": "C6", "name": "Siblings", "status": "active"},
       {"id": "C7", "name": "Village Cook", "status": "available"},
-      {"id": "C8", "name": "Neighbor Auntie", "status": "available"}
+      {"id": "C8", "name": "Neighbor Auntie", "status": "available"},
+      {"id": "C9", "name": "Father-Daughter Pair", "status": "available"},
+      {"id": "C11", "name": "Child and Pet Companion", "status": "available"},
+      {"id": "C12", "name": "Traveling Tapri Wallah (Street Tea Seller)", "status": "available"},
+      {"id": "C13", "name": "Young Man", "status": "available"},
+      {"id": "C14", "name": "Forest Hermit / Sadhu Cook", "status": "available"}
     ]
   },
   "history_log": [
@@ -139,6 +162,20 @@
       "dish": "Palak pyaaj pakoda",
       "weather": "Foggy Winter Morning",
       "utensil": "Heavy Black Iron Kadhai"
+    },
+    {
+      "timestamp": "2026-06-20T19:57:00Z",
+      "series_name": "Monsoon Comforts",
+      "episode": 3,
+      "combination_used": "2+C+N1+S4+C6",
+      "dish": "Dal Tadka",
+      "weather": "Rainy Midnight Storm",
+      "utensil": "Lalten (Kerosene Lantern)",
+      "story_template": "Power Cut Cooking",
+      "character_archetype": "Siblings",
+      "best_hook_type": "Character Action Hook",
+      "frame_1_score": 9,
+      "recommended_length_seconds": 45
     }
   ],
   "post_upload_analytics": []
