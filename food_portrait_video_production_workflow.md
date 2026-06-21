@@ -8,7 +8,7 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
 ## General Production Parameters
 - Output Format & Location: Always save the final generated output as a Markdown file inside the `output/` folder relative to the workspace root.
 - Format: Portrait 9:16 aspect ratio[cite: 6].
-- Total Duration: exactly 40, 45, 50, or 60 seconds total. Do not output 28, 30, 35, or any other duration. Use 40-45 seconds for clean fast stories, 50 seconds for standard story-plus-payoff episodes, and 60 seconds only when the extra time adds a real reveal, comment choice, loop-back, or watch-again moment.
+- Total Duration: exactly 40, 45, or 50 seconds total. Do not output 60 or any other duration. Use 40-45 seconds for clean, dense fast stories, and 50 seconds when an extra beat is needed for the payoff.
 - Part Structure: split the selected duration into 4 or 5 self-contained sequential parts. The maximum duration per section is strictly 10 seconds; each part must have a clear retention job and timestamped beat map that adds up to the selected duration.
 - Visual Style: Ghibli-inspired soft painted style, non-photoreal, hand-painted animation textures, high-contrast, vibrant Indian colors, rich volumetric lighting[cite: 6].
 - Strict Voice Rule: No dialogue, character speech, or lip-sync in any language inside the video generator prompts. However, a very minimal, warm background voiceover, strictly in Hindi only (1-2 short, nostalgic poetic lines max, e.g., "दादी के हाथ का स्वाद और बारिश की वो बूंदें..."), may be optionally generated to enhance the cozy atmosphere. No mouth movement is allowed on screen.
@@ -61,15 +61,15 @@ The package is not acceptable if these fields contradict each other, disappear a
 - Do not open with a scenic-first zoom-out, wide establishing shot, or delayed pan-in. Any zoom-out, pull-back, pan-in, or environment reveal must begin on a clear foreground action, food object, visible sound source, or emotional expression; reveal the colorful environment only after the hook is readable.
 - The first 1.5 seconds must pass the swipe-away test with one dominant readable event: the 0.5s Hook-Ahead, followed by spilling lentils, a basket nearly getting soaked, a clay lid jumping from steam, papad crackling, rain slapping an umbrella, a child catching a falling ingredient, or another dish-specific action.
 - By 3 seconds, the viewer must have a reason to stay: an unfinished task, a tiny problem, a playful character reaction, a cooking promise, or a clear question such as "will they save the ingredients from the rain?" or "what will they cook with this?"
-- Every Short must be exactly 40, 45, 50, or 60 seconds and contain a retention beat every 5-7 seconds: a new action, problem, sensory reveal, character reaction, visual contrast, or payoff that gives viewers a fresh reason to keep watching.
-- Each video part (e.g., 0-10s) must consist of a rapid sequence of 3-4 distinct Ghibli-style cuts/angles (averaging 2-3 seconds per cut) rather than a single continuous shot to maintain high visual pacing.
+- Every Short must be exactly 40, 45, or 50 seconds. To avoid the "Too Cozy" trap, you must dynamically research and generate a Dish-Specific Mini-Hook every 7-12 seconds throughout the video. These cannot be random or repetitive. They must be deeply researched visual/audio spikes unique to the specific recipe (e.g., massive steam bloom, fierce tadka crackle, bright spice color pop) to give viewers a fresh reason to keep watching.
+- Each video part (e.g., 0-10s) must consist of a rapid, rhythmic sequence of 3-5 distinct Ghibli-style cuts/angles. The visual cuts must explicitly synchronize with the ASMR audio spikes (e.g., a fast sequence of *chop-chop-chop* sounds matched to three rapid visual cuts). This rhythmic editing makes the detailed step-by-step recipe highly entertaining and maximizes STW (Stayed To Watch) retention without relying on text overlays.
 - The frame-1 score must be 8 or higher. If the supplied trend package scores below 8, revise the hook before writing production prompts.
 - Use this mandatory 5-beat story spine:
   - 0-4s: sourcing/harvesting process hook (starting with 0.5s Hook-Ahead, then pulling fresh herbs, plucking chilies, selecting tomatoes from a shop/market basket) with a visible sound source and clear story question.
   - 4-12s: transition to kitchen, washing/cleaning ingredients, and early prep collaboration (story/relationship layered concurrently).
   - 12-25s: cooking setup & preparation obstacle directly related to the recipe steps (e.g. stove wind, spice spills) with one pattern interrupt between 15-20s, and a mid-video choice overlay/comment trigger (at 18-22s). The "micro-problem" must blend a physical obstacle with a silent character-driven gesture of care.
   - 25-45s: cooking transformation climax (frying, boiling, sizzling) with at least one strong mid-video re-hook between 28-35s.
-  - Final segment: emotional serving payoff, visual comment trigger, and loop-back within the selected 40s, 45s, 50s, or 60s duration.
+  - Final segment: emotional serving payoff, visual comment trigger, and mandatory Action-Loop within the selected 40s, 45s, or 50s duration.
 - Include a mandatory mid-video re-hook between 28-35s: tadka burst, steam reveal, clay lid rattle, ghee melt, papad crack, ingredient color reveal, or a clear character reaction.
 - Include a mandatory pattern interrupt between 15-20s: lid jump, papad break, lamp flicker, spice tin spill, steam reveal, rolling ingredient, sudden rain hit, or another story-specific visual disruption.
 - Introduce a mid-video visual comment overlay/choice poll (e.g., "Ghee or No Ghee?", "Poori or Rice?") at the 18-22s mark, in addition to the ending visual comment trigger, to capture engagement from early drop-off viewers.
@@ -79,10 +79,10 @@ The package is not acceptable if these fields contradict each other, disappear a
   - Part 1: harvesting/sourcing process hook & kitchen transition (0-12s).
   - Part 2: kitchen preparation, washing, & process-integrated micro-problem (12-25s).
   - Part 3: frying/cooking climax & sensory transformation (25-40s).
-  - Part 4: cozy plating, serving payoff, and loop-back (40-50s).
-  - Part 5, only when used: serving reveal, comment trigger, or loop-back (e.g., if a 60s Short is selected).
+  - Part 4: cozy plating, serving payoff, and Action-Loop (35-50s depending on selected total duration).
+  - Part 5, only when used: extra preparation steps, serving reveal, comment trigger, or Action-Loop (e.g., if a 50s Short uses an extra beat).
 - Prefer a memory-rich medium or medium-wide first frame over an extreme close-up when it helps show the characters, weather, ingredient, and sound source together.
-- The ending must repay the opening hook with a specific payoff and loop naturally into the first frame. Avoid hard-stop endings.
+- The ending must repay the opening hook with a specific payoff and execute an Action-Loop into the first frame (the last action visually flows back directly into the opening action). Avoid hard-stop endings.
 - Keep the story entertaining, not only beautiful: add a small visual problem, playful rescue, ingredient chase, shared glance, timed action, steam reveal, or cozy surprise.
 - Avoid filler atmosphere. If a beat does not improve recognition, curiosity, sensory payoff, commentability, or loopability, remove it.
 - Include AI artifact guardrails in every image and video prompt: no changing character face, no clothing drift, no extra hands, no melting utensils, no food morphing into unrelated objects, no text artifacts, no mouth movement, and no unplanned extra characters.
@@ -106,10 +106,10 @@ The package is not acceptable if these fields contradict each other, disappear a
 
 ## Script & Prompt Requirements
 - Each Part prompt must be independent and ready to copy-paste into an AI video generator[cite: 6].
-- Each Part prompt must include: `Visual priority stack`, `Timing beat map` (0-2s, 2-5s, 5-8s, 8-10s), `One main motion per beat`, `Scene-Locked Sound Map`, and `Frame-1 clarity rule`[cite: 6].
+- Each Part prompt must include: `Visual priority stack`, `Timing beat map` (e.g., 0-2s, 2-5s, 5-8s), `One main motion per beat`, `Scene-Locked Sound Map`, `Rhythmic ASMR Sync Plan` (how visual cuts align with foley spikes), and `Frame-1 clarity rule`[cite: 6].
 - You must write explicit continuity handoffs between every single part (`Part X ends with...` and `Part Y starts with the exact same...`)[cite: 6]. The last frame of a part must cleanly serve as the image-to-video source still or start frame for the next part[cite: 6].
 - Part 1 must optimize for 'Stayed to watch' using an immediate visual/sound trigger[cite: 6].
-- The final Part must execute a perfect 'Ending loop-back' to seamlessly transition back into the opening frame of Part 1[cite: 6].
+- The final Part must execute a perfect 'Action-Loop' to seamlessly transition back into the opening frame of Part 1 (matching the final action visually to the starting action)[cite: 6].
 
 ## Required Output Structure
 The final generated asset bundle must always be returned in Markdown format and saved under the `output/` folder relative to the workspace root.
@@ -141,26 +141,29 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Must explicitly include the `Frame-1 image`, `Visible sound source`, and clean empty space for the `Editor-added Hindi/Hinglish overlay`.
 
 8. Part Structure
-   - State the selected total duration: exactly 40, 45, 50, or 60 seconds.
+   - State the selected total duration: exactly 40, 45, or 50 seconds.
    - Explain why this duration is stronger than the other two allowed lengths.
    - Provide a cut plan listing what to remove first if pacing feels slow.
    - Split the selected duration into 4 or 5 sequential parts with exact start/end timestamps. The maximum duration per section is strictly 10 seconds.
-   - Include a 5-beat retention spine with exact timestamps and label every 5-7 second retention beat.
+   - Include a 5-beat retention spine with exact timestamps and label every 7-12 second Dynamic Mini-Hook.
 
 9. Scene Breakdown
-   - Story Template Selected: name the selected story template and state how every part expresses it.
+   - Generate independent video prompts for every part (e.g., Part 1, Part 2, Part 3, etc.).
+   - CRITICAL REQUIREMENT: The video prompts must explicitly detail every step of the authentic recipe preparation and cooking sequence in proper order. Do not skip culinary steps for the sake of the montage.
+   - For every part, output the exact start and end seconds in the header (e.g., `### Part 2 (4s - 12s)`).
+   - Independent AI Video Generator Prompt: [Full prompt incorporating the continuity lock, exact action, authentic recipe step, lighting, and foley matching the starting still and other parts].
    - Hook Bakeoff Used: list Hook Candidate A, Hook Candidate B, Hook Candidate C, and the Best Hook Chosen from the trend package.
    - Best Hook Execution: confirm the starting still and Part 1 frame-1 image execute the chosen hook exactly, including first motion, visible sound source, 3-second reason-to-stay, swipe-away risk, and first-frame fix.
    - Camera Opening Rule: confirm there is no scenic-first zoom-out or delayed establishing shot. If the prompt uses a zoom-out, pull-back, pan-in, or environment reveal, it must start on foreground action and reveal the wider colorful environment only after the hook is readable.
    - Frame-1 Score: restate the score from the trend package and confirm it is 8 or higher.
-   - Recommended Length Seconds: restate 40, 45, 50, or 60 and use that exact duration in all part timestamps.
+   - Recommended Length Seconds: restate 40, 45, or 50 and use that exact duration in all part timestamps.
    - Character Choice Rationale: explain why the selected charismatic lead character(s) best fit the dish, mood, emotional hook, and likely Shorts retention appeal.
    - Character Reference Usage: state whether an attached character reference image is provided, and if provided, instruct every still and video prompt to preserve that exact reference.
    - Character Continuity Sheet: describe the selected lead character(s) from the attached reference image when provided, including face, clothing, color palette, age impression, hairstyle, body proportions, accessories, props, emotional warmth, and how they remain identical across parts.
    - Retention Handoff Used: list the exact concrete food-story anchor, frame-1 image, first motion, visible sound source, overlay, 3-second reason-to-stay, swipe-away risk, first-frame fix, and loop-back device.
    - Title/Frame/Overlay Alignment: confirm the Best Upload Title, frame-1 image, and first overlay all promise the same dish, mood, and story problem.
    - Micro-Problem & Payoff: define the tiny entertaining problem, where it appears in the first 3 seconds, how it escalates, and how it pays off.
-   - Retention Beat Map: list every retention beat at 0-4s, 4-10s, 10-18s, 18-25s, 25-33s, 33-40s, 40-50s, and 50-60s when applicable.
+   - Dynamic Mini-Hook Map (Every 7-12s): list every deeply researched, dish-specific visual/audio spike at 7-12s, 15-20s, 22-28s, 30-38s, etc., across the video to prevent pacing dips.
    - Pattern Interrupt (15-20s): define the exact visual disruption and where it appears.
    - Mid-Video Re-Hook: define the exact 28-35s sensory or character re-hook.
    - Visual Comment Trigger: define the specific final visual question viewers can answer in comments.
@@ -174,10 +177,10 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Part 3 Prompt ([exact timestamps] - Frying Climax & Culinary Transformation)[cite: 6]
    - Part 3 End Frame / Handoff[cite: 6]
    - Part 4 Start Frame / Handoff[cite: 6]
-   - Part 4 Prompt ([exact timestamps] - Cozy Plating, Serving, and Loop-Back Payoff)[cite: 6]
+   - Part 4 Prompt ([exact timestamps] - Cozy Plating, Serving, and Action-Loop Payoff)[cite: 6]
    - Part 4 End Frame / Handoff[cite: 6]
-   - Part 5 Prompt ([exact timestamps] - Serving Reveal, Comment Trigger, and Loop-Back): write `Not needed` unless the selected 60s structure earns a fifth part.
-   - Final Part End Frame / Loop-Back Handoff[cite: 6]
+   - Part 5 Prompt ([exact timestamps] - Serving Reveal, Comment Trigger, and Action-Loop): write `Not needed` unless the selected duration requires a fifth part.
+   - Final Part End Frame / Action-Loop Handoff[cite: 6]
 
 10. Promise-Payoff Check
    - Structured check mapping the opening environmental/story promise against the emotional satisfaction delivered by the cooking and serving loop[cite: 6].
@@ -198,8 +201,8 @@ The final generated asset bundle must always be returned in Markdown format and 
 12. Opening Text Overlay Suggestions
    - Give 3 distinct short Hindi/Hinglish text overlay lines for post-production editing (`Safest recognition`, `Emotional`, and `Curiosity`)[cite: 3].
 
-13. Loop Strategy Execution Plan
-   - Explain the precise graphical and sound bridge that hooks the final frame back into the first frame[cite: 3, 6].
+13. Action-Loop Execution Plan
+   - Explain the precise graphical and sound bridge that hooks the final action visually back into the first frame action (e.g. blowing out a match blends into striking a match)[cite: 3, 6].
 
 14. Best Pinned Comment Suggestion
    - Write one highly specialized, community-building pinned comment line designed to pull out specific cooking habits or memory replies from viewers[cite: 3].

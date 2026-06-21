@@ -7,15 +7,15 @@
   "matrix_variables": {
     "core_vegetarian_dishes": [
       {"id": 1, "name": "Masala Khichdi", "status": "active"},
-      {"id": 2, "name": "Dal Tadka", "status": "active"},
+      {"id": 2, "name": "Dal Tadka", "status": "available"},
       {"id": 3, "name": "Aloo Chokha", "status": "available"},
       {"id": 4, "name": "Crispy Papad", "status": "available"},
       {"id": 5, "name": "Paneer Lifafa Paratha", "status": "available"},
       {"id": 6, "name": "Kulhad Filter Coffee", "status": "available"},
       {"id": 7, "name": "Teekha Bread Pakora", "status": "available"},
-      {"id": 8, "name": "Palak pyaaj pakoda", "status": "active"},
+      {"id": 8, "name": "Palak pyaaj pakoda", "status": "available"},
       {"id": 9, "name": "Sizzling Jeera Rice", "status": "available"},
-      {"id": 10, "name": "Matar Paneer with poori and rice", "status": "available"},
+      {"id": 10, "name": "Matar Paneer with poori and rice", "status": "active"},
       {"id": 11, "name": "Smoky Baingan Bharta (farm picking)", "status": "available"},
       {"id": 12, "name": "Fresh Sarson Ka Saag (harvesting leaves)", "status": "available"},
       {"id": 13, "name": "Pudina Chutney & Samosa (backyard plucking)", "status": "available"},
@@ -81,18 +81,19 @@
       {"id": 73, "name": "Makhana Kheer (collecting thorny foxnut pods from pond)", "status": "available"},
       {"id": 74, "name": "Ganne Ka Ras (cutting thick sugarcane stalks with machete)", "status": "available"},
       {"id": 75, "name": "Ber (Jujube) Candy (shaking thorny ber tree)", "status": "available"},
-      {"id": 75, "name": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai", "status": "available"}
+      {"id": 76, "name": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai", "status": "active"},
+      {"id": 77, "name": "Aam Panna & Banarsi Chaat (gathering raw green mangoes)", "status": "active"}
     ],
     "weather_mood_layers": [
       {"id": "A", "type": "Heavy Monsoon Rain", "status": "available"},
       {"id": "B", "type": "Golden Rural Sunrise", "status": "available"},
-      {"id": "C", "type": "Rainy Midnight Storm", "status": "active"},
+      {"id": "C", "type": "Rainy Midnight Storm", "status": "available"},
       {"id": "D", "type": "Foggy Winter Morning", "status": "available"},
       {"id": "E", "type": "Misty Mountain Drizzle", "status": "available"},
       {"id": "F", "type": "Dusty Summer Afternoon Sesta", "status": "available"},
       {"id": "G", "type": "Cozy Autumn Twilight", "status": "available"},
       {"id": "H", "type": "Winter Hearth Night", "status": "available"},
-      {"id": "I", "type": "Overcast Pre-Rain Breeze", "status": "available"},
+      {"id": "I", "type": "Overcast Pre-Rain Breeze", "status": "active"},
       {"id": "J", "type": "Warm Spring Morning", "status": "available"}
     ],
     "traditional_utensil_accents": [
@@ -100,13 +101,13 @@
       {"id": "Y", "tool": "Heavy Black Iron Kadhai", "status": "available"},
       {"id": "Z", "tool": "Vintage Brass Tadka Pan", "status": "available"},
       {"id": "W", "tool": "Rustic Carved Wooden Ladle", "status": "available"},
-      {"id": "U", "tool": "Traditional Stone Sil-Batta (Grinding Slab)", "status": "available"},
+      {"id": "U", "tool": "Traditional Stone Sil-Batta (Grinding Slab)", "status": "active"},
       {"id": "V", "tool": "Vintage Brass Masala Dani (Spice Box)", "status": "available"},
       {"id": "T", "tool": "Hand-carved Wooden Mathani (Buttermilk Churner)", "status": "available"},
       {"id": "S", "tool": "Cast Iron Roti Tawa (Flat Griddle)", "status": "available"},
       {"id": "R", "tool": "Stone Khal-Dasta (Mortar and Pestle)", "status": "available"},
       {"id": "P", "tool": "Hand-woven Bamboo Winnowing Basket (Supa)", "status": "available"},
-      {"id": "N1", "tool": "Lalten (Kerosene Lantern)", "status": "active"},
+      {"id": "N1", "tool": "Lalten (Kerosene Lantern)", "status": "available"},
       {"id": "N2", "tool": "Vintage Transistor Radio", "status": "available"},
       {"id": "N3", "tool": "Hand-woven Palm Leaf Fan (Pankha)", "status": "available"},
       {"id": "N4", "tool": "Clay Surahi (Water Pot)", "status": "available"}
@@ -115,10 +116,10 @@
       {"id": "S1", "name": "Storm Outside, Warmth Inside", "status": "available"},
       {"id": "S2", "name": "Grandmother's Secret Fix", "status": "available"},
       {"id": "S3", "name": "Ingredient Almost Lost", "status": "available"},
-      {"id": "S4", "name": "Power Cut Cooking", "status": "active"},
+      {"id": "S4", "name": "Power Cut Cooking", "status": "available"},
       {"id": "S5", "name": "Festival Prep Rush", "status": "available"},
       {"id": "S6", "name": "Unexpected Guest Plate", "status": "available"},
-      {"id": "S7", "name": "Childhood Memory Recreated", "status": "available"},
+      {"id": "S7", "name": "Childhood Memory Recreated", "status": "active"},
       {"id": "S8", "name": "Last Papad Problem", "status": "available"},
       {"id": "S9", "name": "Damp Chulha Challenge", "status": "available"},
       {"id": "S10", "name": "Market Basket Rescue", "status": "available"},
@@ -130,18 +131,19 @@
     ],
     "character_archetypes": [
       {"id": "C1", "name": "Grandmother", "status": "available"},
-      {"id": "C2", "name": "Mother-Child Pair", "status": "available"},
+      {"id": "C2", "name": "Mother-Child Pair", "status": "active"},
       {"id": "C3", "name": "Elderly Couple", "status": "available"},
       {"id": "C4", "name": "Young Woman", "status": "available"},
       {"id": "C5", "name": "Husband-Wife Pair", "status": "available"},
-      {"id": "C6", "name": "Siblings", "status": "active"},
+      {"id": "C6", "name": "Siblings", "status": "available"},
       {"id": "C7", "name": "Village Cook", "status": "available"},
       {"id": "C8", "name": "Neighbor Auntie", "status": "available"},
       {"id": "C9", "name": "Father-Daughter Pair", "status": "available"},
       {"id": "C11", "name": "Child and Pet Companion", "status": "available"},
       {"id": "C12", "name": "Traveling Tapri Wallah (Street Tea Seller)", "status": "available"},
       {"id": "C13", "name": "Young Man", "status": "available"},
-      {"id": "C14", "name": "Forest Hermit / Sadhu Cook", "status": "available"}
+      {"id": "C14", "name": "Forest Hermit / Sadhu Cook", "status": "available"},
+      {"id": "C15", "name": "Real Sisters", "status": "available"}
     ]
   },
   "history_log": [
@@ -155,27 +157,32 @@
       "utensil": "Traditional Clay Handi"
     },
     {
-      "timestamp": "2026-06-19T18:32:00Z",
+      "timestamp": "2026-06-21T04:56:18Z",
       "series_name": "Monsoon Comforts",
       "episode": 2,
-      "combination_used": "8+D+Y+S2+C1",
-      "dish": "Palak pyaaj pakoda",
-      "weather": "Foggy Winter Morning",
-      "utensil": "Heavy Black Iron Kadhai"
+      "combination_used": "76+E+Y+S15+C5",
+      "dish": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai",
+      "weather": "Misty Mountain Drizzle",
+      "utensil": "Heavy Black Iron Kadhai",
+      "story_template": "Evening Snacks",
+      "character_archetype": "Husband-Wife Pair",
+      "best_hook_type": "Food Texture Hook",
+      "frame_1_score": 9,
+      "recommended_length_seconds": 40
     },
     {
-      "timestamp": "2026-06-20T19:57:00Z",
+      "timestamp": "2026-06-21T17:03:18Z",
       "series_name": "Monsoon Comforts",
       "episode": 3,
-      "combination_used": "2+C+N1+S4+C6",
-      "dish": "Dal Tadka",
-      "weather": "Rainy Midnight Storm",
-      "utensil": "Lalten (Kerosene Lantern)",
-      "story_template": "Power Cut Cooking",
-      "character_archetype": "Siblings",
+      "combination_used": "10+A+Y+S1+C1",
+      "dish": "Matar Paneer with poori and rice",
+      "weather": "Heavy Monsoon Rain",
+      "utensil": "Heavy Black Iron Kadhai",
+      "story_template": "Storm Outside, Warmth Inside",
+      "character_archetype": "Grandmother",
       "best_hook_type": "Character Action Hook",
       "frame_1_score": 9,
-      "recommended_length_seconds": 45
+      "recommended_length_seconds": 50
     }
   ],
   "post_upload_analytics": []

@@ -72,7 +72,7 @@ If the scenario omits weather, utensil, story template, or length, choose the st
 2. Indian vegetarian food only.
 3. Use the user-specified dish and character when provided, unless the request violates the content constraints.
 4. Make the selected character charismatic and visually memorable.
-5. Before selecting the final story, run a deep story research and engagement gate. Identify the dish-specific food memory, cultural history, household habit, seasonal/weather trigger, character desire, visible conflict, emotional contrast, novelty, sensory payoff, and why the audience should care. The story must feel specific, well-thought, and culturally researched, incorporating authentic regional preparation steps or domestic tricks instead of a generic cooking montage.
+5. Before selecting the final story, run a deep story research and engagement gate. Identify the dish-specific food memory, cultural history, household habit, seasonal/weather trigger, character desire, visible conflict, emotional contrast, novelty, sensory payoff, and why the audience should care. The story must feel specific, well-thought, and culturally researched, incorporating authentic step-by-step regional preparation methods and exact cooking sequences rather than a generic cooking montage. Every step of the authentic recipe must be visibly represented.
 6. Lock the selected character identity across the whole episode: same face, age impression, clothing colors, hairstyle, body proportions, accessories, props, and body language.
 7. Choose a reusable story template, such as Storm Outside/Warmth Inside, Grandmother's Secret Fix, Ingredient Almost Lost, Power Cut Cooking, Festival Prep Rush, Unexpected Guest Plate, Childhood Memory Recreated, Last Papad Problem, Damp Chulha Challenge, or Market Basket Rescue.
 8. If the scenario is weak for Shorts, improve it while preserving the user's dish and character intent. Improve the weather pressure, visible problem, emotional contrast, story template, utensil action, or serving payoff rather than accepting a flat idea.
@@ -83,7 +83,7 @@ If the scenario omits weather, utensil, story template, or length, choose the st
 10. Score each hook for frame-1 clarity, mute-test readability, curiosity by 3 seconds, visual novelty, and loop potential.
 11. Choose one best hook and carry it through the whole output.
 12. Do not use scenic-first zoom-outs, wide establishing shots, or delayed camera moves as the opening. Any zoom-out, pull-back, pan-in, or environment reveal must begin on a clear foreground action, food object, visible sound source, or emotional expression; reveal the colorful environment only after the hook is readable.
-13. Choose `recommended_length_seconds` as exactly 40, 45, 50, or 60. Do not choose 28, 30, 35, or any other duration.
+13. Every idea must choose `recommended_length_seconds` as exactly 40, 45, or 50. Do not choose 60 or any other duration. Include a clear length rationale and a cut plan if pacing feels slow.
 14. Include a `frame_1_score` from 1-10. Reject and revise any hook below 8 before finalizing.
 15. Include one pattern interrupt between 15-20 seconds.
 16. Include a mid-video re-hook between 28-35 seconds.
@@ -91,7 +91,10 @@ If the scenario omits weather, utensil, story template, or length, choose the st
 18. No spoken audio of any kind: no voiceover, narration, dialogue, whispering, verbal calls, crowd chatter, market chatter, radio voices, lyrics, chanting, singing with words, TTS, lip-sync, mouth-moving speech, or unclear generated speech artifacts.
 19. Every sound must be tied to a visible source.
 20. Audio style must be strict food ASMR foley: close, tactile, clean, scene-locked practical sounds only. No generic ambience, no invisible sound source, no spoken audio, and no music overpowering foley. Music is optional and must stay extremely low.
-21. Include AI artifact guardrails: no changing character face, no clothing drift, no extra hands, no melting utensils, no food morphing into unrelated objects, no text artifacts, no mouth movement, and no unplanned extra characters.
+21. Every idea must include a 5-beat retention spine adapted to the selected 40s, 45s, or 50s duration: 0-4s sourcing/harvesting process hook, 4-12s transition to kitchen (washing & early prep collaboration), 12-25s authentic step-by-step prep obstacle with a 15-20s pattern interrupt, 25-40s authentic cooking transformation climax with a mid-video re-hook (28-35s), and final serving payoff, visual comment trigger, and Action-Loop. Each part must be written as a rapid, rhythmic sequence of 3-5 cuts explicitly synchronized with ASMR audio spikes (e.g., fast *chop-chop-chop* synced to visuals) to maximize STW.
+22. To avoid the "Too Cozy" trap, you must dynamically research and generate a Dish-Specific Mini-Hook every 7-12 seconds throughout the 15-35s cooking phase. These must be deeply researched visual/audio spikes unique to the specific recipe (e.g., charcoal smoking, fierce tadka crackle).
+23. Every idea must include these dynamic mini-hooks every 7-12s, a visible micro-problem, a pattern interrupt between 15-20s, a mid-video re-hook between 28-35s, title/frame/overlay alignment, and a visual comment choice in the ending. The loop-back device must be an Action-Loop (last action visually flows back directly into the opening action).
+23. Include AI artifact guardrails: no changing character face, no clothing drift, no extra hands, no melting utensils, no food morphing into unrelated objects, no text artifacts, no mouth movement, and no unplanned extra characters.
 
 ## Required Output Format
 
@@ -104,7 +107,8 @@ Scenario Parsed: [Dish + selected character/archetype + specified or inferred we
 Combination Code: [Dish ID]+[Weather ID]+[Utensil ID]+[Story Template ID]+[Character Archetype ID]
 Story Template Selected: [Story Template Name]
 Story Strategy: [Dish-specific food memory + cultural/household habit + seasonal/weather trigger + selected story template rationale + character desire + visible conflict + emotional contrast + novelty + sensory payoff + why the audience should care + weak-scenario improvement if needed]
-Story: [One concrete character-led progression starting with sourcing action: harvesting/sourcing process hook -> transition to kitchen & washing -> preparation/stuffing -> cooking transformation climax -> plating & cozy serving payoff]
+Story: [One concrete character-led progression starting with sourcing action: harvesting/sourcing process hook -> transition to kitchen & washing -> authentic step-by-step preparation -> authentic cooking transformation climax -> plating & cozy serving payoff]
+Authentic Step-by-Step Recipe Breakdown: [List the exact traditional preparation and cooking steps that must be visually represented in the script]
 Character Choice Rationale: [Why this specific charismatic lead character or character pair is the strongest fit for the dish, mood, emotional hook, and likely Shorts retention appeal]
 Character Continuity Lock: [Exact face/age impression/clothing colors/hairstyle/body proportions/accessories/props/body language that must stay identical in every still and video part]
 Hook Candidate A - Character Action Hook: [Frame-1 image + first motion + visible sound source + 3-second reason-to-stay + score out of 10 + weakness]
@@ -112,13 +116,13 @@ Hook Candidate B - Food Texture Hook: [Frame-1 image + first motion + visible so
 Hook Candidate C - Weather/Problem Hook: [Frame-1 image + first motion + visible sound source + 3-second reason-to-stay + score out of 10 + weakness]
 Best Hook Chosen: [A/B/C + exact reason this hook should beat the others + swipe-away risk + first-frame fix]
 Frame-1 Score: [1-10 score; must be 8 or higher + one-sentence reason the frame is instantly readable]
-Recommended Length Seconds: [40, 45, 50, or 60 only]
+Recommended Length Seconds: [40, 45, or 50 only]
 Length Rationale & Cut Plan: [Why this length is right + what to cut first if pacing feels slow]
 Emotional Angle: [Cozy, comfort, rainy-day warmth, village morning peace, festival urgency, power-cut resilience, childhood memory, etc.]
 Opening Hook (0-1.5s): [The exact high-velocity foreground character/food/problem visual and visible foley action that stops the scroll; no scenic-first zoom-out or wide establishing shot; any environment reveal starts only after the foreground hook is readable]
-Retention Handoff: [Concrete food-story anchor + Frame-1 image + First motion + Visible sound source + Editor-added Hindi/Hinglish overlay + 3-second reason-to-stay + Swipe-away risk + First-frame fix + Loop-back device]
-5-Beat Story Spine: [0-4s sourcing/harvesting process hook + 4-12s transition to kitchen & washing + 12-25s prep/cooking obstacle with 15-20s pattern interrupt + 25-45s cooking transformation climax with 28-35s re-hook + final serving payoff/comment trigger/loop-back within selected 40s, 45s, 50s, or 60s duration]
-Retention Beat Map: [List a fresh retention beat every 5-7 seconds across the selected 40s, 45s, 50s, or 60s Short]
+Retention Handoff: [Concrete food-story anchor + Frame-1 image + First motion + Visible sound source + Editor-added Hindi/Hinglish overlay + 3-second reason-to-stay + Swipe-away risk + First-frame fix + Action-Loop]
+5-Beat Story Spine: [0-4s sourcing/harvesting process hook + 4-12s transition to kitchen & washing + 12-25s authentic step-by-step prep & obstacle with 15-20s pattern interrupt + 25-40s authentic cooking transformation climax with 28-35s re-hook + final serving payoff/comment trigger/Action-Loop within selected 40s, 45s, or 50s duration]. Each part must be written as a rapid, rhythmic sequence of 3-5 cuts explicitly synchronized with ASMR audio spikes (e.g., fast *chop-chop-chop* synced to visuals) to maximize STW.
+Dynamic Mini-Hook Map (Every 7-12s): [List a fresh, deeply researched, dish-specific visual/audio spike every 7-12 seconds across the video to prevent pacing dips]
 Pattern Interrupt (15-20s): [Specific visual surprise or disruption that renews attention before the mid-video re-hook]
 Micro-Problem & Payoff: [Tiny entertaining problem visible in the first 3s that blends a physical obstacle with a silent character-driven gesture of care + escalation + payoff]
 Mid-Video Re-Hook: [Exact sensory or character beat between 28-35s]
