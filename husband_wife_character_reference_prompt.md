@@ -4,7 +4,7 @@ Use this prompt to create the recurring husband-wife character reference image f
 
 ## Character Reference Image Prompt
 
-Create a single clean character reference sheet for a recurring Indian village husband and wife for a Ghibli-inspired vegetarian cooking Shorts series. Non-photoreal hand-painted animation style, stylized expressive characters, soft painterly textures, high-contrast lighting, vibrant Indian color palette, warm kitchen golds, rich monsoon greens, deep clay reds, bright spice colors, cinematic storybook look.
+Create a single clean character reference sheet for a recurring Indian village husband and wife for an Indian vegetarian cooking Shorts series featuring a Hybrid Style. The characters must have a 3D stylized character animation style, clay-sculpted look (soft clay-sculpted features, large expressive eyes, simple clean outlines, non-photorealistic skin, clean stylized hands). High-contrast lighting, vibrant Indian color palette, warm kitchen golds, rich monsoon greens, deep clay reds, bright spice colors, cinematic storybook look. Do not include copyrighted brand names (like Ghibli, Pixar, Disney) in any generated prompt.
 
 The couple should feel warm, relatable, and gently playful, like partners who cook together during monsoon evenings.
 
@@ -14,9 +14,9 @@ Wife: Indian woman in her late 20s or early 30s, warm expressive face, warm brow
 
 Show both characters full-body and three-quarter view, standing side by side with clear readable silhouettes. Include small prop hints beside them: woven ingredient basket, clay handi, brass plate, wooden ladle, fresh coriander, green chilies, tomatoes, and rain-wet village kitchen atmosphere. Keep the background simple and uncluttered so the characters are easy to reuse as a reference.
 
-Important consistency requirements: keep clothing colors, hairstyles, facial design, body proportions, and relationship warmth clear and memorable. Make them look like original illustrated characters, not real people, not celebrities, not photorealistic, not 3D, not plastic render.
+Important consistency requirements: keep clothing colors, hairstyles, facial design, body proportions, and relationship warmth clear and memorable. Make them look like original 3D stylized illustrated animation characters, not real people, not celebrities, not photorealistic, not live-action, not flat 2D style.
 
-Negative prompt: photorealistic, live action, real person likeness, celebrity likeness, hyperreal skin, 3D render, plastic texture, dull colors, washed out, low contrast, modern city fashion, western kitchen, text, logo, watermark, extra fingers, distorted hands, distorted faces, child characters.
+Negative prompt: photorealistic, live action, real person likeness, celebrity likeness, hyperreal skin, realistic human skin texture, flat 2D style, cheap 3D game asset render, dull colors, washed out, low contrast, modern city fashion, western kitchen, text, logo, watermark, extra fingers, distorted hands, distorted faces, child characters.
 
 ## How To Use
 

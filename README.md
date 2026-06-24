@@ -1,6 +1,6 @@
 # Food Shorts Content Workflow
 
-This repository contains a prompt-driven workflow for creating cozy, Ghibli-inspired Indian vegetarian YouTube Shorts. It is designed as a repeatable content engine: choose the next unused food concept from a JSON state file, generate a character-led trend analysis package, then expand it into a complete portrait video production brief.
+This repository contains a prompt-driven workflow for creating cozy Indian vegetarian YouTube Shorts featuring a Hybrid Style (3D stylized characters and 90% photorealistic food). It is designed as a repeatable content engine: choose the next unused food concept from a JSON state file, generate a character-led trend analysis package, then expand it into a complete portrait video production brief.
 
 The workflow is optimized for YouTube posting, with `Stayed to watch >80%` used as an internal creative target. This is not a guaranteed platform outcome; it is a production standard for sharpening first-frame clarity, first motion, story curiosity, pacing, payoff, and replay loop while using one of four fixed Shorts lengths: 40, 45, 50, or 60 seconds.
 
@@ -127,7 +127,7 @@ That workflow creates a complete Shorts production package:
 - Scene-locked sound QA confirming every sound has a visible source.
 - Hindi/Hinglish opening text overlays.
 - Loop-back strategy.
-- Visual style QA for Ghibli-inspired, high-contrast, colorfully vibrant output.
+- Visual style QA for the Hybrid Style, high-contrast, colorfully vibrant output.
 - Pinned comment.
 - Global negative prompt.
 
@@ -225,8 +225,8 @@ All generated content should follow these constraints:
 - Portrait 9:16 format.
 - 40, 45, 50, or 60 seconds total. Do not generate 28-second, 30-second, 35-second, or other durations.
 - Four or five self-contained parts, with timing adjusted to the selected 40s, 45s, 50s, or 60s length.
-- Ghibli-inspired, soft painted, non-photoreal visual style.
-- Every generated still and video prompt must explicitly preserve high contrast, vibrant Indian colors, painterly textures, volumetric light, stylized characters, and appetizing food texture.
+- Hybrid Style: 3D stylized character animation style, clay-sculpted look (soft clay-sculpted features, large expressive eyes, simple outlines, clean non-photoreal hands, and no realistic skin texture) for characters, and 90% realistic food photography style (photorealistic textures, glistening oils/sauces, realistic volumetric steam, and highly appetizing details) for food.
+- Every generated still and video prompt must explicitly lock this Hybrid Style: 3D stylized animation look for characters, 90% realistic food photography style for dishes, high contrast, vibrant Indian colors, and rich volumetric lighting.
 - A story-fit charismatic lead character or character pair selected for the episode, such as a grandmother, mother-child pair, elderly couple, young woman, husband-wife pair, siblings, village cook, or another emotionally strong Indian vegetarian food lead.
 - Choose the lead character(s) by analyzing the dish, weather mood, emotional angle, collection task, and likely Shorts retention appeal. Do not default to husband-wife unless that pairing is the strongest fit.
 - Every story must pass a story research and engagement gate before hook selection: identify the food memory, cultural habit, seasonal trigger, character desire, visible conflict, emotional contrast, novelty, sensory payoff, and why the audience should care.

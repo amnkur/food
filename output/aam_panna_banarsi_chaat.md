@@ -34,7 +34,7 @@ Extreme close-up of a steel spoon scooping into a steaming, red-hot clay bowl of
 **Retention Spine Map:**
 - 0-4s: Sourcing hook (0.5s Hook-Ahead, then catching a falling green mango under wind-blown branches).
 - 4-12s: Transition to shaded stone porch kitchen, washing dusty mangoes.
-- 12-25s: Kitchen preparation (slicing boiled tomatoes at 13s, stone-grinding mint chutney at 20s, pattern interrupt at 16-18s: black salt palm rub, micro-problem of pre-rain humidity at 27s).
+- 12-25s: Kitchen preparation (slicing boiled tomatoes at 13s, stone-grinding mint chutney at 20s, pattern interrupt at 16-18s: ground spice palm rub, micro-problem of pre-rain humidity at 27s).
 - 25-40s: Cooking climax on griddle (sizzling tomato mash at 33s, ice water splash at 36s).
 - 40-50s: Cozy plating in leaf bowls, diagonal scoop, first cold sip, and loop-back.
 
@@ -69,14 +69,14 @@ Extreme close-up of a steel spoon scooping into a steaming, red-hot clay bowl of
     *   *First-frame fix:* Shaded foreground framing with rich orange/green colors.
     *   *Loop-back device:* Bite of chaat loops back to the steam in the first frame.
 *   **Title/Frame/Overlay Alignment:** Title ("Tamatar Chaat & Aam Panna"), Frame-1 (steaming clay bowl), and overlay ("Nani's Monsoon Vacation Special") all lock onto the childhood memory theme.
-*   **Micro-Problem & Payoff:** Humid pre-rain heat makes the child sweaty and restless. Mother wipes the child's forehead with a cool damp cloth, then slices a raw mango piece and hands it to the child to suck on, instantly bringing a smile (silent care payoff).
+*   **Micro-Problem & Payoff:** Humid pre-rain heat makes the child sweaty and restless. Mother wipes the child's forehead with a cool damp cloth, then slices a raw mango piece and hands it to the child, who takes it and eats it with a smile (silent care payoff).
 *   **Retention Beat Map:**
     *   *0s:* Flash of spoon scoop.
     *   *0.5s:* Child catching raw mango under shaking tree.
     *   *5s:* Mother carrying mango basket into shaded verandah.
     *   *10s:* Mother washing mangoes under cold tap.
     *   *13s:* Mother slicing juicy red tomatoes on a wooden board.
-    *   *16s:* Mother rubbing black salt between palms (pattern interrupt).
+    *   *16s:* Mother rubbing ground spices between palms (pattern interrupt).
     *   *20s:* Child helping mother grind mint on stone sil-batta.
     *   *24s:* Child wiping brow; mother gives raw mango slice.
     *   *27s:* Mashing spiced tomatoes on sizzling iron tawa.
@@ -85,8 +85,8 @@ Extreme close-up of a steel spoon scooping into a steaming, red-hot clay bowl of
     *   *40s:* Serving chaat in leaf donas next to Aam Panna glass.
     *   *43s:* Spoon scoop (steam burst).
     *   *46s:* Child taking bite and sip, loop-back.
-*   **Pattern Interrupt (15-20s):** At 16s, the mother rubs black salt and roasted cumin powder between her palms, bringing her hands close to the camera to show the powdery spice oils, releasing a pungent, herbal summer aroma.
-*   **Mid-Video Re-Hook (28-35s):** At 33s, a ladle of boiling tomato puree is poured over the hot iron griddle, producing a loud sizzle and expanding red bubbles as she mashes it.
+*   **Pattern Interrupt (15-20s):** At 16s, the mother rubs pink salt and roasted cumin powder between her palms, bringing her hands close to the camera to show the aromatic spice oils, releasing a pungent, herbal summer aroma.
+*   **Mid-Video Re-Hook (28-35s):** At 33s, a ladle of boiling tomato puree is poured over the hot griddle, producing a loud sizzle and expanding red bubbles as she mashes it.
 *   **Visual Comment Trigger:** The final plated shot shows two clay bowls: Tamatar Chaat topped with sev vs. topped with crushed papdi.
 *   **AI Artifact Guardrails:** Strict facial continuity for mother and child; clothing colors locked; hand count checked (no extra fingers during grinding); iron tawa shape must remain stable.
 
@@ -112,30 +112,30 @@ The mother placing the mango basket on a stone counter.
 [Visual Priority: Close-up water splash to close-up tomato slicing to close-up palms rubbing].
 [10-13s]: Close-up of the mother's hands washing the dusty green mangoes under a stream of cool tap water, droplets splashing off the mango skin.
 [13-16s]: Close-up of the mother's hands slicing juicy red tomatoes on a wooden cutting board, juice pooling on the wood.
-[16-20s]: Extreme close-up of the mother's hands rubbing black salt and roasted cumin powder between her palms, sending powdery spices showering into a clay bowl of mashed potatoes.
+[16-20s]: Extreme close-up of the mother's hands rubbing ground spices and roasted cumin powder between her palms, sending aromatic spices showering into a clay bowl of mashed potatoes.
 [Scene-Locked Sound Map: Splashing tap water -> wet knife slicing tomatoes -> dry rustling palms -> soft spice patter]. No dialogue. No extra fingers.
 
-*Part 2 End Frame / Handoff:* The bowl of spiced potato-tomato mixture.
+*Part 2 End Frame / Handoff:* The bowl of potato-tomato filling.
 
 ---
 
 ### Part 3 Start Frame / Handoff
-The bowl of spiced potato-tomato mixture.
+The bowl of potato-tomato filling.
 
 ### Part 3 Prompt (20.0s - 30.0s - Stone Grinding & Micro-Problem Resolution)
 **Ghibli-inspired hand-painted animation style, non-photoreal, stylized expressive characters, high-contrast lighting, vibrant Indian color palette, rich monsoon greens, warm kitchen golds, deep clay reds, bright spice colors, soft painterly textures, volumetric light, cinematic 9:16 portrait composition.**
 [Visual Priority: Close-up stone grinding to medium child heat to close-up mango slice].
 [20-24s]: Close-up of the mother's hands grinding fresh green mint leaves and coriander on a traditional stone sil-batta, turning them into a vibrant green paste.
 [24-27s]: The child (Piku, 8, mustard-yellow t-shirt) wipes his sweaty forehead under the humid pre-rain afternoon heat. The mother uses a cool damp cotton cloth to gently wipe his brow.
-[27-30s]: Close-up of the mother slicing a yellow piece of raw mango and handing it to the child, who takes it and happily sucks on it.
+[27-30s]: Close-up of the mother slicing a yellow piece of raw mango and handing it to the child, who takes it and happily eats it.
 [Scene-Locked Sound Map: Stone scraping slab -> wet crunch of mint -> soft cloth rustle -> child's soft gasp of delight]. No dialogue.
 
-*Part 3 End Frame / Handoff:* The child happily sucking on the mango slice.
+*Part 3 End Frame / Handoff:* The child happily eating the mango slice.
 
 ---
 
 ### Part 4 Start Frame / Handoff
-The child happily sucking on the mango slice.
+The child happily eating the mango slice.
 
 ### Part 4 Prompt (30.0s - 40.0s - Chaat Griddle Climax & Beverage Mix)
 **Ghibli-inspired hand-painted animation style, non-photoreal, stylized expressive characters, high-contrast lighting, vibrant Indian color palette, rich monsoon greens, warm kitchen golds, deep clay reds, bright spice colors, soft painterly textures, volumetric light, cinematic 9:16 portrait composition.**
@@ -213,7 +213,7 @@ The final shot of the child taking a hot bite zooms in rapidly into the steaming
 - **3-second reason-to-stay:** Catching the raw mango.
 - **Duration Fit:** Exactly 50 seconds.
 - **Retention Beat Density:** Average of a new sensory cut or mini-hook every 3-4 seconds.
-- **15-20s pattern interrupt:** Black salt palm rub.
+- **15-20s pattern interrupt:** Ground spice palm rub.
 - **Mid-video re-hook:** Sizzling griddle tomato mash at 30-33s.
 - **Title/Frame/Overlay Alignment:** High.
 - **Visual Comment Trigger:** Sev toppings vs. Papdi toppings.

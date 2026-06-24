@@ -22,7 +22,7 @@ Use this workflow to ingest post-upload performance metrics from your published 
 *   **Target:** View Rate (Stayed to Watch) $\ge$ 70% (Swipe-away rate $\le$ 30%).
 *   **Evaluation:**
     *   If Swipe-away is $\le$ 30%: The Hook-Ahead flash + harvesting hook succeeded. Retain this hook template/style for future episodes in this series.
-    *   If Swipe-away is $> 30\%$: The hook failed to stop the scroll. Check the frame-1 overlay readability, character action, and Ghibli style contrast.
+    *   If Swipe-away is $> 30\%$: The hook failed to stop the scroll. Check the frame-1 overlay readability, character action, and Hybrid Style visual contrast.
 *   **Action:** If a combination of a specific **Story Template** or **Hook Type** fails this gate in two episodes, update its status to `"under_review"` or `"archived"` in the config state.
 
 ### 2. Retention Spine Gate (3s to end)
