@@ -1,156 +1,709 @@
 {
   "series_metadata": {
     "current_active_series": "A Day in Village Life",
-    "current_episode_index": 5,
+    "current_episode_index": 6,
     "total_episodes_in_series": 5
   },
   "matrix_variables": {
     "core_vegetarian_dishes": [
-      {"id": 1, "name": "Masala Khichdi", "status": "active"},
-      {"id": 2, "name": "Dal Tadka", "status": "available"},
-      {"id": 3, "name": "Aloo Chokha", "status": "available"},
-      {"id": 4, "name": "Crispy Papad", "status": "available"},
-      {"id": 5, "name": "Paneer Lifafa Paratha", "status": "available"},
-      {"id": 6, "name": "Kulhad Filter Coffee", "status": "available"},
-      {"id": 7, "name": "Teekha Bread Pakora", "status": "available"},
-      {"id": 8, "name": "Palak pyaaj pakoda", "status": "available"},
-      {"id": 9, "name": "Sizzling Jeera Rice", "status": "available"},
-      {"id": 10, "name": "Matar Paneer with poori and rice", "status": "active"},
-      {"id": 11, "name": "Smoky Baingan Bharta (farm picking)", "status": "active"},
-      {"id": 12, "name": "Fresh Sarson Ka Saag (harvesting leaves)", "status": "available"},
-      {"id": 13, "name": "Pudina Chutney & Samosa (backyard plucking)", "status": "active"},
-      {"id": 14, "name": "Gajar Ka Halwa (pulling winter carrots)", "status": "available"},
-      {"id": 15, "name": "Kathal Ki Sabzi (cutting tree jackfruit)", "status": "available"},
-      {"id": 16, "name": "Aloo Gobi (plucking fresh cauliflower)", "status": "available"},
-      {"id": 17, "name": "Methi Malai Matar (harvesting fenugreek leaves)", "status": "available"},
-      {"id": 18, "name": "Arbi Ki Sabzi (digging up taro roots)", "status": "available"},
-      {"id": 19, "name": "Bhindi Masala (snapping crisp ladyfingers)", "status": "available"},
-      {"id": 20, "name": "Mooli Paratha (pulling giant white radishes)", "status": "available"},
-      {"id": 21, "name": "Lauki Ki Sabzi (cutting long bottle gourd)", "status": "available"},
-      {"id": 22, "name": "Kaddu Ki Sabzi (carrying heavy orange pumpkin)", "status": "available"},
-      {"id": 23, "name": "Tinda Masala (plucking round apple gourds)", "status": "available"},
-      {"id": 24, "name": "Turai Sabzi (slicing ridge gourds off trellis)", "status": "available"},
-      {"id": 25, "name": "Chana Saag (harvesting young chickpea leaves)", "status": "available"},
-      {"id": 26, "name": "Khatti Meethi Imli Chutney (shaking tamarind pods)", "status": "available"},
-      {"id": 27, "name": "Keri Panna (plucking raw green mangoes)", "status": "available"},
-      {"id": 28, "name": "Neem Ke Patte Ki Sabzi (gathering fresh neem leaves)", "status": "available"},
-      {"id": 29, "name": "Bathua Raita (foraging bathua in winter fields)", "status": "available"},
-      {"id": 30, "name": "Kamal Kakdi Sabzi (pulling lotus stems from mud)", "status": "available"},
-      {"id": 31, "name": "Petha Sweet (lifting massive ash gourd)", "status": "available"},
-      {"id": 32, "name": "Drumstick Curry (hooking moringa pods from tree)", "status": "available"},
-      {"id": 33, "name": "Kadi Patta Tadka (snapping fresh curry leaves)", "status": "available"},
-      {"id": 34, "name": "Fresh Haldi Achar (digging bright raw turmeric)", "status": "available"},
-      {"id": 35, "name": "Adrak Chai (pulling ginger roots from damp soil)", "status": "available"},
-      {"id": 36, "name": "Hara Lehsun Chutney (harvesting green garlic shoots)", "status": "available"},
-      {"id": 37, "name": "Singhara Chaat (collecting water chestnuts from lake)", "status": "available"},
-      {"id": 38, "name": "Kundru Fry (plucking tiny ivy gourds)", "status": "available"},
-      {"id": 39, "name": "Parwal Sabzi (finding pointed gourds under leaves)", "status": "available"},
-      {"id": 40, "name": "Chukandar Halwa (pulling dark red beetroots)", "status": "available"},
-      {"id": 41, "name": "Shalgam Sabzi (digging up purple-white turnips)", "status": "available"},
-      {"id": 42, "name": "Amla Murabba (shaking gooseberry tree branches)", "status": "available"},
-      {"id": 43, "name": "Kela Kofta (cutting heavy bunch of green bananas)", "status": "available"},
-      {"id": 44, "name": "Banana Stem Curry (chopping thick banana trunk)", "status": "available"},
-      {"id": 45, "name": "Mocha Sabzi (peeling massive purple banana blossom)", "status": "available"},
-      {"id": 46, "name": "Shakarkandi Chaat (unearthing sweet potatoes from ash)", "status": "available"},
-      {"id": 47, "name": "Lal Saag (harvesting bright red amaranth leaves)", "status": "available"},
-      {"id": 48, "name": "Sitaphal Rabdi (plucking ripe custard apples)", "status": "available"},
-      {"id": 49, "name": "Jamun Juice (gathering fallen purple black plums)", "status": "available"},
-      {"id": 50, "name": "Karonda Achar (plucking tiny sour pink natal plums)", "status": "available"},
-      {"id": 51, "name": "Gular Sabzi (picking green wild cluster figs)", "status": "available"},
-      {"id": 52, "name": "Kachnar Ke Phool Sabzi (collecting delicate pink flowers)", "status": "available"},
-      {"id": 53, "name": "Sahjan Ke Phool Pakoda (gathering white moringa blossoms)", "status": "available"},
-      {"id": 54, "name": "Agathi Ke Phool Sabzi (plucking large white hummingbird flowers)", "status": "available"},
-      {"id": 55, "name": "Sem Phali Aloo (snapping fava beans from climber)", "status": "available"},
-      {"id": 56, "name": "Guar Phali Sabzi (plucking bunches of cluster beans)", "status": "available"},
-      {"id": 57, "name": "Lobia Sabzi (harvesting long green black-eyed peas)", "status": "available"},
-      {"id": 58, "name": "Choliya Pulav (roasting and shelling green chickpeas)", "status": "available"},
-      {"id": 59, "name": "Matar Kachori (shelling fresh sweet green peas)", "status": "available"},
-      {"id": 60, "name": "Fresh Rajma Curry (shelling fresh pink kidney beans)", "status": "available"},
-      {"id": 61, "name": "Hari Mirch Thecha (plucking spicy green chillies)", "status": "available"},
-      {"id": 62, "name": "Lal Mirch Chutney (harvesting sun-dried red chillies)", "status": "available"},
-      {"id": 63, "name": "Pudina Chaas (grinding freshly plucked mint)", "status": "available"},
-      {"id": 64, "name": "Dhaniya Chutney (uprooting fresh coriander with soil)", "status": "available"},
-      {"id": 65, "name": "Hara Pyaaz Sabzi (pulling fresh green spring onions)", "status": "available"},
-      {"id": 66, "name": "Jimikand Sabzi (digging up massive elephant foot yam)", "status": "available"},
-      {"id": 67, "name": "Chaulai Saag (gathering wild amaranth leaves)", "status": "available"},
-      {"id": 68, "name": "Pui Saag (plucking thick fleshy malabar spinach)", "status": "available"},
-      {"id": 69, "name": "Gwar Patha Sabzi (slicing thick aloe vera leaves)", "status": "available"},
-      {"id": 70, "name": "Ambadi Dal (plucking sour gongura leaves)", "status": "available"},
-      {"id": 71, "name": "Patra Snack (cutting massive colocasia elephant ear leaves)", "status": "available"},
-      {"id": 72, "name": "Fresh Moongfali Boil (pulling peanut bushes from soil)", "status": "available"},
-      {"id": 73, "name": "Makhana Kheer (collecting thorny foxnut pods from pond)", "status": "available"},
-      {"id": 74, "name": "Ganne Ka Ras (cutting thick sugarcane stalks with machete)", "status": "available"},
-      {"id": 75, "name": "Ber (Jujube) Candy (shaking thorny ber tree)", "status": "available"},
-      {"id": 76, "name": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai", "status": "active"},
-      {"id": 77, "name": "Aam Panna & Banarsi Chaat (gathering raw green mangoes)", "status": "available"},
-      {"id": 78, "name": "Authentic Lacha Paratha & Paneer Butter Masala (The Dhaba Style)", "status": "active"},
-      {"id": 79, "name": "Fresh Ganna Juice & Sookha Aloo Matar Saloni", "status": "available"},
-      {"id": 80, "name": "Cozy Darjeeling Hill-Style Momos (steamed cabbage & cheese filling)", "status": "available"},
-      {"id": 81, "name": "Crispy Papad Cone Chaat (tangy potato & chickpea, tomato, onion filling)", "status": "available"},
-      {"id": 82, "name": "Crispy Moong Dal Kachori & Sweet Tamarind Chutney", "status": "active"},
-      {"id": 83, "name": "Traditional Chulha Jalebi & Clay Pot Dahi", "status": "active"},
-      {"id": 84, "name": "Tawa Pav Bhaji (The Screaming Tawa)", "status": "active"}
+      {
+        "id": 1,
+        "name": "Masala Khichdi",
+        "status": "active"
+      },
+      {
+        "id": 2,
+        "name": "Dal Tadka",
+        "status": "available"
+      },
+      {
+        "id": 3,
+        "name": "Aloo Chokha",
+        "status": "available"
+      },
+      {
+        "id": 4,
+        "name": "Crispy Papad",
+        "status": "available"
+      },
+      {
+        "id": 5,
+        "name": "Paneer Lifafa Paratha",
+        "status": "available"
+      },
+      {
+        "id": 6,
+        "name": "Kulhad Filter Coffee",
+        "status": "available"
+      },
+      {
+        "id": 7,
+        "name": "Teekha Bread Pakora",
+        "status": "available"
+      },
+      {
+        "id": 8,
+        "name": "Palak pyaaj pakoda",
+        "status": "available"
+      },
+      {
+        "id": 9,
+        "name": "Sizzling Jeera Rice",
+        "status": "available"
+      },
+      {
+        "id": 10,
+        "name": "Matar Paneer with poori and rice",
+        "status": "active"
+      },
+      {
+        "id": 11,
+        "name": "Smoky Baingan Bharta (farm picking)",
+        "status": "active"
+      },
+      {
+        "id": 12,
+        "name": "Fresh Sarson Ka Saag (harvesting leaves)",
+        "status": "available"
+      },
+      {
+        "id": 13,
+        "name": "Pudina Chutney & Samosa (backyard plucking)",
+        "status": "active"
+      },
+      {
+        "id": 14,
+        "name": "Gajar Ka Halwa (pulling winter carrots)",
+        "status": "available"
+      },
+      {
+        "id": 15,
+        "name": "Kathal Ki Sabzi (cutting tree jackfruit)",
+        "status": "available"
+      },
+      {
+        "id": 16,
+        "name": "Aloo Gobi (plucking fresh cauliflower)",
+        "status": "available"
+      },
+      {
+        "id": 17,
+        "name": "Methi Malai Matar (harvesting fenugreek leaves)",
+        "status": "available"
+      },
+      {
+        "id": 18,
+        "name": "Arbi Ki Sabzi (digging up taro roots)",
+        "status": "available"
+      },
+      {
+        "id": 19,
+        "name": "Bhindi Masala (snapping crisp ladyfingers)",
+        "status": "available"
+      },
+      {
+        "id": 20,
+        "name": "Mooli Paratha (pulling giant white radishes)",
+        "status": "available"
+      },
+      {
+        "id": 21,
+        "name": "Lauki Ki Sabzi (cutting long bottle gourd)",
+        "status": "available"
+      },
+      {
+        "id": 22,
+        "name": "Kaddu Ki Sabzi (carrying heavy orange pumpkin)",
+        "status": "available"
+      },
+      {
+        "id": 23,
+        "name": "Tinda Masala (plucking round apple gourds)",
+        "status": "available"
+      },
+      {
+        "id": 24,
+        "name": "Turai Sabzi (slicing ridge gourds off trellis)",
+        "status": "available"
+      },
+      {
+        "id": 25,
+        "name": "Chana Saag (harvesting young chickpea leaves)",
+        "status": "available"
+      },
+      {
+        "id": 26,
+        "name": "Khatti Meethi Imli Chutney (shaking tamarind pods)",
+        "status": "available"
+      },
+      {
+        "id": 27,
+        "name": "Keri Panna (plucking raw green mangoes)",
+        "status": "available"
+      },
+      {
+        "id": 28,
+        "name": "Neem Ke Patte Ki Sabzi (gathering fresh neem leaves)",
+        "status": "available"
+      },
+      {
+        "id": 29,
+        "name": "Bathua Raita (foraging bathua in winter fields)",
+        "status": "available"
+      },
+      {
+        "id": 30,
+        "name": "Kamal Kakdi Sabzi (pulling lotus stems from mud)",
+        "status": "available"
+      },
+      {
+        "id": 31,
+        "name": "Petha Sweet (lifting massive ash gourd)",
+        "status": "available"
+      },
+      {
+        "id": 32,
+        "name": "Drumstick Curry (hooking moringa pods from tree)",
+        "status": "available"
+      },
+      {
+        "id": 33,
+        "name": "Kadi Patta Tadka (snapping fresh curry leaves)",
+        "status": "available"
+      },
+      {
+        "id": 34,
+        "name": "Fresh Haldi Achar (digging bright raw turmeric)",
+        "status": "available"
+      },
+      {
+        "id": 35,
+        "name": "Adrak Chai (pulling ginger roots from damp soil)",
+        "status": "available"
+      },
+      {
+        "id": 36,
+        "name": "Hara Lehsun Chutney (harvesting green garlic shoots)",
+        "status": "available"
+      },
+      {
+        "id": 37,
+        "name": "Singhara Chaat (collecting water chestnuts from lake)",
+        "status": "available"
+      },
+      {
+        "id": 38,
+        "name": "Kundru Fry (plucking tiny ivy gourds)",
+        "status": "available"
+      },
+      {
+        "id": 39,
+        "name": "Parwal Sabzi (finding pointed gourds under leaves)",
+        "status": "available"
+      },
+      {
+        "id": 40,
+        "name": "Chukandar Halwa (pulling dark red beetroots)",
+        "status": "available"
+      },
+      {
+        "id": 41,
+        "name": "Shalgam Sabzi (digging up purple-white turnips)",
+        "status": "available"
+      },
+      {
+        "id": 42,
+        "name": "Amla Murabba (shaking gooseberry tree branches)",
+        "status": "available"
+      },
+      {
+        "id": 43,
+        "name": "Kela Kofta (cutting heavy bunch of green bananas)",
+        "status": "available"
+      },
+      {
+        "id": 44,
+        "name": "Banana Stem Curry (chopping thick banana trunk)",
+        "status": "available"
+      },
+      {
+        "id": 45,
+        "name": "Mocha Sabzi (peeling massive purple banana blossom)",
+        "status": "available"
+      },
+      {
+        "id": 46,
+        "name": "Shakarkandi Chaat (unearthing sweet potatoes from ash)",
+        "status": "available"
+      },
+      {
+        "id": 47,
+        "name": "Lal Saag (harvesting bright red amaranth leaves)",
+        "status": "available"
+      },
+      {
+        "id": 48,
+        "name": "Sitaphal Rabdi (plucking ripe custard apples)",
+        "status": "available"
+      },
+      {
+        "id": 49,
+        "name": "Jamun Juice (gathering fallen purple black plums)",
+        "status": "available"
+      },
+      {
+        "id": 50,
+        "name": "Karonda Achar (plucking tiny sour pink natal plums)",
+        "status": "available"
+      },
+      {
+        "id": 51,
+        "name": "Gular Sabzi (picking green wild cluster figs)",
+        "status": "available"
+      },
+      {
+        "id": 52,
+        "name": "Kachnar Ke Phool Sabzi (collecting delicate pink flowers)",
+        "status": "available"
+      },
+      {
+        "id": 53,
+        "name": "Sahjan Ke Phool Pakoda (gathering white moringa blossoms)",
+        "status": "available"
+      },
+      {
+        "id": 54,
+        "name": "Agathi Ke Phool Sabzi (plucking large white hummingbird flowers)",
+        "status": "available"
+      },
+      {
+        "id": 55,
+        "name": "Sem Phali Aloo (snapping fava beans from climber)",
+        "status": "available"
+      },
+      {
+        "id": 56,
+        "name": "Guar Phali Sabzi (plucking bunches of cluster beans)",
+        "status": "available"
+      },
+      {
+        "id": 57,
+        "name": "Lobia Sabzi (harvesting long green black-eyed peas)",
+        "status": "available"
+      },
+      {
+        "id": 58,
+        "name": "Choliya Pulav (roasting and shelling green chickpeas)",
+        "status": "available"
+      },
+      {
+        "id": 59,
+        "name": "Matar Kachori (shelling fresh sweet green peas)",
+        "status": "available"
+      },
+      {
+        "id": 60,
+        "name": "Fresh Rajma Curry (shelling fresh pink kidney beans)",
+        "status": "available"
+      },
+      {
+        "id": 61,
+        "name": "Hari Mirch Thecha (plucking spicy green chillies)",
+        "status": "available"
+      },
+      {
+        "id": 62,
+        "name": "Lal Mirch Chutney (harvesting sun-dried red chillies)",
+        "status": "available"
+      },
+      {
+        "id": 63,
+        "name": "Pudina Chaas (grinding freshly plucked mint)",
+        "status": "available"
+      },
+      {
+        "id": 64,
+        "name": "Dhaniya Chutney (uprooting fresh coriander with soil)",
+        "status": "available"
+      },
+      {
+        "id": 65,
+        "name": "Hara Pyaaz Sabzi (pulling fresh green spring onions)",
+        "status": "available"
+      },
+      {
+        "id": 66,
+        "name": "Jimikand Sabzi (digging up massive elephant foot yam)",
+        "status": "available"
+      },
+      {
+        "id": 67,
+        "name": "Chaulai Saag (gathering wild amaranth leaves)",
+        "status": "available"
+      },
+      {
+        "id": 68,
+        "name": "Pui Saag (plucking thick fleshy malabar spinach)",
+        "status": "available"
+      },
+      {
+        "id": 69,
+        "name": "Gwar Patha Sabzi (slicing thick aloe vera leaves)",
+        "status": "available"
+      },
+      {
+        "id": 70,
+        "name": "Ambadi Dal (plucking sour gongura leaves)",
+        "status": "available"
+      },
+      {
+        "id": 71,
+        "name": "Patra Snack (cutting massive colocasia elephant ear leaves)",
+        "status": "available"
+      },
+      {
+        "id": 72,
+        "name": "Fresh Moongfali Boil (pulling peanut bushes from soil)",
+        "status": "available"
+      },
+      {
+        "id": 73,
+        "name": "Makhana Kheer (collecting thorny foxnut pods from pond)",
+        "status": "available"
+      },
+      {
+        "id": 74,
+        "name": "Ganne Ka Ras (cutting thick sugarcane stalks with machete)",
+        "status": "available"
+      },
+      {
+        "id": 75,
+        "name": "Ber (Jujube) Candy (shaking thorny ber tree)",
+        "status": "available"
+      },
+      {
+        "id": 76,
+        "name": "Mumbai Rain-Style Kanda Bhajji (Onion Pakoras) & Smoked Ginger Chai",
+        "status": "active"
+      },
+      {
+        "id": 77,
+        "name": "Aam Panna & Banarsi Chaat (gathering raw green mangoes)",
+        "status": "available"
+      },
+      {
+        "id": 78,
+        "name": "Authentic Lacha Paratha & Paneer Butter Masala (The Dhaba Style)",
+        "status": "active"
+      },
+      {
+        "id": 79,
+        "name": "Fresh Ganna Juice & Sookha Aloo Matar Saloni",
+        "status": "available"
+      },
+      {
+        "id": 80,
+        "name": "Cozy Darjeeling Hill-Style Momos (steamed cabbage & cheese filling)",
+        "status": "available"
+      },
+      {
+        "id": 81,
+        "name": "Crispy Papad Cone Chaat (tangy potato & chickpea, tomato, onion filling)",
+        "status": "available"
+      },
+      {
+        "id": 82,
+        "name": "Crispy Moong Dal Kachori & Sweet Tamarind Chutney",
+        "status": "active"
+      },
+      {
+        "id": 83,
+        "name": "Traditional Chulha Jalebi & Clay Pot Dahi",
+        "status": "active"
+      },
+      {
+        "id": 84,
+        "name": "Tawa Pav Bhaji (The Screaming Tawa)",
+        "status": "active"
+      },
+      {
+        "id": 85,
+        "name": "The Ballooning Bhatura & Dark Pindi Chole",
+        "status": "active"
+      }
     ],
     "weather_mood_layers": [
-      {"id": "A", "type": "Heavy Monsoon Rain", "status": "active"},
-      {"id": "B", "type": "Golden Rural Sunrise", "status": "active"},
-      {"id": "C", "type": "Rainy Midnight Storm", "status": "available"},
-      {"id": "D", "type": "Foggy Winter Morning", "status": "active"},
-      {"id": "E", "type": "Misty Mountain Drizzle", "status": "available"},
-      {"id": "F", "type": "Dusty Summer Afternoon Sesta", "status": "available"},
-      {"id": "G", "type": "Cozy Autumn Twilight", "status": "available"},
-      {"id": "H", "type": "Winter Hearth Night", "status": "available"},
-      {"id": "I", "type": "Overcast Pre-Rain Breeze", "status": "available"},
-      {"id": "J", "type": "Warm Spring Morning", "status": "available"}
+      {
+        "id": "A",
+        "type": "Heavy Monsoon Rain",
+        "status": "active"
+      },
+      {
+        "id": "B",
+        "type": "Golden Rural Sunrise",
+        "status": "active"
+      },
+      {
+        "id": "C",
+        "type": "Rainy Midnight Storm",
+        "status": "available"
+      },
+      {
+        "id": "D",
+        "type": "Foggy Winter Morning",
+        "status": "active"
+      },
+      {
+        "id": "E",
+        "type": "Misty Mountain Drizzle",
+        "status": "available"
+      },
+      {
+        "id": "F",
+        "type": "Dusty Summer Afternoon Sesta",
+        "status": "available"
+      },
+      {
+        "id": "G",
+        "type": "Cozy Autumn Twilight",
+        "status": "available"
+      },
+      {
+        "id": "H",
+        "type": "Winter Hearth Night",
+        "status": "available"
+      },
+      {
+        "id": "I",
+        "type": "Overcast Pre-Rain Breeze",
+        "status": "available"
+      },
+      {
+        "id": "J",
+        "type": "Warm Spring Morning",
+        "status": "available"
+      }
     ],
     "traditional_utensil_accents": [
-      {"id": "X", "tool": "Traditional Clay Handi", "status": "available"},
-      {"id": "Y", "tool": "Heavy Black Iron Kadhai", "status": "active"},
-      {"id": "Z", "tool": "Vintage Brass Tadka Pan", "status": "available"},
-      {"id": "W", "tool": "Rustic Carved Wooden Ladle", "status": "available"},
-      {"id": "U", "tool": "Traditional Stone Sil-Batta (Grinding Slab)", "status": "active"},
-      {"id": "V", "tool": "Vintage Brass Masala Dani (Spice Box)", "status": "available"},
-      {"id": "T", "tool": "Hand-carved Wooden Mathani (Buttermilk Churner)", "status": "active"},
-      {"id": "S", "tool": "Cast Iron Roti Tawa (Flat Griddle)", "status": "active"},
-      {"id": "R", "tool": "Stone Khal-Dasta (Mortar and Pestle)", "status": "available"},
-      {"id": "P", "tool": "Hand-woven Bamboo Winnowing Basket (Supa)", "status": "available"},
-      {"id": "N1", "tool": "Lalten (Kerosene Lantern)", "status": "available"},
-      {"id": "N2", "tool": "Vintage Transistor Radio", "status": "available"},
-      {"id": "N3", "tool": "Hand-woven Palm Leaf Fan (Pankha)", "status": "available"},
-      {"id": "N4", "tool": "Clay Surahi (Water Pot)", "status": "available"}
+      {
+        "id": "X",
+        "tool": "Traditional Clay Handi",
+        "status": "available"
+      },
+      {
+        "id": "Y",
+        "tool": "Heavy Black Iron Kadhai",
+        "status": "active"
+      },
+      {
+        "id": "Z",
+        "tool": "Vintage Brass Tadka Pan",
+        "status": "available"
+      },
+      {
+        "id": "W",
+        "tool": "Rustic Carved Wooden Ladle",
+        "status": "available"
+      },
+      {
+        "id": "U",
+        "tool": "Traditional Stone Sil-Batta (Grinding Slab)",
+        "status": "active"
+      },
+      {
+        "id": "V",
+        "tool": "Vintage Brass Masala Dani (Spice Box)",
+        "status": "available"
+      },
+      {
+        "id": "T",
+        "tool": "Hand-carved Wooden Mathani (Buttermilk Churner)",
+        "status": "active"
+      },
+      {
+        "id": "S",
+        "tool": "Cast Iron Roti Tawa (Flat Griddle)",
+        "status": "active"
+      },
+      {
+        "id": "R",
+        "tool": "Stone Khal-Dasta (Mortar and Pestle)",
+        "status": "available"
+      },
+      {
+        "id": "P",
+        "tool": "Hand-woven Bamboo Winnowing Basket (Supa)",
+        "status": "available"
+      },
+      {
+        "id": "N1",
+        "tool": "Lalten (Kerosene Lantern)",
+        "status": "available"
+      },
+      {
+        "id": "N2",
+        "tool": "Vintage Transistor Radio",
+        "status": "available"
+      },
+      {
+        "id": "N3",
+        "tool": "Hand-woven Palm Leaf Fan (Pankha)",
+        "status": "available"
+      },
+      {
+        "id": "N4",
+        "tool": "Clay Surahi (Water Pot)",
+        "status": "available"
+      }
     ],
     "story_templates": [
-      {"id": "S1", "name": "Storm Outside, Warmth Inside", "status": "active"},
-      {"id": "S2", "name": "Grandmother's Secret Fix", "status": "active"},
-      {"id": "S3", "name": "Ingredient Almost Lost", "status": "available"},
-      {"id": "S4", "name": "Power Cut Cooking", "status": "available"},
-      {"id": "S5", "name": "Festival Prep Rush", "status": "available"},
-      {"id": "S6", "name": "Unexpected Guest Plate", "status": "available"},
-      {"id": "S7", "name": "Childhood Memory Recreated", "status": "available"},
-      {"id": "S8", "name": "Last Papad Problem", "status": "available"},
-      {"id": "S9", "name": "Damp Chulha Challenge", "status": "available"},
-      {"id": "S10", "name": "Market Basket Rescue", "status": "available"},
-      {"id": "S11", "name": "Race Against Rain (Harvesting hook)", "status": "available"},
-      {"id": "S12", "name": "The Stubborn Root Challenge", "status": "available"},
-      {"id": "S13", "name": "Secret Backyard Treasure Hunt", "status": "available"},
-      {"id": "S14", "name": "Morning Dew Plucking Rush", "status": "active"},
-      {"id": "S15", "name": "Evening Snacks", "status": "available"}
+      {
+        "id": "S1",
+        "name": "Storm Outside, Warmth Inside",
+        "status": "active"
+      },
+      {
+        "id": "S2",
+        "name": "Grandmother's Secret Fix",
+        "status": "active"
+      },
+      {
+        "id": "S3",
+        "name": "Ingredient Almost Lost",
+        "status": "available"
+      },
+      {
+        "id": "S4",
+        "name": "Power Cut Cooking",
+        "status": "available"
+      },
+      {
+        "id": "S5",
+        "name": "Festival Prep Rush",
+        "status": "available"
+      },
+      {
+        "id": "S6",
+        "name": "Unexpected Guest Plate",
+        "status": "available"
+      },
+      {
+        "id": "S7",
+        "name": "Childhood Memory Recreated",
+        "status": "available"
+      },
+      {
+        "id": "S8",
+        "name": "Last Papad Problem",
+        "status": "available"
+      },
+      {
+        "id": "S9",
+        "name": "Damp Chulha Challenge",
+        "status": "available"
+      },
+      {
+        "id": "S10",
+        "name": "Market Basket Rescue",
+        "status": "available"
+      },
+      {
+        "id": "S11",
+        "name": "Race Against Rain (Harvesting hook)",
+        "status": "available"
+      },
+      {
+        "id": "S12",
+        "name": "The Stubborn Root Challenge",
+        "status": "available"
+      },
+      {
+        "id": "S13",
+        "name": "Secret Backyard Treasure Hunt",
+        "status": "available"
+      },
+      {
+        "id": "S14",
+        "name": "Morning Dew Plucking Rush",
+        "status": "active"
+      },
+      {
+        "id": "S15",
+        "name": "Evening Snacks",
+        "status": "available"
+      }
     ],
     "character_archetypes": [
-      {"id": "C1", "name": "Grandmother", "status": "active"},
-      {"id": "C2", "name": "Mother-Child Pair", "status": "available"},
-      {"id": "C3", "name": "Elderly Couple", "status": "available"},
-      {"id": "C4", "name": "Young Woman", "status": "active"},
-      {"id": "C5", "name": "Husband-Wife Pair", "status": "active"},
-      {"id": "C6", "name": "Siblings", "status": "available"},
-      {"id": "C7", "name": "Village Cook", "status": "available"},
-      {"id": "C8", "name": "Neighbor Auntie", "status": "available"},
-      {"id": "C9", "name": "Father-Daughter Pair", "status": "available"},
-      {"id": "C11", "name": "Child and Pet Companion", "status": "available"},
-      {"id": "C12", "name": "Traveling Tapri Wallah (Street Tawa Cook)", "status": "active"},
-      {"id": "C13", "name": "Young Man", "status": "available"},
-      {"id": "C14", "name": "Forest Hermit / Sadhu Cook", "status": "available"},
-      {"id": "C15", "name": "Real Sisters", "status": "available"}
+      {
+        "id": "C1",
+        "name": "Grandmother",
+        "status": "active"
+      },
+      {
+        "id": "C2",
+        "name": "Mother-Child Pair",
+        "status": "available"
+      },
+      {
+        "id": "C3",
+        "name": "Elderly Couple",
+        "status": "available"
+      },
+      {
+        "id": "C4",
+        "name": "Young Woman",
+        "status": "active"
+      },
+      {
+        "id": "C5",
+        "name": "Husband-Wife Pair",
+        "status": "active"
+      },
+      {
+        "id": "C6",
+        "name": "Siblings",
+        "status": "available"
+      },
+      {
+        "id": "C7",
+        "name": "Village Cook",
+        "status": "available"
+      },
+      {
+        "id": "C8",
+        "name": "Neighbor Auntie",
+        "status": "available"
+      },
+      {
+        "id": "C9",
+        "name": "Father-Daughter Pair",
+        "status": "available"
+      },
+      {
+        "id": "C11",
+        "name": "Child and Pet Companion",
+        "status": "available"
+      },
+      {
+        "id": "C12",
+        "name": "Traveling Tapri Wallah (Street Tawa Cook)",
+        "status": "active"
+      },
+      {
+        "id": "C13",
+        "name": "Young Man",
+        "status": "available"
+      },
+      {
+        "id": "C14",
+        "name": "Forest Hermit / Sadhu Cook",
+        "status": "available"
+      },
+      {
+        "id": "C15",
+        "name": "Real Sisters",
+        "status": "available"
+      }
     ]
   },
   "history_log": [
@@ -274,6 +827,20 @@
       "best_hook_type": "High-Friction Sensory Hook",
       "frame_1_score": 10,
       "recommended_length_seconds": 60
+    },
+    {
+      "timestamp": "2026-06-25T16:01:09Z",
+      "series_name": "A Day in Village Life",
+      "episode": 5,
+      "combination_used": "85+B+Y+S14+C2",
+      "dish": "The Ballooning Bhatura & Dark Pindi Chole",
+      "weather": "Golden Rural Sunrise",
+      "utensil": "Heavy Black Iron Kadhai",
+      "story_template": "Morning Dew Plucking Rush",
+      "character_archetype": "Mother-Child Pair",
+      "best_hook_type": "Food Texture Hook",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 50
     }
   ],
   "post_upload_analytics": []

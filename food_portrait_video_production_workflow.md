@@ -11,9 +11,9 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
 - Total Duration: exactly 40, 45, or 50 seconds total. Do not output 60 or any other duration. Use 40-45 seconds for clean, dense fast stories, and 50 seconds when an extra beat is needed for the payoff.
 - Part Structure: split the selected duration into 4 or 5 self-contained sequential parts. The maximum duration per section is strictly 10 seconds; each part must have a clear retention job and timestamped beat map that adds up to the selected duration.
 - Visual Style: Hybrid Style. Characters must have a 3D Ghibli-style character animation look (soft clay-sculpted features, large expressive eyes, simple outlines, clean non-photoreal hands, and no realistic skin texture). Dishes and Food must have a 90% realistic look (photorealistic food textures, glistening oils/sauces, realistic volumetric steam, and highly appetizing details). Use high-contrast, vibrant Indian colors, and rich volumetric lighting.
-- Strict Voice Rule: No dialogue, character speech, or lip-sync in any language inside the video generator prompts. However, a very minimal, warm background voiceover, strictly in Hindi only (1-2 short, nostalgic poetic lines max, e.g., "दादी के हाथ का स्वाद और बारिश की वो बूंदें..."), may be optionally generated to enhance the cozy atmosphere. No mouth movement is allowed on screen.
-- No Spoken Audio Rule: No spoken audio between characters of any kind is allowed (dialogue, whispering, verbal calls, crowd chatter, market chatter, radio voices, lyrics, chanting, singing with words, TTS, lip-sync, mouth-moving speech, or unclear speech artifacts). The only exception is the very minimal, warm background voiceover strictly in Hindi (1-2 cozy, nostalgic poetic lines max) that must never cover the tactile ASMR foley.
-- Audio Rule: Every sound (except the allowed minimal Hindi background voiceover) must be scene-locked to a visible object or action. Use strict food ASMR foley as the primary audio style. Music is optional and must stay extremely low if used[cite: 6].
+- Strict Voice Rule: No dialogue, character speech, voiceovers, or lip-sync in any language. There must be absolutely NO spoken words of any kind.
+- No Spoken Audio Rule: No spoken audio of any kind is allowed anywhere in the video. This includes: no dialogue, whispering, verbal calls, crowd chatter, market chatter, radio voices, lyrics, chanting, singing with words, TTS, lip-sync, mouth-moving speech, unclear speech artifacts, or background voiceovers. The audio must be PURE ASMR.
+- Audio Rule: Every sound must be scene-locked to a visible object or action. Use strict food ASMR foley as the primary audio style. Music is optional and must stay extremely low if used[cite: 6].
 - YouTube Goal: Optimize for `Stayed to watch >80%` as an internal creative target. Do not claim this is guaranteed. Treat `Engaged views`, `Viewed vs. swiped away`, average percentage viewed, replays, shares, likes, and specific memory/food comments as stronger diagnostics than public view count alone.
 
 ## Strict Scene-Locked Sound Rule
@@ -21,7 +21,7 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
 - Do not use generic ambience as a substitute for visible sound. If rain is heard, rain must be visible hitting a roof, leaves, umbrella, puddle, window, soil, or utensil. If chopping is heard, the knife, board, hand motion, and ingredient must be visible.
 - Use sound only when its source appears on screen or is directly implied by an on-screen event.
 - Keep music low and secondary. Music must never replace practical foley and must leave space for rain, cutting, sizzling, steam, utensil hits, footsteps, cloth movement, basket handling, chulha crackle, water pour, ladle scrape, plate placement, or papad crunch.
-- Forbid off-screen speech, market chatter, crowd voices, radio, verbal calls, chanting, singing, or any clear spoken words in any language, except for the allowed minimal Hindi background voiceover.
+- Forbid off-screen speech, market chatter, crowd voices, radio, verbal calls, chanting, singing, voiceovers, or any clear spoken words in any language. Absolutely NO exceptions.
 - Forbid spoken audio between characters even when it is faint, background, stylized, or implied. If a sound could be interpreted as character words, remove it.
 - Allowed non-vocal human sounds: wordless laughter, gasp, breath, or delighted reaction only when the character expression and body movement visibly match it.
 - Each part must include at least 3 practical foley layers when available: environment layer, character/action layer, and food/utensil layer.
@@ -32,7 +32,7 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
 ## Visual Style Lock
 - Every image prompt and every video part prompt must explicitly lock the Hybrid Style by including: `[For characters: 3D stylized character animation style, soft clay-sculpted look, large expressive eyes, simple clean outlines, non-photorealistic skin, clean stylized hands] [For food: 90% realistic food photography style, highly detailed photorealistic textures, glistening oils, shimmering sauces, realistic volumetric steam, highly appetizing details] [For scene/lighting: high-contrast cinematic lighting, vibrant Indian color palette, rich monsoon greens, warm kitchen golds, deep clay reds, bright spice colors, volumetric light, cinematic 9:16 portrait composition]`.
 - Do not let any part drift into flat 2D style, photorealistic humans, live-action characters, dull grey realism, low-saturation melancholy, 3D plastic render, or washed-out documentary footage.
-- Strict Prompt Safety Rule: Never include brand names or copyrighted studio names (such as "Ghibli", "Studio Ghibli", "Pixar", or "Disney") in any generated image or video prompt, as they will trigger safety/copyright violation filters on AI models. Always use non-copyrighted descriptive terms instead (e.g. "3D stylized character animation, clay-sculpted look").
+- Strict Prompt Safety Rule: Never include brand names or copyrighted studio names (e.g. "Ghibli", "Pixar"). Additionally, NEVER use violent, aggressive, or harmful keywords (e.g., "violently", "aggressively", "slap", "hit", "smash", "kill", "blinding", "explosive", "blood", "attack", "die") in ANY image or video prompt, as they will instantly trigger AI safety moderation filters. Use safe, kinetic words instead (e.g., "rapidly", "swiftly", "energetically", "intensely", "brightly").
 - Even in rain, fog, midnight, or storm moods, preserve strong color separation and visual readability: bright clothing accents, glowing lamps/firelight, saturated food colors, glossy wet surfaces, and clear silhouettes.
 - Food texture must remain highly appetizing, glistening, and 90% realistic: bubbling ghee, glossy tadka, steam shafts, bright vegetables, textured clay/brass/iron utensils, crisp papad, or other dish-specific sensory detail.
 - Character design must stay stylized and non-photorealistic: 3D stylized character animation style, soft clay-sculpted faces, large expressive eyes, simple outlines, clean non-photorealistic hands, and no realistic skin texture or live-action look.
@@ -58,20 +58,20 @@ The handoff must include:
 The package is not acceptable if these fields contradict each other, disappear after the starting still, ignore the selected story template, ignore the best hook chosen by the trend package, choose a duration other than 40, 45, 50, or 60 seconds, or soften into a scenic mood opening.
 
 ## YouTube Shorts Retention Gates
-- The first frame (first 0.5s) must start with a rapid, high-sensory "Hook-Ahead" (Pre-Hook) visual flash of the finished, delicious plated dish (e.g., steam rising from a torn poori, a food pull, or bubbling gravy) to stop the scroll, before immediately transitioning at 0.6s to the close-up, tactile harvesting/sourcing action. Do not open with only a wide scenic shot, empty atmosphere, tiny distant characters, generic quote, or delayed reveal.
-- Do not open with a scenic-first zoom-out, wide establishing shot, or delayed pan-in. Any zoom-out, pull-back, pan-in, or environment reveal must begin on a clear foreground action, food object, visible sound source, or emotional expression; reveal the colorful environment only after the hook is readable.
+- The first frame (first 0.5s) must start with a mandatory "Ultimate Payoff Flash"—a rapid, high-sensory visual flash of the finished, most satisfying moment of the dish (e.g., the gooey bread dip, the cheese pull, the crispy bite) to stop the scroll. At 0.6s, immediately transition to a Frame-1 Human Anchor (intense eyes, weathered hands, clear emotion) and the tactile sourcing action. This sourcing step must use "Vibrant Farm/Market Sourcing (No Dull Mud)", establishing extreme "Freshness Satisfaction" via a hyper-vibrant context (e.g., bright red tomato on a lush green vine). Do not open with only a wide scenic shot, empty atmosphere, tiny distant characters, generic quote, or delayed reveal.
+- Enforce "Micro-Environmental Reveals (No Wide Shots)": Do not use wide pull-backs or scenic establishing shots (they look cluttered on 9:16). Build the world through tight environmental interactions right next to the food (e.g., raindrops bouncing off the hot tawa). Enforce "Dynamic Camera Moves" (e.g., whip-pan, tracking shot) and extreme lighting contrast (e.g., golden firelight cutting through blue monsoon shadows).
 - The first 1.5 seconds must pass the swipe-away test with one dominant readable event: the 0.5s Hook-Ahead, followed by spilling lentils, a basket nearly getting soaked, a clay lid jumping from steam, papad crackling, rain slapping an umbrella, a child catching a falling ingredient, or another dish-specific action.
 - By 3 seconds, the viewer must have a reason to stay: an unfinished task, a tiny problem, a playful character reaction, a cooking promise, or a clear question such as "will they save the ingredients from the rain?" or "what will they cook with this?"
 - Every Short must be exactly 40, 45, or 50 seconds. To avoid the "Too Cozy" trap, you must dynamically research and generate a Dish-Specific Mini-Hook every 7-12 seconds throughout the video. These cannot be random or repetitive. They must be deeply researched visual/audio spikes unique to the specific recipe (e.g., massive steam bloom, fierce tadka crackle, bright spice color pop) to give viewers a fresh reason to keep watching.
 - Each video part (e.g., 0-10s) must consist of a rapid, rhythmic sequence of 3-5 distinct cinematic cuts/angles. The visual cuts must explicitly synchronize with the ASMR audio spikes (e.g., a fast sequence of *chop-chop-chop* sounds matched to three rapid visual cuts). This rhythmic editing makes the detailed step-by-step recipe highly entertaining and maximizes STW (Stayed To Watch) retention without relying on text overlays.
 - The frame-1 score must be 8 or higher. If the supplied trend package scores below 8, revise the hook before writing production prompts.
 - Use this mandatory 5-beat story spine:
-  - 0-4s: sourcing/harvesting process hook (starting with 0.5s Hook-Ahead, then pulling fresh herbs, plucking chilies, selecting tomatoes from a shop/market basket) with a visible sound source and clear story question.
+  - 0-4s: Vibrant sourcing process hook (starting with 0.5s Ultimate Payoff Flash, then Frame-1 Human Anchor plucking/selecting from a hyper-vibrant farm or market) with a visible sound source and clear story question.
   - 4-12s: transition to kitchen, washing/cleaning ingredients, and early prep collaboration (story/relationship layered concurrently).
-  - 12-25s: cooking setup & preparation obstacle directly related to the recipe steps (e.g. stove wind, spice spills) with one pattern interrupt between 15-20s, and a mid-video choice overlay/comment trigger (at 18-22s). The "micro-problem" must blend a physical obstacle with a silent character-driven gesture of care.
-  - 25-45s: cooking transformation climax (frying, boiling, sizzling) with at least one strong mid-video re-hook between 28-35s.
-  - Final segment: emotional serving payoff, visual comment trigger, and mandatory Action-Loop within the selected 40s, 45s, or 50s duration.
-- Include a mandatory mid-video re-hook between 28-35s: tadka burst, steam reveal, clay lid rattle, ghee melt, papad crack, ingredient color reveal, or a clear character reaction.
+  - 12-25s: cooking setup with a "Visible Micro-Crisis" directly related to the recipe (e.g. heavy rain threatening the fire, wind blowing spices away). It must include a strict "Human Pattern Interrupt" between 15-20s (e.g., character wiping sweat from a brow, pulling gamcha tight), and a mid-video choice overlay/comment trigger (at 18-22s). The micro-crisis must blend the physical obstacle with a silent character-driven gesture of care.
+  - 25-45s: cooking transformation climax with a strict "30-Second Climax Twist" between 28-32s (dynamically researched per dish: e.g., pan tossing, dhungar smoking, massive tadka flash). This twist must include an "ASMR Spike" where the audio texture drastically changes (e.g., from sizzling to violent crackle).
+  - Final segment: emotional serving payoff, a satisfying eating/tasting reaction shot, visual comment trigger, and mandatory Action-Loop within the selected 40s, 45s, or 50s duration.
+- Include a mandatory 30-Second Climax Twist between 28-32s: it must be a drastic technique (pan toss, dhungar, tadka), extreme color shift, or violent texture break (smashing papad) that acts as an algorithmic trap to prevent the 30-second drop-off.
 - Include a mandatory pattern interrupt between 15-20s: lid jump, papad break, lamp flicker, spice tin spill, steam reveal, rolling ingredient, sudden rain hit, or another story-specific visual disruption.
 - Introduce a mid-video visual comment overlay/choice poll (e.g., "Ghee or No Ghee?", "Poori or Rice?") at the 18-22s mark, in addition to the ending visual comment trigger, to capture engagement from early drop-off viewers.
 - The title, first frame, and first overlay all describe the same core moment. Do not let the title promise one dish/mood while the first frame shows a vague or unrelated setup.
@@ -80,7 +80,7 @@ The package is not acceptable if these fields contradict each other, disappear a
   - Part 1: harvesting/sourcing process hook & kitchen transition (0-12s).
   - Part 2: kitchen preparation, washing, & process-integrated micro-problem (12-25s).
   - Part 3: frying/cooking climax & sensory transformation (25-40s).
-  - Part 4: cozy plating, serving payoff, and Action-Loop (35-50s depending on selected total duration).
+  - Part 4: cozy plating, serving payoff, an eating/tasting reaction, and Action-Loop (35-50s depending on selected total duration).
   - Part 5, only when used: extra preparation steps, serving reveal, comment trigger, or Action-Loop (e.g., if a 50s Short uses an extra beat).
 - Prefer a memory-rich medium or medium-wide first frame over an extreme close-up when it helps show the characters, weather, ingredient, and sound source together.
 - The ending must repay the opening hook with a specific payoff and execute an Action-Loop into the first frame (the last action visually flows back directly into the opening action). Avoid hard-stop endings.
@@ -100,7 +100,7 @@ The package is not acceptable if these fields contradict each other, disappear a
 - The story must begin with a close-up, tactile harvesting or market-sourcing process step (e.g. plucking fresh herbs from the farm garden or selecting tomatoes from a shop basket) in Frame 1. The characters, weather, and mood are introduced and layered around this sourcing process immediately.
 - The sourcing/harvesting journey must feel highly tactile, involving actions like pulling roots, washing off soil, shaking rain off leaves, or carrying fresh baskets into the kitchen chulha area.
 - Sourcing action must be present in the very first frame. Do not open with slow scenic shots or passive character moments.
-- The emotional arc should be: sourcing process hook & character intro -> kitchen transition & wash -> shared preparation task with micro-problem -> cozy cooking climax -> warm serving/payoff -> loop back to the process steam/elements.
+- The emotional arc should be: sourcing process hook & character intro -> kitchen transition & wash -> shared preparation task with micro-problem -> cozy cooking climax -> warm serving & eating/tasting payoff -> loop back to the process steam/elements.
 - Keep the selected lead character(s) expressive through gesture, posture, and action only. Do not include speech, lip-sync, dialogue, captions spoken by characters, or mouth-moving conversation.
 - Give the selected lead character(s) a tiny entertaining objective or problem tied to the environment: save dry ingredients from rain, catch rolling vegetables, find the right utensil before the storm gets stronger, light the chulha in damp weather, or plate the food before the power-cut lamp fades.
 - The micro-problem must be visible within the first 3 seconds and must continue to matter until it is paid off by cooking, serving, or loop-back.
@@ -115,12 +115,12 @@ The package is not acceptable if these fields contradict each other, disappear a
 ## Required Output Structure
 The final generated asset bundle must always be returned in Markdown format and saved under the `output/` folder relative to the workspace root.
 
+**Configuration Matrix Used:** List the exact IDs and names of the Dish, Weather, Utensil, Story Template, and Character Archetype used from `food_series_config.json`.
+
 1. Title Options
    - Provide 3 distinct options (incorporating high-intent searchable culinary keywords and subtle emojis)[cite: 3]
    - Clearly mark 1 option as 'Best Upload Title' (strictly optimized for click-through and under 60 characters)[cite: 3]
    - The Best Upload Title must align with the frame-1 image and opening overlay.
-
-2. Distribution Mode
    - Specify distribution type (Default: Feed-first)[cite: 3]
 
 3. Description For Short
@@ -152,7 +152,8 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Generate independent video prompts for every part (e.g., Part 1, Part 2, Part 3, etc.).
    - CRITICAL REQUIREMENT: The video prompts must explicitly detail every step of the authentic recipe preparation and cooking sequence in proper order. Do not skip culinary steps for the sake of the montage.
    - For every part, output the exact start and end seconds in the header (e.g., `### Part 2 (4s - 12s)`).
-   - Independent AI Video Generator Prompt: [Full prompt incorporating the continuity lock, exact action, authentic recipe step, lighting, and foley matching the starting still and other parts].
+   - Independent AI Video Generator Prompt: [Full prompt incorporating the continuity lock, exact action, authentic recipe step, lighting, and foley matching the starting still and other parts. MUST END WITH EXACTLY: No speaking, no voiceover, no dialogue, no mouth movement].
+   - Scene-Locked Foley Cues: List the specific timestamped audio sound effects that occur within this exact part as key-value pairs (e.g., `[00.0s-00.5s]: Rapid deep-fry sizzle and crackle`).
    - Hook Bakeoff Used: list Hook Candidate A, Hook Candidate B, Hook Candidate C, and the Best Hook Chosen from the trend package.
    - Best Hook Execution: confirm the starting still and Part 1 frame-1 image execute the chosen hook exactly, including first motion, visible sound source, 3-second reason-to-stay, swipe-away risk, and first-frame fix.
    - Camera Opening Rule: confirm there is no scenic-first zoom-out or delayed establishing shot. If the prompt uses a zoom-out, pull-back, pan-in, or environment reveal, it must start on foreground action and reveal the wider colorful environment only after the hook is readable.
@@ -166,7 +167,7 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Micro-Problem & Payoff: define the tiny entertaining problem, where it appears in the first 3 seconds, how it escalates, and how it pays off.
    - Dynamic Mini-Hook Map (Every 7-12s): list every deeply researched, dish-specific visual/audio spike at 7-12s, 15-20s, 22-28s, 30-38s, etc., across the video to prevent pacing dips.
    - Pattern Interrupt (15-20s): define the exact visual disruption and where it appears.
-   - Mid-Video Re-Hook: define the exact 28-35s sensory or character re-hook.
+   - 30-Second Climax Twist: define the exact 28-32s dynamic technique (e.g., pan toss, dhungar, tadka, color/texture break) and its corresponding ASMR spike.
    - Visual Comment Trigger: define the specific final visual question viewers can answer in comments.
    - AI Artifact Guardrails: list episode-specific guardrails for face consistency, clothing consistency, hand count, utensil stability, food stability, no text artifacts, no mouth movement, and no unplanned extra characters.
    - Part 1 Prompt ([exact timestamps] - Harvesting/Sourcing Process Hook & Kitchen Entry)[cite: 6]
@@ -178,7 +179,7 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Part 3 Prompt ([exact timestamps] - Frying Climax & Culinary Transformation)[cite: 6]
    - Part 3 End Frame / Handoff[cite: 6]
    - Part 4 Start Frame / Handoff[cite: 6]
-   - Part 4 Prompt ([exact timestamps] - Cozy Plating, Serving, and Action-Loop Payoff)[cite: 6]
+   - Part 4 Prompt ([exact timestamps] - Cozy Plating, Serving, Eating/Tasting, and Action-Loop Payoff)[cite: 6]
    - Part 4 End Frame / Handoff[cite: 6]
    - Part 5 Prompt ([exact timestamps] - Serving Reveal, Comment Trigger, and Action-Loop): write `Not needed` unless the selected duration requires a fifth part.
    - Final Part End Frame / Action-Loop Handoff[cite: 6]
@@ -190,12 +191,8 @@ The final generated asset bundle must always be returned in Markdown format and 
    - Strict ASMR Foley Plan detailing foreground foley, texture sounds, weather sounds, utensil sounds, fire/steam sounds, serving sounds, optional ultra-low music bed, and sounds explicitly forbidden.
    - Global audio track map detailing mood, optional ultra-low instrumental tone, and a timestamped list of exact scene-locked foley sound layers[cite: 3, 6].
    - Must verify every listed sound has a visible source in the corresponding Part prompt.
-   - Must separate sounds into: `Environment`, `Character/Movement`, `Food/Utensil`, `Music Bed`, and `Hindi Background Voiceover (Post-Production Layer Only)`.
+   - Must separate sounds into: `Environment`, `Character/Movement`, `Food/Utensil`, and `Music Bed`. Do NOT include any voiceover section.
    - Must state that strict food ASMR foley is primary and music is optional, extremely low, and never allowed to cover tactile foley.
-   - Must include the `Hindi Background Voiceover (Post-Production Layer Only)` section containing:
-     * Line 1 with timestamp [02.0s - 06.0s] (1 warm, nostalgic Hindi poetic line)
-     * Line 2 with timestamp [42.0s - 46.0s] (1 warm, nostalgic Hindi poetic line)
-     * Explicit instruction stating these lines are strictly for audio editing/recording in post-production and must never be included in the AI video generator prompts.
    - Must explicitly state: no off-screen character speech, no character dialogue, no verbal calls, no market chatter, no radio, no singing, no TTS, no character lip-sync.
    - Must explicitly state: no spoken audio between characters of any kind.
 
@@ -213,7 +210,7 @@ The final generated asset bundle must always be returned in Markdown format and 
 
 16. Retention Audit
    - Score the package against the internal `Stayed to watch >80%` target.
-   - Include: first-frame clarity, frame-1 score, first motion strength, visible sound source, 3-second reason-to-stay, selected duration fit, retention beat density every 5-7 seconds, 15-20s pattern interrupt strength, mid-video re-hook strength, title/frame/overlay alignment, visual comment trigger, pacing risk, loop-back strength, and one alternate first-1.5-second hook variant.
+   - Include: first-frame clarity, frame-1 score, first motion strength, visible sound source, 3-second reason-to-stay, selected duration fit, retention beat density every 5-7 seconds, 15-20s pattern interrupt strength, 30-second climax twist strength, title/frame/overlay alignment, visual comment trigger, pacing risk, loop-back strength, and one alternate first-1.5-second hook variant.
 
 17. Visual Style QA
    - Confirm that every still prompt and every part prompt explicitly preserves the Hybrid Style: 3D stylized character animation style for characters, 90% realistic food photography style for dishes, high contrast, vibrant Indian colors, rich volumetric lighting, and appetizing food texture. Verify that no brand names (e.g. Ghibli, Pixar) are present in any generated prompt text.
@@ -229,3 +226,4 @@ The final generated asset bundle must always be returned in Markdown format and 
 
 19. AI Artifact QA
    - Confirm every image and video prompt includes guardrails against changing character face, clothing drift, extra hands, melting utensils, food morphing into unrelated objects, text artifacts, mouth movement, and unplanned extra characters.
+   - Confirm NO violent, aggressive, or policy-violating words (e.g. violent, slap, aggressive, explosion) are used in any prompt.
