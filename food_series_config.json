@@ -841,6 +841,34 @@
       "best_hook_type": "Food Texture Hook",
       "frame_1_score": 10,
       "recommended_length_seconds": 50
+    },
+    {
+      "timestamp": "2026-06-26T17:17:28Z",
+      "series_name": "A Day in Village Life",
+      "episode": 6,
+      "combination_used": "17+W(Fog)+U(Iron)+S(Frosty)+C(Elderly)",
+      "dish": "Methi Malai Matar (The Frosty Morning Harvest)",
+      "weather": "Freezing Winter Fog",
+      "utensil": "Heavy Black Iron Kadhai",
+      "story_template": "The Frosty Morning Harvest",
+      "character_archetype": "Elderly Village Grandfather",
+      "best_hook_type": "Macro Portal Harvest",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 50
+    },
+    {
+      "timestamp": "2026-06-26T19:42:20Z",
+      "series_name": "A Day in Village Life",
+      "episode": 7,
+      "combination_used": "14+W(Sunny)+U(Kadhai)+S(LazySat)+C(Couple)",
+      "dish": "Gajar Ka Halwa (The Lazy Saturday Surprise)",
+      "weather": "Sunny Lazy Weekend Morning",
+      "utensil": "Heavy Black Iron Kadhai",
+      "story_template": "The Lazy Saturday Surprise",
+      "character_archetype": "Young Husband & Wife",
+      "best_hook_type": "Slice-of-Life Context",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 50
     }
   ],
   "post_upload_analytics": []
