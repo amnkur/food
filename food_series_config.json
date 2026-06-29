@@ -430,6 +430,31 @@
         "id": 85,
         "name": "The Ballooning Bhatura & Dark Pindi Chole",
         "status": "active"
+      },
+      {
+        "name": "Crispy Paper Dosa (The Golden Roll)",
+        "status": "active",
+        "id": 86
+      },
+      {
+        "name": "Aloo Tikki Chaat (The Sizzling Smashing Tawa)",
+        "status": "active",
+        "id": 87
+      },
+      {
+        "name": "Pani Puri (The Hollow Crunch)",
+        "status": "available",
+        "id": 88
+      },
+      {
+        "name": "Malai Kofta (The Melting Cream)",
+        "status": "available",
+        "id": 89
+      },
+      {
+        "id": 90,
+        "name": "Steaming Idli & Sambar (The Green Chutney Dip)",
+        "status": "available"
       }
     ],
     "weather_mood_layers": [
@@ -631,6 +656,18 @@
         "id": "S15",
         "name": "Evening Snacks",
         "status": "available"
+      },
+      {
+        "id": "S8",
+        "description": "The Midnight Craving Fix"
+      },
+      {
+        "id": "S9",
+        "description": "The Grandchild's Return"
+      },
+      {
+        "id": "S10",
+        "description": "The Monsoon Balcony Shelter"
       }
     ],
     "character_archetypes": [
@@ -703,6 +740,18 @@
         "id": "C15",
         "name": "Real Sisters",
         "status": "available"
+      },
+      {
+        "id": "C7",
+        "description": "The Strict but Loving Grandmother (Dadi/Nani)"
+      },
+      {
+        "id": "C8",
+        "description": "The Tired College Student"
+      },
+      {
+        "id": "C9",
+        "description": "The Tapri Master (Chacha)"
       }
     ]
   },
@@ -869,6 +918,48 @@
       "best_hook_type": "Slice-of-Life Context",
       "frame_1_score": 10,
       "recommended_length_seconds": 50
+    },
+    {
+      "timestamp": "2026-06-27T00:53:36Z",
+      "series_name": "A Day in Village Life",
+      "episode": 8,
+      "combination_used": "2+W(Monsoon)+U(Ladle)+S(SundayFeast)+C(Couple)",
+      "dish": "Dal Tadka (The Sizzling Comfort Bowl)",
+      "weather": "Monsoon, Lazy Weekend Afternoon (Rain/Thunderstorm)",
+      "utensil": "Iron Tadka Ladle & Earthen Pot",
+      "story_template": "The Sunday Feast",
+      "character_archetype": "Young Husband & Wife",
+      "best_hook_type": "Sensory Sizzle Hook",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 60
+    },
+    {
+      "timestamp": "2026-06-27T20:23:46Z",
+      "series_name": "A Day in Village Life",
+      "episode": 9,
+      "combination_used": "86+A+S+U+S1+C5",
+      "dish": "Crispy Dosa & Sambar (The Monsoon Courtyard)",
+      "weather": "Heavy Monsoon Rain",
+      "utensil": "Cast Iron Roti Tawa",
+      "story_template": "Storm Outside, Warmth Inside",
+      "character_archetype": "Young Husband & Wife",
+      "best_hook_type": "Millisecond-1 Shock (The Mud Splash)",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 60
+    },
+    {
+      "timestamp": "2026-06-28T06:47:45Z",
+      "series_name": "A Day in Village Life",
+      "episode": 10,
+      "combination_used": "87+D+U+S11+C5",
+      "dish": "Aloo Tikki Chaat (The Frosty Harvest)",
+      "weather": "Foggy Winter Morning",
+      "utensil": "Cast Iron Roti Tawa & Stone Sil-Batta",
+      "story_template": "Race Against Rain (Harvesting hook)",
+      "character_archetype": "Young Husband & Wife",
+      "best_hook_type": "Millisecond-1 Shock (The Mud Pull)",
+      "frame_1_score": 10,
+      "recommended_length_seconds": 60
     }
   ],
   "post_upload_analytics": []

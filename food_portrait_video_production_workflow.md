@@ -13,11 +13,14 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
     - **Viral Narrative (STW & Retention):** Before creating the story arc, you MUST research current high-performing aesthetic/cozy short-form video trends on the web. You must identify specific emotional tropes and story structures that are proven to yield **>90% Swipe-To-Watch (STW)** and **>90% Core Retention**. Act 1 must be built entirely around these data-backed, high-attention viral triggers.
 - 10. Story-Driven Flow State Generation
     - We must generate a cohesive, **Character-Driven 3-Act Narrative**, not just a recipe. The food is just the excuse for the slice-of-life story.
-    - **Act 1: The Context (0-20s):** The first two prompts MUST be packed with **High-Attention Emotional Tropes** (e.g., romantic affection, a cute pet, a relatable cozy struggle). Mechanical actions (like just walking or digging) do not hold Swipe-to-Watch (STW) attention. Build the parasocial bond immediately before cooking starts.
-    - **Act 2: The Preparation (20-45s):** The washing, chopping, and cooking ASMR.
-    - **Act 3: The Payoff & Resolution (45-60s):** Serving, eating reaction, and a final closing establishing shot.
+    - **Act 1: The Sourcing Hook & Story Intro (0-20s):** Prompt 1 (0-10s) MUST combine the food visual with the emotional parasocial bond using the **Pull-Back Reveal** technique. Frame 0 opens on a 3-second Extreme Macro of RAW food at the source to stop the scroll, then the camera dynamically PULLS BACK to reveal the character and emotional trope (e.g., pulling back from rain on an onion to reveal the husband returning home).
+    - **Act 2: The Preparation (20-45s):** The washing, chopping, and hypnotic cooking ASMR.
+    - **Act 3: The Payoff (45-60s):** Serving, eating reaction, and the Infinite Bite loop closure.
     - **THE COPY-PASTE PROMPT STRUCTURE:** The 60-second video must be grouped into **6 Master Copy-Paste Prompts** (10s each) so the user can easily paste them into their AI generator.
+        - **The 0.5s Character Micro-Hook Rule:** To maintain parasocial connection during the long 10-second ASMR cooking clips (Act 2), you MUST insert a directive for a rapid 0.5s visual flash of the character's face or body every 5-8 seconds (e.g., "Cut to a 0.5s flash of the wife smiling as she stirs"). Do not just show hands for 10 seconds straight.
+        - **Multi-Action Prep Rule (Act 1/2):** A 10-second preparation clip must NOT statically focus on a single ingredient for the entire duration. It must describe a dynamic multi-action sequence (e.g., slicing pyaaj, then immediately panning to washing rice in a brass bowl) to create visual momentum and accurately reflect the recipe's complexity.
         - **Slow, Detailed Pacing Requirement:** To prevent these 10s clips from looking "still or boring" while maintaining a cozy vibe, each Master Prompt MUST describe a **slow, highly detailed, deliberate sequence of actions or a slow cinematic camera movement** (e.g., "Camera pans slowly from the sleeping husband to the wife walking gently..."). Do not use words like "fast-paced" or "rapid" in the AI prompts, as it destroys the cozy aesthetic.
+        - **Mega-Prompts:** Your prompts must be highly detailed "Mega-Prompts" (massive paragraphs) that explicitly dictate character clothing, environmental textures, lighting, and camera movement all at once.
         - **Processional Rhythm Mapping:** Create the 3-phase auditory arc (Minimalist -> Heavy/Rhythmic -> Viscous/Violent). 2D cell-shaded watercolor style. High-contrast cinematic lighting, dark moody color grading with glowing warm amber undertones. **No 3D, no clay-sculpted looks, no live-action, no photorealistic human skin.** The food textures (oils, sauces) may be highly detailed, but the global geometry is flat 2D cinematic anime.
 - Format: Portrait 9:16 aspect ratio[cite: 6].
 - Total Duration: exactly 60 seconds total.
@@ -29,25 +32,34 @@ Convert the user's analyzed food trend package into a complete, ready-to-publish
 - The audio landscape must be built using a dual-band structure:
   - **The Constant Bed (-12dB):** A continuous, uninterrupted 50-second sound blanket (e.g., looping thunderstorm noise, crackling wood fire). This serves as a psychological white-noise anchor. It completely masks digital line-hiss and silence between clip cuts, driving unconscious user calm.
   - **The Transient Pop (-3dB to -6dB):** High-frequency, sharp acoustic impacts placed every 2 to 3 seconds to act as behavioral attention resets (e.g., a heavy stone thud, sudden oil sizzle, crisp knife snap).
+  - **Continuous Rhythmic Mid-Tones:** To prevent "audio dead air" between pops, you MUST mandate continuous Foley textures (e.g., `[4.0s - 8.0s] Continuous rhythmic, wet crunching of chopping onions`) to bridge the audio timeline during 10-second clips.
 - Every video part must include a `Scene-Locked Foley Cues` list detailing the exact timestamped transient pops for that part.
 - Do not use generic, invisible room tone or music risers. 
 - Forbid all spoken audio (no voiceovers, no chatter, no whispers).
 
 ## Visual Style Lock
 - **THE EXTREME AESTHETIC SPLIT:** You must mathematically force the AI to split the style between characters and food. This contrast is the viral hook.
+- **Strict Indian Demographics Lock:** To prevent the AI from generating generic Japanese anime characters, you MUST explicitly define the characters as Indian in every prompt (e.g., "young Indian village woman, brown skin, wearing a simple cotton saree, bindi"). 
+- **Mandatory Village Environment:** Every scene must explicitly anchor the rustic background (e.g., "traditional Indian mud kitchen, earthen chulha, rustic brass utensils, mud walls") so the AI never defaults to a modern environment.
 - **For Characters:** MUST BE 100% FLAT 2D. Use keywords: `Flat 2D hand-drawn anime vector illustration, thick cartoon outlines, perfectly flat vector colors, 1990s Japanese anime aesthetic, flat cell-shading`. ABSOLUTELY NO photorealism, no natural skin, no 3D for humans.
 - **For Food & Environments:** MUST BE 100% HYPER-REALISTIC. Use keywords: `Highly appetizing photorealistic food, hyper-detailed environment, glistening cinematic textures, natural lighting on food.`
+- **The 9:16 Macro Framing Law:** Because this is a vertical portrait video, wide shots of kitchens destroy food texture visibility. For Act 2 (Preparation/Cooking), you MUST mandate Extreme Macro Close-ups (e.g., `lens physically inside the pan`, `extreme macro close-up filling 80% of the frame`) so the viewer can see the microscopic hyper-realistic details of the food.
 - **Cinematic Depth of Field:** Enforce strict bokeh to separate foreground from background (e.g., `aggressive depth of field, blurred watercolor background wash, razor-sharp foreground focus`).
 - **Anime Hand Strictness:** Explicitly force AI to avoid uncanny valley hands (e.g., `minimalist 2D cell-shaded hands, simple clean lines, no detailed knuckles`).
 - Strict Prompt Safety Rule: Never include brand names or copyrighted studio names (e.g. "Ghibli", "Disney", "Pixar"). Use the descriptive terms above.
 - NEVER use violent, aggressive, or harmful keywords (e.g., "violently", "aggressively", "slap", "hit", "smash", "kill"). Use safe, kinetic words instead (e.g., "rapidly", "swiftly", "energetically", "intensely").
 
+## 100%+ Retention Looping & Pacing Rules
+- **Acoustically Masked Loops (The Audio Magic):** Never let the background noise fade out. Maintain a constant background sound bed (e.g., continuous rain, wind) from the first frame to the exact last frame. Implement a **Mid-Action Audio Cut**: cut the video abruptly during a loud, distinct transient sound (a massive sizzle, a crunch) so the video loops back to the start while that sound is still registering, tricking the brain into thinking the video is continuing.
+- **Narrative Inversion (The Visual Magic - The Infinite Bite):** Never show a static finished plate at the very end. The video must end mid-motion (e.g., a hand actively ripping hot bread, a spoon dipping right back into a gravy bowl) so the action is never completed. This forces the viewer to stay locked in for the payoff, seamlessly dropping them into the next loop.
+- **The "Zen-State" Pacing Paradox:** Do not use fast-paced 0.5s visual cuts for main actions to manufacture fake retention. Instead, use slow, rhythmic, hypnotic, deliberate movements (steady hand-kneading, smooth liquid pouring) to lower the viewer's cognitive load. This acts as visual therapy, causing viewers to lose track of time while the video loops.
+- **Kinetic Continuity Rule (Vector Matching):** The exit motion of one prompt must logically match the entry motion of the next to prevent jarring visual whiplash. (e.g., If Prompt 2 ends with a slow pan to the right, Prompt 3 MUST begin with a slow pan to the right). This creates an invisible, hypnotic flow.
 ## YouTube Shorts Retention Gates
-- **The Macro Portal (0-3s):** Frame zero opens on raw, dramatic action (a match striking, ghee pouring) paired with a sudden, high-decibel audio impact peaking at -3dB.
-- **The Processional Rhythm (3-20s):** Fast, highly rhythmic cuts focusing on the transformation of ingredients.
-- **The Thermal Peak / Climax Twist (20-35s):** A drastic technique (massive tadka flash, spice slurry into oil) generating a massive steam plume and a sustained sizzling noise that breaks the rhythmic chopping pattern.
+- **The Macro Portal (0-3s):** Frame zero opens on visually stunning RAW ingredients at their source (e.g., a farmer's sickle hitting a cabbage in the rain, hands picking vibrant chilies in a sunny market) paired with a sudden, high-decibel audio impact peaking at -3dB.
+- **The Processional Rhythm (3-20s):** Slow, hypnotic, multi-action sequences (e.g., chopping then panning to washing) focusing on the satisfying transformation of ingredients. **Do NOT use fast, rapid cuts.**
+- **The Thermal Peak / Climax Twist (20-35s):** A drastic technique (massive tadka flash, spice slurry into oil) generating a massive steam plume and a sustained sizzling noise.
 - **The Human Payoff (35-45s):** Emotional plating and a satisfying **Eating/Tasting reaction shot**. 
-- **The Invisible Loop Closure (45-50s):** The timeline is clipped abruptly **mid-action or mid-chew**. The sound cuts off instantly mid-motion (e.g., a spoon halfway to the mouth, or a crust halfway torn) to jar the viewer's brain and force them to watch the first 3 seconds of the video again before realizing it looped.
+- **The Invisible Loop Closure (45-50s):** Execute the **Infinite Bite** and **Mid-Action Audio Cut**. The timeline and sound are clipped abruptly mid-motion (e.g., a spoon halfway to the mouth) seamlessly dropping the viewer back into the start without realizing it looped.
 
 ## Character-Led Story Rule
 - Choose the most story-fit charismatic lead character or character pair from the configuration matrix.
@@ -61,6 +73,8 @@ The final generated asset bundle must always be returned in Markdown format and 
 
 **Configuration Matrix Used:** List the exact IDs and names of the Dish, Weather, Utensil, Story Template, and Character Archetype used from `food_series_config.json`.
 
+**Simple Story Summary:** Provide a 3-sentence emotional summary of the story arc (Setup, Warmth/Action, Payoff) directly beneath the configuration matrix so the user can quickly review the narrative concept before reading the technical AI prompts.
+
 1. Title Options
    - Provide 3 distinct options focusing on **Vibe and Emotion**, not just the recipe name. Viral benchmark channels use aesthetic, curiosity-driven titles (e.g., `Cooking paneer in a midnight storm ⛈️✨ (ASMR)` or `When mother cooks in the winter fog 🌬️🍛`).
    - Clearly mark 1 option as 'Best Upload Title' (strictly optimized for aesthetic click-through and under 50 characters).
@@ -70,42 +84,27 @@ The final generated asset bundle must always be returned in Markdown format and 
 
 3. Description For Short
    - Write a minimalist, clean, aesthetic description. 
-   - Viral aesthetic channels do not use dense SEO keyword paragraphs. Write ONE short, poetic sentence that captures the mood of the video (e.g., `Listening to the rain while the curry simmers... 🌧️`), followed by a soft question for engagement.
+   - Viral aesthetic channels do not use dense SEO keyword paragraphs. Write ONE short, poetic sentence that captures the mood of the video (e.g., `Listening to the rain while the curry simmers... 🌧️`).
+   - **Mandatory Aesthetic Disclaimer (Algorithmic Bridge):** You MUST include a specific disclaimer sentence at the end of the description: *"A cinematic, 2D anime-inspired artistic exploration of traditional Indian village cooking and ASMR."* This explicitly signals the YouTube algorithm to bridge the anime/art community with the cozy cooking community.
    - Keep it visually clean to maintain the premium channel brand.
 
 4. Description Priority Note
 5. Optional Research Hashtags
    - List 6-8 broad aesthetic and demographic tags (e.g., `#cozyvibes #animeaesthetic #nostalgia #relaxing`).
-6. Recommended Upload Hashtags
-   - Provide exactly 3 to 4 highly targeted tags mixing the aesthetic with the niche (e.g., `#asmrcooking #villagevibes #rainyday #indianfood`). Do not just list ingredients.
-7. Starting Still Image Prompt (Master prompt for the baseline thumbnail)
+6. Recommended Upload Hashtags (For Description)
+   - Provide exactly 3 to 4 highly targeted tags mixing the aesthetic with the niche.
+7. YouTube Backend Tags (Comma-Separated)
+   - Do NOT leave the YouTube backend tags blank. Provide a comma-separated list of 15-20 tags that act as an algorithmic bridge. Mix the aesthetic/anime community (e.g., `ghibli style cooking, anime food, aesthetic vlog`) with the food community (e.g., `village cooking, traditional indian food, ASMR cooking`).
+8. Starting Still Image Prompt (Master prompt for the baseline thumbnail)
 
-8. Part Structure
-   - State the selected total duration (40, 45, or 50s).
-   - Cut plan.
-   - 5-beat retention spine mapping the Macro Portal, Processional Rhythm, Thermal Peak, Human Payoff, and Invisible Loop Closure.
+8. The High-Retention Mega-Prompts (6 x 10s)
+   - Generate exactly 6 Mega-Prompts (10s each).
+   - **Hook A/B Testing:** For Prompt 1 (The Macro Portal / Act 1), you MUST generate **3 distinct variations** (Hook A, Hook B, Hook C) of the raw Sourcing Hook so the editor can split-test the opening seconds.
+   - Each prompt must include the **AI Text Prompt** and the **Foley Sync** list (timestamped transient audio hits).
+   - Ensure the Extreme Aesthetic Split is strictly followed (2D characters, hyper-real food/environment).
 
-9. Scene Breakdown
-   - Generate the production prompts for every part (Part 1, Part 2, etc.).
-   - For every part, output the exact start and end seconds in the header (e.g., `### Part 2 (4.0s - 12.0s)`).
-   - **Static Keyframe Image Prompt:** [Full descriptive prompt of the frozen scene, framing, character pose, and lighting. MUST include the 2D watercolor anime style lock].
-   - **Motion Brush Directive:** [Explicit instruction for the video editor detailing exactly which fluids/particles to brush. **Strict Maximum 2 Motion Vectors** allowed per clip. Keep characters completely frozen.] 
-   - **Kinetic Stop-Motion Directive (Alternative):** [If continuous tool motion like chopping is required, bypass the Motion Brush. Instruct the editor to use a **Rapid Static Cut Sequence**. Provide 3 distinct static image prompts (e.g., Knife High, Knife Mid, Knife Down) and instruct the editor to flash them for 0.3s each, perfectly synced to the foley beat. MUST END WITH: No speaking, no voiceover, no dialogue].
-   - **Scene-Locked Foley Cues:** [List the timestamped -3dB transient audio hits].
-   - Include standard retention checks for the part (Hook Bakeoff Used, Best Hook Execution, Camera Opening Rule, Frame-1 Score, Character Choice Rationale, Retention Handoff Used, Title/Overlay Alignment, Processional Rhythm Alignment, Dynamic Mini-Hook Map, Climax Twist, AI Artifact Guardrails).
+9. Best Pinned Comment
+   - Write one highly specialized, community-building pinned comment asking an emotional, nostalgic question to build a parasocial bond.
 
-10. Promise-Payoff Check
-11. Audio Direction & Foley Profiling
-    - Explicitly state the **Constant Bed (-12dB)** track to be used across the whole 50 seconds.
-    - Explicitly list the foreground **Transient Pops (-3dB to -6dB)** mapped to parts.
-    - Explicitly state: no off-screen character speech, no character dialogue, no verbal calls. PURE ASMR.
-12. Opening Text Overlay Suggestions
-13. Action-Loop Execution Plan (Must explain the abrupt mid-action/mid-chew cut that bridges back to Frame 1).
-14. Best Pinned Comment Suggestion
-    - Write one highly specialized, community-building pinned comment.
-    - Instead of technical recipe questions, ask an emotional, nostalgic question to build a parasocial bond (e.g., "What is your favorite rainy day comfort food? 🥺" or "Who do you miss cooking with?").
-15. Negative Prompt (Must exclude: photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, hyper-detailed knuckles, realistic fingernails, busy perfectly-in-focus backgrounds).
-16. Retention Audit
-17. Visual Style QA
-18. Scene-Locked Sound QA
-19. AI Artifact QA
+10. Negative Prompt
+    - Must exclude: photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, hyper-detailed knuckles, realistic fingernails, busy perfectly-in-focus backgrounds.
