@@ -21,15 +21,25 @@ You must execute the following mathematical pacing structure to prevent retentio
 ### A. Flexible Video Length & Block Caps
 **Rule:** The video's total runtime must be a minimum of **70 seconds**. Because the absolute maximum length per group/block is **10 seconds**, every video MUST contain at least **7 distinct narrative blocks**. You must never stretch blocks beyond 10 seconds.
 
-### B. The Competitor Narrative Spine (The Cozy Village Structure - 7 Blocks)
-1. **Block 1: The Scenic Establishing Shot:** Every short begins with a beautiful, wide landscape or exterior shot to establish the mood. 
-2. **Block 2: The Routine or Awakening:** The focus shifts inside or closer to the character to show a peaceful start to a task (waking up, opening a window). 
-3. **Block 3: The Harvest:** The character is shown gathering fresh ingredients (pulling crops, picking herbs).
-4. **Block 4: The Ingredients Prep:** The satisfying sensory focus on preparation (rhythmic chopping, grinding spices, washing vegetables).
+### B. The 3-Act Competitor Narrative Spine (The Cozy Village Structure)
+**Rule:** You must layer the psychological retention hacks of a 3-Act structure (Disruption -> Comfort -> Relief) directly over the 7 distinct narrative blocks.
+
+**Act I: The Disruption Hook (0% - 20%)**
+Establish a sensory or situational problem to immediately hook the viewer (e.g., cold, hungry, caught in a storm).
+1. **Block 1: The Scenic Establishing Shot:** Every short begins with a beautiful, wide landscape or exterior shot establishing the harsh/disruptive environment. 
+2. **Block 2: The Routine or Awakening (Optional):** The focus shifts inside or closer to the character to show their reaction to the disruption (e.g., waking up shivering, seeking shelter). *Note: This block is optional based on pacing/time demands.*
+
+**Act II: The Sensory Transition (20% - 80%)**
+The execution of comfort. The high-heat visual peak and rhythmic ASMR to counteract the disruption.
+3. **Block 3: The Harvest:** The character gathers fresh ingredients in response to the problem (pulling crops, picking herbs).
+4. **Block 4: The Ingredients Prep:** The satisfying sensory focus on preparation (rhythmic chopping, grinding spices).
 5. **Block 5: Detailed ASMR Cooking (The Core Sequence):** The high-heat visual peak (sizzling, steaming, boiling).
+
+**Act III: The Emotional Payoff & Perfect Loop (80% - 100%)**
+Absolute relief, coziness, and satisfaction.
 6. **Block 6: Plating & Assembly:** The visual satisfaction of putting the dish together, pouring sauces, or plating on rustic tableware.
-7. **Block 7: The Shared Meal & Cozy Climax:** The video concludes with the ultimate reward: enjoying the hot, delicious food. 
-   *   **[THE MID-BITE LOOP CUT]:** The video must NEVER show the aftermath of the meal or fade out. It MUST hard-cut to black exactly mid-bite (e.g., right as the character takes a bite) to seamlessly and abruptly loop back to the serene establishing shot of Block 1.
+7. **Block 7: The Shared Meal & Cozy Climax:** The video concludes with the ultimate reward: enjoying the hot food and solving the problem from Act I.
+   *   **[THE VISUAL ANCHOR LOOP]:** The video must NEVER show the aftermath of the meal or fade out. It MUST hard-cut to black exactly mid-bite. To make the loop hypnotic and seamless, the final camera angle, lighting, and composition of this block MUST perfectly match the opening establishing shot of Block 1.
 
 ### C. The 1-Frame Thumbnail "Anchor" Protocol (CTR Hack)
 **Rule:** YouTube Shorts requires manual thumbnail selection.

@@ -971,6 +971,17 @@
       "utensil": "Vintage Brass Masala Dani & Clay Surahi",
       "story_template": "Storm Outside, Warmth Inside",
       "character_archetype": "Husband-Wife Pair"
+    },
+    {
+      "timestamp": "2026-06-30T08:34:25Z",
+      "series_name": "A Day in Village Life",
+      "episode": 12,
+      "combination_used": "NEW_TANDOORI_CHAI+THUNDERSTORM+FATHER_DAUGHTER",
+      "dish": "Tandoori Chai & Onion Pakoras (Crispy and Steaming)",
+      "weather": "Violent Thunderstorm at Dusk (Pitch Black Outage)",
+      "utensil": "Glowing Clay Chulha, Iron Kadhai, Clay Kulhad",
+      "story_template": "The Thunderstorm Outage (Disruption -> Comfort)",
+      "character_archetype": "Father & Young Daughter"
     }
   ],
   "post_upload_analytics": []

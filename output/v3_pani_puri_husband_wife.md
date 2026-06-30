@@ -83,7 +83,19 @@ YouTube Shorts, Viral Shorts, Pani Puri, Golgappa, Puchka, Fuchka, ASMR Cooking,
 ---
 
 ### 10. Best Pinned Comment
-"Do you like your Pani Puri spicy or sweet? 🌶️ Let me know in the replies! And who would you share this peaceful morning with? 👀👇"
+"Extra teekha pani ya meetha? Aapka sabse best combo kya hai? 🌶️ Aur aapke city mein isse kya bolte hain (Pani Puri, Golgappa, ya Puchka)? Comment below! 👇"
 
 ### 11. Negative Prompt
 Must exclude: photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, text, text artifacts, extra hands, modern kitchen, aggressive, violent, chaotic, frenzy.
+
+---
+
+### 12. Instagram Reels Metadata
+**Instagram SEO Caption:**
+Listen to that crunch. Pure ASMR bliss. 🔊✨ There is nothing more peaceful than an authentic village style Pani Puri morning. The satisfying street food ASMR of frying golden golgappas and mixing extra spicy mint water is the only therapy we need today. Dil bole Pani Puri! 🇮🇳 
+
+**Instagram Call-To-Action (To drive saves & shares):**
+Tag that friend who can eat 50 Golgappas in one go! 👇 Or share this to your story to make them crave it!
+
+**Optimized Instagram Hashtags (10-15 Highly Targeted):**
+#PaniPuri #Golgappa #Puchka #StreetFoodIndia #FoodASMR #ASMRFood #VillageCooking #TraditionalCooking #DesiFood #InstaFood #ViralFood #Satisfying
