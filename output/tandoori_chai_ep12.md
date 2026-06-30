@@ -51,6 +51,7 @@ Experience the ultimate comfort of authentic Indian village life! When a terrify
 ### 9. The High-Retention Mega-Prompts
 
 #### **Block 1: The Scenic Establishing Shot (0-10s)**
+*   **CONSISTENCY:** Heavy monsoon rain, violent thunderstorm, dusk lighting, pitch-black mud-house village.
 *Generate all 3 options and A/B test the first frame for maximum STW retention. Establish the harsh disruption.*
 > **Hook A (The Flash):** 
 > *Shot 1 (0-3s):* `[Wide Angle] Millisecond 1: A massive, blinding flash of white lightning instantly illuminates a pitch-black, dark 2D anime village. A violent thunderstorm pours down.`
@@ -67,35 +68,45 @@ Experience the ultimate comfort of authentic Indian village life! When a terrify
 *   **Foley Sync:** `[Constant]` Extremely heavy, roaring monsoon rain and howling wind (-12dB bed). `[0.0s - 3.0s]` A terrifying, deafening crack of thunder (-3dB spike).
 
 #### **Block 2: The Routine / Awakening (10-20s)**
-> *Shot 1 (10-15s):* `[Medium Shot] On a dark, covered 2D anime porch, the young Indian Daughter (Flat 2D anime, large expressive eyes) clutches her Father's arm, shivering and looking frightened by the pitch-black darkness and roaring thunder.`
-> *Shot 2 (15-20s):* `[Close Up] The Indian Father (Flat 2D anime, gentle, reassuring smile) gently pats her head in the dark, turning toward the pitch-black kitchen to create some warmth.`
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), Daughter (brown skin, distinct rural Indian features, large expressive eyes, braided dark hair, bright yellow cotton frock), rustic mud-house porch, pitch-black rainstorm.
+> *Shot 1 (10-15s):* `[Medium Shot] On a dark, covered 2D anime porch of a rustic Indian mud-house, the young Daughter (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, bright yellow cotton frock) clutches her Father's arm, shivering and looking frightened by the pitch-black darkness and roaring thunder.`
+> *Shot 2 (15-20s):* `[Close Up] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta, gentle, reassuring smile) gently pats her head in the dark, turning toward the pitch-black rustic kitchen to create some warmth.`
 *   **Foley Sync:** `[10.0s - 20.0s]` The continuous heavy rain, mixed with a soft, nervous rustle of clothing.
 
 #### **Block 3: The Harvest / Sourcing (20-30s)**
-> *Shot 1 (20-25s):* `[Extreme Macro] In absolute pitch-black darkness, a wooden match is struck. It bursts into a bright, warm golden flame. The light reveals flat 2D anime hands holding the match.`
-> *Shot 2 (25-30s):* `[Medium Shot] The Father (Flat 2D anime) uses the match to light a traditional clay Chulha (stove). The warm, golden firelight instantly pushes back the darkness, casting beautiful, cozy shadows on the kitchen wall.`
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, pitch-black darkness to warm golden firelight.
+> *Shot 1 (20-25s):* `[Extreme Macro] In absolute pitch-black darkness, a wooden match is struck. It bursts into a bright, warm golden flame. The light reveals flat 2D anime hands (brown Indian skin) holding the match.`
+> *Shot 2 (25-30s):* `[Medium Shot] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta) uses the match to light a traditional clay Chulha (stove) inside a rustic Indian mud-house. The warm, golden firelight instantly pushes back the darkness, casting beautiful, cozy shadows on the clay wall.`
 *   **Foley Sync:** `[20.0s - 25.0s]` The sharp, crisp *SSSS-CRACK* of a match striking. `[25.0s - 30.0s]` The comforting, low *WHOOSH* and crackle of dry wood catching fire.
 
-#### **Block 4: The Ingredients Prep (30-40s)**
-> *Shot 1 (30-35s):* `[Extreme Macro] In the beautiful, flickering golden firelight, a sharp knife rhythmically slices through hyper-realistic, vibrant red onions on a wooden block.`
-> *Shot 2 (35-40s):* `[Extreme Macro] Flat 2D anime hands mix the sliced red onions into a thick, hyper-realistic golden-yellow gram flour (besan) batter inside a brass bowl.`
-*   **Foley Sync:** `[30.0s - 35.0s]` The rapid, crisp *THWACK-THWACK* of a knife on wood. `[35.0s - 40.0s]` The thick, wet *SQUELCH* of batter being mixed by hand.
+#### **Block 4: The Ingredients Prep (The Frenzy Begins) (30-40s)**
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, flickering golden firelight.
+> *Shot 1 (30-33s):* `[Extreme Macro] In the flickering golden firelight, a sharp knife rhythmically and rapidly chops hyper-realistic, vibrant red onions on a wooden block.`
+> *Shot 2 (33-36s):* `[Extreme Macro] Flat 2D anime hands (brown Indian skin) aggressively toss the chopped red onions into a thick, hyper-realistic golden-yellow gram flour batter.`
+> *Shot 3 (36-40s):* `[Medium Shot] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta) works in a rapid, hypnotic frenzy in the rustic mud-house kitchen, swiftly mixing the batter by hand while lightning flashes in the background.`
+*   **Foley Sync:** `[30.0s - 33.0s]` Rapid, aggressive *THWACK-THWACK* of a knife. `[33.0s - 40.0s]` Fast, thick, wet *SQUELCH* of batter being mixed.
 
-#### **Block 5: Detailed ASMR Cooking (40-50s)**
-> *Shot 1 (40-45s):* `[Extreme Macro] A handful of the hyper-realistic onion batter is dropped into a smoking hot iron Kadhai filled with bubbling oil. The oil erupts into a massive, satisfying sizzle as the pakoras turn crispy and golden-brown.`
-> *Shot 2 (45-50s):* `[Medium Shot] Using iron tongs, the Father (Flat 2D anime) places a small, empty hyper-realistic clay cup (Kulhad) directly into the glowing, red-hot coals of the fire to super-heat it.`
-*   **Foley Sync:** `[40.0s - 45.0s]` A massive, aggressive, high-decibel *CRACKLE-SIZZLE* of hot oil. `[45.0s - 50.0s]` The dry *SCRAPE* of iron tongs against clay and coals.
+#### **Block 5: Detailed ASMR Cooking (High Velocity) (40-50s)**
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, glowing red-hot coals.
+> *Shot 1 (40-43s):* `[Extreme Macro] Handfuls of the hyper-realistic onion batter are dropped aggressively into a smoking hot iron Kadhai filled with bubbling oil. The oil erupts into a massive sizzle.`
+> *Shot 2 (43-46s):* `[Medium Shot] Using iron tongs, the Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta) rapidly plunges a small, empty hyper-realistic clay cup (Kulhad) directly into the glowing, red-hot coals of the fire.`
+> *Shot 3 (46-50s):* `[Extreme Macro] A perforated iron ladle swiftly turns the hyper-realistic crispy, golden-brown pakoras in the violently bubbling oil.`
+*   **Foley Sync:** `[40.0s - 43.0s]` A massive, high-decibel *CRACKLE-SIZZLE* of hot oil. `[43.0s - 46.0s]` The dry *SCRAPE* of iron against clay and coals. `[46.0s - 50.0s]` Continuous roaring sizzle of deep-frying.
 
-#### **Block 6: Plating & Assembly (50-60s)**
-> *Shot 1 (50-54s):* `[Medium Shot] The Father (Flat 2D anime) uses the tongs to pull the glowing, super-heated clay cup out of the fire, placing it inside a larger brass bowl.`
-> *Shot 2 (54-60s):* `**[THE VISUAL PEAK]** [Extreme Macro] He pours steaming, spiced milk tea from a kettle directly into the glowing red-hot clay cup. The tea instantly erupts into a massive, visually stunning, bubbling volcano of thick, frothy, overflowing Tandoori Chai, releasing thick clouds of steam.`
-*   **Foley Sync:** `[50.0s - 54.0s]` The heavy *CLINK* of the hot clay cup hitting the brass bowl. `[54.0s - 60.0s]` An incredible, roaring, bubbling *HISS-SPLASH* as the liquid hits the super-heated clay, erupting violently.
+#### **Block 6: Plating & Assembly (The Visual Peak) (50-60s)**
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, wooden plate, glowing clay cup.
+> *Shot 1 (50-53s):* `[Extreme Macro] Flat 2D anime hands (brown Indian skin) swiftly transfer the steaming, hyper-realistic golden-crispy pakoras onto a rustic wooden plate.`
+> *Shot 2 (53-56s):* `[Medium Shot] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta) uses tongs to rapidly pull the glowing, red-hot clay cup out of the fire, dropping it into a larger brass bowl.`
+> *Shot 3 (56-60s):* `**[THE VISUAL PEAK]** [Extreme Macro] He pours steaming, spiced milk tea directly into the glowing red-hot clay cup. The tea instantly erupts into a massive, visually stunning, bubbling volcano of frothy Tandoori Chai.`
+*   **Foley Sync:** `[50.0s - 53.0s]` Crisp, dry *CLINK-CLINK* of crispy food hitting wood. `[53.0s - 56.0s]` Heavy metallic *CLANK*. `[56.0s - 60.0s]` An incredible, roaring, bubbling *HISS-SPLASH* as the liquid erupts violently.
 
 #### **Block 7: The Shared Meal & Cozy Climax (60-70s)**
-> *Shot 1 (60-65s):* `[Medium Shot] Sitting safely on the covered porch, the young Daughter (Flat 2D anime, huge happy smile) holds the warm clay cup with both hands, taking a sip of the smoky tea while watching the rain.`
-> *Shot 2 (65-70s):* `[Extreme Macro] Flat 2D anime teeth bite down into a hyper-realistic, perfectly golden, crunchy onion pakora.`
-> *Shot 3 (70.0s):* `**[THE VISUAL ANCHOR LOOP CUT]** [Wide Angle] Exactly as the crunch happens, a massive lightning flash hits, and the camera hard-cuts back to the pitch-black, lightning-lit wide shot of the violent thunderstorm. **CRITICAL:** This final 1-frame cut MUST perfectly match the exact camera angle, lighting, and composition of the establishing shot in Block 1.`
-*   **Foley Sync:** `[60.0s - 65.0s]` A soft slurp followed by a gentle, contented sigh. `[65.0s - 70.0s]` A deafening, dry *CRUNCH* of the pakora. Exactly at the apex of the crunch (70.0s), the audio hard-clips instantly, dropping the viewer back to the roaring thunder of Block 1.
+*   **CONSISTENCY:** Daughter (brown skin, distinct rural Indian features, large expressive eyes, braided dark hair, bright yellow cotton frock), rustic mud-house porch, heavy rainstorm background.
+> *Shot 1 (60-63s):* `[Extreme Macro] Flat 2D anime teeth (brown Indian skin) bite rapidly into a hyper-realistic, perfectly golden, crunchy onion pakora, steam escaping from the inside.`
+> *Shot 2 (63-66s):* `[Medium Shot] Sitting safely on the rustic mud-house porch, the young Daughter (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, bright yellow cotton frock, huge happy smile) holds the warm clay cup with both hands, lifting it rapidly to her mouth.`
+> *Shot 3 (66-70s):* `[Extreme Macro] She takes a deep sip of the steaming, frothy Tandoori Chai.`
+> *Shot 4 (70.0s):* `**[THE VISUAL ANCHOR LOOP CUT]** [Wide Angle] Exactly as she swallows, a massive lightning flash hits, and the camera hard-cuts to the pitch-black, lightning-lit wide shot of the thunderstorm. **CRITICAL:** This final 1-frame cut MUST perfectly match the establishing shot in Block 1.`
+*   **Foley Sync:** `[60.0s - 63.0s]` A deafening, dry *CRUNCH* of the pakora. `[63.0s - 66.0s]` Soft blowing on hot tea. `[66.0s - 70.0s]` A soft slurp and contented sigh. Exactly at 70.0s, the audio hard-clips instantly back to the roaring thunder of Block 1.
 
 ---
 
