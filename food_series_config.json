@@ -960,6 +960,17 @@
       "best_hook_type": "Millisecond-1 Shock (The Mud Pull)",
       "frame_1_score": 10,
       "recommended_length_seconds": 60
+    },
+    {
+      "timestamp": "2026-06-29T18:26:12Z",
+      "series_name": "A Day in Village Life",
+      "episode": 16,
+      "combination_used": "88+A+V+N4+S1+C5",
+      "dish": "Pani Puri (The Hollow Crunch)",
+      "weather": "Heavy Monsoon Rain",
+      "utensil": "Vintage Brass Masala Dani & Clay Surahi",
+      "story_template": "Storm Outside, Warmth Inside",
+      "character_archetype": "Husband-Wife Pair"
     }
   ],
   "post_upload_analytics": []
