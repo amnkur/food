@@ -21,6 +21,10 @@ The video must:
 
 If any generated block feels optional, decorative, or slow, the workflow has failed.
 
+**Metric Reality Rule:** 120% APV on a 70-second Short means the average viewer effectively watches about 84 seconds. The only plausible path is a clean loop plus repeated sensory rewards. Therefore, the workflow must design the final 3 seconds and the first 3 seconds as one continuous action, not as an ending and a beginning.
+
+**No Dead-Air Rule:** Never create a visible black frame, fade-out, end-card, empty plate, aftermath, title card, subscribe prompt, or still ending inside the 70-second render. "Hard cut" means the export ends exactly on a mid-action frame and YouTube's replay returns to the first frame.
+
 ---
 
 ## 2. Configuration Matrix Rule
@@ -54,6 +58,10 @@ Research must cover:
 
 The final bundle must include a short **Research Notes Used** section with links. Research should improve authenticity and metadata. It must not turn the video into an educational lecture.
 
+**Research Failure Protocol:** If live web research is unavailable, the generated bundle must explicitly state `Live research unavailable` and use only locally available config, prior channel notes, and stable culinary knowledge. Do not invent current trends, rankings, view counts, or platform changes. Mark metadata confidence as `medium` instead of `high`.
+
+**Professional Writer Research Rule:** Research must be converted into visible story texture. For example, if the dish is poori aloo, the story should use believable actions such as dough resting, oil temperature testing, potato masala thickness, brass thali plating, and morning serving context. Do not merely add researched words to SEO fields.
+
 ---
 
 ## 4. Full 70-Second Retention Architecture
@@ -69,12 +77,23 @@ The workflow uses 5 macro story blocks. Each block contains multiple short cuts.
 
 **Shot Rules:**
 - No shot may exceed 3.5 seconds.
-- Each block must contain at least 4 cinematic cuts.
+- Minimum cut count is based on block duration:
+  - Block 1, 0-12s: at least 4 cuts.
+  - Block 2, 12-24s: at least 4 cuts.
+  - Block 3, 24-40s: at least 5 cuts.
+  - Block 4, 40-58s: at least 6 cuts.
+  - Block 5, 58-70s: at least 4 cuts.
 - No two quiet shots may appear back-to-back.
 - No two wide environmental shots may appear back-to-back.
 - No two extreme macro texture shots may appear back-to-back.
 - Every block must include at least one human emotional beat and at least one tactile sensory beat.
 - Every 7 seconds must include a retention reward: puff, dip, tear, pour, steam, bubble, crackle, grind, slice, rain burst, brass tap, handoff, first bite, or loop trigger.
+
+**Mobile Format Rule:** All prompts must assume vertical YouTube Shorts framing: 9:16 composition, 1080x1920 safe framing, important food and faces centered in the middle 70% of the frame, no important action hidden behind the right-side Shorts UI, and no tiny food details that only read on desktop.
+
+**Continuity Math Rule:** The generator must not leave time gaps between shots. The last frame of each shot should motivate the next shot through motion, gaze, hand position, steam direction, sound, or object placement.
+
+**Timeline Checksum Rule:** The pacing map and mega-prompts must prove the runtime totals exactly 70.0 seconds. Shot timestamps must start at 0.0s, end at 70.0s, and contain no gaps or overlaps. If the timeline does not add up, rewrite before finalizing.
 
 ---
 
@@ -92,6 +111,12 @@ Before prompts, generate a **Story Stakes** section:
 
 The story must be understandable with no dialogue, no text on screen, and no voiceover. Emotion must be visible through hands, posture, eyes, sharing, waiting, relief, and warmth.
 
+**Story Red-Team Rule:** Before writing prompts, reject any premise where the emotional need is invisible. "Cooking because it is morning" is too weak. "A child must leave for school before the rain worsens, and grandmother quietly prepares hot breakfast" is strong because the viewer can read the stakes without words.
+
+**One-Object Memory Rule:** Every story must include one recurring visual object that helps memory and looping: a brass thali, red umbrella, school slate, wet shawl, clay lantern, bamboo basket, or favorite bowl. It must appear in Block 1, return in Block 3 or 4, and become emotionally meaningful in Block 5.
+
+**No Subplot Rule:** A 70-second Short may have only one emotional problem and one food solution. Do not introduce extra guests, side conflicts, multiple meals, or unrelated village events unless they directly support the central comfort need.
+
 ---
 
 ## 6. Millisecond-1 STW Hook Rule
@@ -106,6 +131,8 @@ The first 0.5 seconds must contain a high-clarity sensory hook:
 - Brass thali ringing as hot food lands.
 - Steam opening over a smiling silent face.
 - Dough pressing, tearing, dipping, or folding.
+
+The first shot of Block 1 must literally include `Millisecond 1:` followed by the exact visual action that appears at the first frame.
 
 After the first sensory hook, the shot may reveal the scenic village world.
 
@@ -154,6 +181,8 @@ Must include at least 4 tactile rewards:
 
 The block must alternate human action and food/utensil macro. It must not become a long harvest montage.
 
+Minimum: 5 cuts.
+
 ### Block 4: Detailed ASMR Cooking (40-58s)
 Purpose: Deliver the strongest retention section.
 
@@ -168,6 +197,8 @@ Use generator-safe kinetic language: swift, crisp, energetic, bubbling, bursting
 
 Do not use prompt words such as violent, aggressive, chaotic, or frenzy.
 
+Minimum: 6 cuts.
+
 ### Block 5: The Shared Meal & Cozy Climax (58-70s)
 Purpose: Emotional payoff and seamless loop.
 
@@ -176,13 +207,33 @@ Must include:
 - A bite or near-bite that expresses relief.
 - No aftermath, empty plate, fade-out, walking away, or end-card feeling.
 - The final 1-2 seconds must visually restart or mirror the first 0.5 seconds.
-- Hard-cut to black exactly mid-bite, mid-dip, mid-pour, or mid-puff.
+- End the rendered timeline exactly mid-bite, mid-dip, mid-pour, or mid-puff. Do not add visible black frames. YouTube replay must visually continue into the first frame.
 
 The final camera angle, lighting, rain direction, food position, and hand movement must match the opening hook closely enough to trigger a natural rewatch.
 
+Minimum: 4 cuts.
+
 ---
 
-## 8. Extreme Aesthetic Split
+## 8. Required Per-Shot Prompt Template
+
+Every shot inside every block must use this structure. Do not omit fields.
+
+`> *Shot N (start-end, duration X.Xs) [Scale]:* **Retention Purpose:** [why this shot prevents swipe/drop-off]. **Visual Prompt:** [style tags, exact character identity, exact hand action, food/utensil treatment, environment, light source, color contrast, camera movement]. **ASMR Foley:** [constant bed + transient spike]. **Continuity Link:** [how this shot connects to previous/next shot].`
+
+Rules:
+- `Scale` must be one of: Extreme Macro, Close-Up Hands, Medium Human Action, Wide Village Context, Over-Shoulder, Insert Detail.
+- `Retention Purpose` must name a concrete reward: food reveal, tactile anticipation, emotional need, transformation, relief, or loop trigger.
+- `Visual Prompt` must include the hybrid style distinction whenever food or humans appear.
+- `ASMR Foley` must map to visible action, not generic ambience.
+- `Continuity Link` must prevent random-feeling cuts.
+- The first shot must include `Millisecond 1:` inside the Visual Prompt.
+- The final shot must include `Loop Match:` inside the Continuity Link.
+- Every shot duration must be 3.5 seconds or shorter.
+
+---
+
+## 9. Extreme Aesthetic Split
 
 Every image/video prompt must explicitly enforce the hybrid style:
 
@@ -197,7 +248,7 @@ Important:
 
 ---
 
-## 9. Ethnicity, Architecture, and Cultural Lock
+## 10. Ethnicity, Architecture, and Cultural Lock
 
 Every prompt involving a human or building must explicitly include:
 - `brown Indian skin, distinct rural Indian facial features`
@@ -213,7 +264,7 @@ Food, utensils, and serving details must feel Indian:
 
 ---
 
-## 10. Temporal Consistency Lock
+## 11. Temporal Consistency Lock
 
 Before prompts, define exact character identities:
 - Age
@@ -223,6 +274,8 @@ Before prompts, define exact character identities:
 - Clothing color and fabric
 - Accessories
 - Emotional expression baseline
+
+If an existing character reference file in the workspace matches the selected archetype, use it as the starting identity lock. If no reference exists, create a new identity lock in the bundle before writing shots.
 
 At the top of every block, include a **CONSISTENCY** tag that repeats these traits.
 
@@ -235,7 +288,7 @@ Exception: for a bite shot, the lips may be described as sealed until the exact 
 
 ---
 
-## 11. Brightness and Color Formula
+## 12. Brightness and Color Formula
 
 Every shot must include a real light source and a color contrast plan.
 
@@ -261,9 +314,17 @@ For fog:
 
 Do not write prompts that rely only on "rainy," "stormy," "foggy," "muddy," or "night" without a saturated light source.
 
+**Color Palette Rule:** Each episode must define a 4-color palette before prompts:
+- Warm food color.
+- Cool weather/background color.
+- Human clothing accent color.
+- Utensil/reflection color.
+
+Every block must reuse this palette so the video feels consistent and bright, not randomly colorful.
+
 ---
 
-## 12. ASMR Foley Rules
+## 13. ASMR Foley Rules
 
 No voiceover, dialogue, lip-syncing, whispering, narration, or TTS.
 
@@ -277,9 +338,11 @@ Every bundle must map two audio tracks:
 
 Every shot must include foley notes. Sound should reinforce the visual action exactly.
 
+**Audio Loop Rule:** The constant bed in the final 2 seconds must be compatible with the constant bed in the first 2 seconds. Avoid a final loud sound that makes the replay feel like a reset.
+
 ---
 
-## 13. Scale Shifting and Visual Density
+## 14. Scale Shifting and Visual Density
 
 Use a repeating rhythm:
 
@@ -295,7 +358,7 @@ If the story needs two similar actions, separate them with weather, face reactio
 
 ---
 
-## 14. Thumbnail Anchor Protocol
+## 15. Thumbnail Anchor Protocol
 
 Every bundle must include a dedicated 1-frame hero shot prompt.
 
@@ -314,7 +377,23 @@ Example structure:
 
 ---
 
-## 15. Required Output Structure For Every Episode Bundle
+## 16. File Naming and Save Rule
+
+Save every generated episode bundle under `output/` using this filename pattern:
+
+`ep##_dish_weather_character_v4_70s.md`
+
+If the episode number is unknown, use:
+
+`YYYY-MM-DD_dish_weather_v4_70s.md`
+
+Do not overwrite an existing bundle unless the user explicitly asks for a revision of that exact file.
+
+At the end of the bundle, include a **Suggested History Log Entry** JSON object that can be copied into `food_series_config.json` after the episode is accepted or uploaded. Do not silently modify `food_series_config.json` unless the user asks.
+
+---
+
+## 17. Required Output Structure For Every Episode Bundle
 
 Save the final generated asset bundle as Markdown under `output/`.
 
@@ -332,18 +411,20 @@ The bundle must contain:
 10. **Recommended Upload Hashtags**
 11. **YouTube Backend Tags**
 12. **1-Frame Anchor Protocol**
-13. **70-Second 5-Block Pacing Map**
-14. **Dual-Band ASMR Foley Map**
-15. **High-Retention Mega-Prompts**
-16. **Best Pinned Comment**
-17. **Retention QA Checklist**
-18. **Brightness and Color QA Checklist**
-19. **Generator Safety QA Checklist**
-20. **Negative Prompt**
+13. **4-Color Palette**
+14. **70-Second 5-Block Pacing Map**
+15. **Dual-Band ASMR Foley Map**
+16. **High-Retention Mega-Prompts**
+17. **Best Pinned Comment**
+18. **Retention QA Checklist**
+19. **Brightness and Color QA Checklist**
+20. **Generator Safety QA Checklist**
+21. **Suggested History Log Entry**
+22. **Negative Prompt**
 
 ---
 
-## 16. Metadata Rules
+## 18. Metadata Rules
 
 The description must include:
 
@@ -369,7 +450,7 @@ Titles should be concrete and emotional. Prefer food + weather + feeling.
 
 ---
 
-## 17. Prompt Language Safety
+## 19. Prompt Language Safety
 
 Use:
 - swift
@@ -408,26 +489,32 @@ Safety wording:
 
 ---
 
-## 18. Retention QA Checklist
+## 20. Retention QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does the first 0.5 seconds contain a food/weather/tactile hook?
 - Is food or ingredient promise clear before 3 seconds?
 - Does every 7-second span contain a sensory reward?
 - Are there no shots longer than 3.5 seconds?
+- Does the cut count satisfy the minimum for each block duration?
+- Does the timeline start at 0.0s, end at 70.0s, and contain no gaps or overlaps?
+- Does the first shot include a literal `Millisecond 1:` hook?
 - Are there no two quiet shots back-to-back?
 - Does every block contain both human emotion and tactile action?
 - Does Block 4 contain the strongest food transformation?
 - Does Block 5 avoid aftermath and fade-out?
 - Does the final frame restart or mirror the first hook?
+- Does the final shot include a `Loop Match:` continuity note?
+- Are there no visible black frames inside the 70-second render?
 - Would the story make sense with all audio muted?
 
 ---
 
-## 19. Brightness and Color QA Checklist
+## 21. Brightness and Color QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does every shot contain a specific light source?
+- Is the 4-color palette defined and reused?
 - Is the foreground warmer than the background in rainy/foggy/night scenes?
 - Are food colors dominant and appetizing?
 - Are brass, steel, oil, water, or steam used to catch light?
@@ -437,7 +524,7 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 20. Generator Safety QA Checklist
+## 22. Generator Safety QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Are all humans explicitly 2D anime and never photorealistic?
@@ -446,10 +533,31 @@ Before finalizing a bundle, answer yes to all:
 - Are modern kitchens, modern furniture, western clothing, pale skin, Japanese architecture, and European architecture excluded?
 - Are positive prompts free of banned tone words?
 - Does the negative prompt include all required exclusions?
+- Has the final bundle been scanned so banned prompt words appear only in the negative prompt or in rule explanations, not inside shot Visual Prompts?
 
 ---
 
-## 21. Negative Prompt
+## 23. Preflight Failure Rules
+
+If any QA checklist item fails:
+- Do not finalize the bundle.
+- Rewrite the failing block or shot.
+- State what failed and what changed.
+
+If the config matrix conflicts with the user's explicit request:
+- Honor the user's request.
+- Label the matrix choice as an adaptation.
+- Keep the de-duplication check visible.
+
+If a prompt accidentally includes a banned positive word:
+- Replace it before final output.
+- Keep the word only inside the negative prompt.
+
+QA checklists in the final bundle must be filled out as `PASS` or `FIXED`, not left as empty questions.
+
+---
+
+## 24. Negative Prompt
 
 Every bundle must include this baseline negative prompt, adapted only when needed:
 
@@ -457,7 +565,7 @@ Every bundle must include this baseline negative prompt, adapted only when neede
 
 ---
 
-## 22. Final Instruction To The Generator
+## 25. Final Instruction To The Generator
 
 When this workflow is used, do not create a slow scenic film. Create a 70-second, story-driven, bright, food-forward, Indian village ASMR loop where every second earns its place.
 

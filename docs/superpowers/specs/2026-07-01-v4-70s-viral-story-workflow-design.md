@@ -79,3 +79,15 @@ This preserves retention intensity while protecting the peaceful aesthetic and n
 - The design is internally consistent: 70 seconds is the final upload, not a cut-down master.
 - The 5-block structure is preserved.
 - The workflow includes research, story, brightness, retention, ASMR, loop, and generator-safety requirements.
+
+## Hardening Addendum
+After a full workflow audit, the implementation should also enforce:
+- Exact 70.0-second timeline checksum with no shot gaps or overlaps.
+- Block-specific minimum cut counts based on duration.
+- Literal `Millisecond 1:` first-frame hook in the first shot.
+- Literal `Loop Match:` note in the final shot.
+- No visible black frames inside the rendered Short.
+- Mobile 9:16 safe-frame composition.
+- Required per-shot fields for retention purpose, visual prompt, ASMR foley, and continuity link.
+- Filled `PASS` or `FIXED` QA checklists instead of unanswered checklist questions.
+- A suggested history-log JSON entry without silently modifying the config.
