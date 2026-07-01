@@ -119,12 +119,12 @@
       {
         "id": 23,
         "name": "Tinda Masala (plucking round apple gourds)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 24,
         "name": "Turai Sabzi (slicing ridge gourds off trellis)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 25,
@@ -144,7 +144,7 @@
       {
         "id": 28,
         "name": "Neem Ke Patte Ki Sabzi (gathering fresh neem leaves)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 29,
@@ -154,12 +154,12 @@
       {
         "id": 30,
         "name": "Kamal Kakdi Sabzi (pulling lotus stems from mud)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 31,
         "name": "Petha Sweet (lifting massive ash gourd)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 32,
@@ -189,7 +189,7 @@
       {
         "id": 37,
         "name": "Singhara Chaat (collecting water chestnuts from lake)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 38,
@@ -199,7 +199,7 @@
       {
         "id": 39,
         "name": "Parwal Sabzi (finding pointed gourds under leaves)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 40,
@@ -259,7 +259,7 @@
       {
         "id": 51,
         "name": "Gular Sabzi (picking green wild cluster figs)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 52,
@@ -274,7 +274,7 @@
       {
         "id": 54,
         "name": "Agathi Ke Phool Sabzi (plucking large white hummingbird flowers)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 55,
@@ -349,7 +349,7 @@
       {
         "id": 69,
         "name": "Gwar Patha Sabzi (slicing thick aloe vera leaves)",
-        "status": "available"
+        "status": "archived_low_broad_appeal"
       },
       {
         "id": 70,
@@ -455,6 +455,31 @@
         "id": 90,
         "name": "Steaming Idli & Sambar (The Green Chutney Dip)",
         "status": "available"
+      },
+      {
+        "id": 91,
+        "name": "Rainy Night Village Thali (Dal Tadka, Potato Fry, Steaming Rice & Poori)",
+        "status": "available"
+      },
+      {
+        "id": 92,
+        "name": "Monsoon Comfort Thali (Sambar Rice, Aloo Fry, Papad & Pickle)",
+        "status": "available"
+      },
+      {
+        "id": 93,
+        "name": "Hot Poori, Potato Fry & Coconut Chutney Thali",
+        "status": "available"
+      },
+      {
+        "id": 94,
+        "name": "Rainy Field Return Thali (Jeera Rice, Dal Fry, Aloo Fry, Papad & Pickle)",
+        "status": "available"
+      },
+      {
+        "id": 95,
+        "name": "Lantern-Lit Family Dinner Thali (Rice, Roti, Potato Curry, Dal & Chutney)",
+        "status": "available"
       }
     ],
     "weather_mood_layers": [
@@ -506,6 +531,16 @@
       {
         "id": "J",
         "type": "Warm Spring Morning",
+        "status": "available"
+      },
+      {
+        "id": "K",
+        "type": "Lantern-Lit Rainy Village Night",
+        "status": "available"
+      },
+      {
+        "id": "L",
+        "type": "Rainy Golden Evening After Field Work",
         "status": "available"
       }
     ],
@@ -578,6 +613,16 @@
       {
         "id": "N4",
         "tool": "Clay Surahi (Water Pot)",
+        "status": "available"
+      },
+      {
+        "id": "N5",
+        "tool": "Traditional Banana Leaf Thali with Brass Katoris",
+        "status": "available"
+      },
+      {
+        "id": "N6",
+        "tool": "Clay Chulha with Lalten Glow",
         "status": "available"
       }
     ],
@@ -655,6 +700,26 @@
       {
         "id": "S15",
         "name": "Evening Snacks",
+        "status": "available"
+      },
+      {
+        "id": "S16",
+        "name": "Soaked Field Return Dinner",
+        "status": "available"
+      },
+      {
+        "id": "S17",
+        "name": "Before-School Hot Breakfast",
+        "status": "available"
+      },
+      {
+        "id": "S18",
+        "name": "One Thali Shared Under Rain",
+        "status": "available"
+      },
+      {
+        "id": "S19",
+        "name": "Lantern Dinner During Power Cut",
         "status": "available"
       },
       {
@@ -739,6 +804,31 @@
       {
         "id": "C15",
         "name": "Real Sisters",
+        "status": "available"
+      },
+      {
+        "id": "C16",
+        "name": "Young Farmer Husband & Caring Wife",
+        "status": "available"
+      },
+      {
+        "id": "C17",
+        "name": "Dadi and Schoolchild",
+        "status": "available"
+      },
+      {
+        "id": "C18",
+        "name": "Mother Packing Tiffin for Child",
+        "status": "available"
+      },
+      {
+        "id": "C19",
+        "name": "Joint Family Dinner",
+        "status": "available"
+      },
+      {
+        "id": "C20",
+        "name": "Newlywed Village Couple",
         "status": "available"
       },
       {
