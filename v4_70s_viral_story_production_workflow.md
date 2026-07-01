@@ -470,17 +470,59 @@ The bundle must contain:
 15. **Cross-Group Consistency Locks**
 16. **Dual-Band ASMR Foley Map**
 17. **High-Retention Mega-Prompts**
-18. **Optional Editor-Added Hook Caption**
-19. **Retention QA Checklist**
-20. **Brightness and Color QA Checklist**
-21. **Generator Safety QA Checklist**
-22. **Platform Metadata QA Checklist**
-23. **Suggested History Log Entry**
-24. **Negative Prompt**
+18. **Copy-Ready 10-Second Prompt Blocks**
+19. **Optional Editor-Added Hook Caption**
+20. **Retention QA Checklist**
+21. **Brightness and Color QA Checklist**
+22. **Generator Safety QA Checklist**
+23. **Platform Metadata QA Checklist**
+24. **Suggested History Log Entry**
+25. **Negative Prompt**
 
 ---
 
-## 18. Platform SEO and Metadata Rules
+## 18. Copy-Ready 10-Second Prompt Blocks Rule
+
+Every bundle must include a dedicated **Copy-Ready 10-Second Prompt Blocks** section immediately after **High-Retention Mega-Prompts**.
+
+This section exists so the user can generate each 10-second clip without copying from multiple sections. It must contain exactly 7 self-contained prompt blocks:
+
+- **Copy Block 1: Group 1 (0-10s)**
+- **Copy Block 2: Group 2 (10-20s)**
+- **Copy Block 3: Group 3 (20-30s)**
+- **Copy Block 4: Group 4 (30-40s)**
+- **Copy Block 5: Group 5 (40-50s)**
+- **Copy Block 6: Group 6 (50-60s)**
+- **Copy Block 7: Group 7 (60-70s)**
+
+Each copy block must be inside one fenced code block and must include everything needed for that generation group:
+
+1. `PROMPT BOX:` label.
+2. Clip duration and vertical format: `Create a 10-second vertical 9:16 video, 1080x1920 safe framing`.
+3. Hybrid style lock.
+4. Full character identity lock.
+5. Full environment, weather, lighting, palette, food-state, utensil-state, and memory-object lock for that group.
+6. `Previously Visible:` sentence for Groups 2-7. For Group 1, write `Previously Visible: opening group, no prior footage`.
+7. The exact full shot prompts for that group, copied from the 5-block pacing map, including timestamps, Retention Purpose, Visual Prompt, ASMR Foley, and Continuity Link.
+8. `Next Group Handoff:` sentence for Groups 1-6. For Group 7, write `Next Group Handoff: none; end mid-action for replay loop`.
+9. `AUDIO / FOLEY NOTE:` with the constant bed and transient spikes relevant to that group.
+10. `NEGATIVE PROMPT BOX:` with the complete negative prompt repeated inside the same fenced block.
+
+No copy block may say:
+- `see Section 13`
+- `use Section 14`
+- `paste negative prompt from Section 24`
+- `same as above`
+- `continue previous`
+- `as described earlier`
+
+The copy blocks may duplicate content from other sections. Duplication is required here because usability matters more than brevity.
+
+The **7-Group AI Generation Map** and **High-Retention Mega-Prompts** should still exist for planning and QA, but the copy-ready blocks are the only section the user should need during generation.
+
+---
+
+## 19. Platform SEO and Metadata Rules
 
 Every bundle must include two separate metadata packs: one for YouTube Shorts and one for Instagram Reels.
 
@@ -542,7 +584,7 @@ Avoid vague titles where the food is unclear.
 
 ---
 
-## 19. Optional Editor-Added Hook Caption Rule
+## 20. Optional Editor-Added Hook Caption Rule
 
 Some successful reference Shorts use a top caption to make the situation instantly readable. AI image/video generators often create garbled text, so captions must not be generated inside the AI visual prompt.
 
@@ -560,7 +602,7 @@ Examples:
 
 ---
 
-## 20. Prompt Language Safety
+## 21. Prompt Language Safety
 
 Use:
 - swift
@@ -599,7 +641,7 @@ Safety wording:
 
 ---
 
-## 21. Retention QA Checklist
+## 22. Retention QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does the first 0.5 seconds contain a food/weather/tactile hook?
@@ -609,6 +651,9 @@ Before finalizing a bundle, answer yes to all:
 - Are there no shots longer than 3.5 seconds?
 - Are there exactly 7 AI generation groups?
 - Is every AI generation group 10.0 seconds or shorter?
+- Does the bundle include exactly 7 copy-ready 10-second prompt blocks?
+- Is each copy-ready prompt block fully self-contained, with no references to other sections?
+- Does each copy-ready prompt block include the relevant shots, group lock, handoff, foley note, and complete negative prompt?
 - Does every generation group include a CROSS-GROUP LOCK?
 - Does each Group 2-7 include `Previously Visible:`?
 - Does each Group 1-6 include `Next Group Handoff:`?
@@ -627,7 +672,7 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 22. Brightness and Color QA Checklist
+## 23. Brightness and Color QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does every shot contain a specific light source?
@@ -642,7 +687,7 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 23. Generator Safety QA Checklist
+## 24. Generator Safety QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Are all humans explicitly 2D anime and never photorealistic?
@@ -656,7 +701,7 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 24. Platform Metadata QA Checklist
+## 25. Platform Metadata QA Checklist
 
 Before finalizing a bundle, answer `PASS` or `FIXED` to all:
 - Does the Platform SEO Research Summary include a research date?
@@ -672,7 +717,7 @@ Before finalizing a bundle, answer `PASS` or `FIXED` to all:
 
 ---
 
-## 25. Preflight Failure Rules
+## 26. Preflight Failure Rules
 
 If any QA checklist item fails:
 - Do not finalize the bundle.
@@ -692,7 +737,7 @@ QA checklists in the final bundle must be filled out as `PASS` or `FIXED`, not l
 
 ---
 
-## 26. Negative Prompt
+## 27. Negative Prompt
 
 Every bundle must include this baseline negative prompt, adapted only when needed:
 
@@ -700,7 +745,7 @@ Every bundle must include this baseline negative prompt, adapted only when neede
 
 ---
 
-## 27. Final Instruction To The Generator
+## 28. Final Instruction To The Generator
 
 When this workflow is used, do not create a slow scenic film. Create a 70-second, story-driven, bright, food-forward, Indian village ASMR loop where every second earns its place.
 
