@@ -982,6 +982,17 @@
       "utensil": "Glowing Clay Chulha, Iron Kadhai, Clay Kulhad",
       "story_template": "The Thunderstorm Outage (Disruption -> Comfort)",
       "character_archetype": "Father & Young Daughter"
+    },
+    {
+      "timestamp": "2026-07-01T15:00:00Z",
+      "series_name": "A Day in Village Life",
+      "episode": 13,
+      "combination_used": "GRAVY_MANCHURIAN_FRIED_RICE+WINTER_SUNRISE+YOUNG_MAN",
+      "dish": "Gravy Manchurian & Steaming Fried Rice (Sizzling Wok)",
+      "weather": "Golden Winter Sunrise with Rolling Mist (B)",
+      "utensil": "Massive Iron Wok (Kadhai) & Iron Spatula",
+      "story_template": "The Unexpected Guest Plate (S6)",
+      "character_archetype": "Young Man (C13) & A Shivering Village Boy"
     }
   ],
   "post_upload_analytics": []

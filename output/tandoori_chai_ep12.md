@@ -8,20 +8,20 @@
 - Character Archetype: Father & Young Daughter [NEW]
 
 **Cinematic Story Summary:** 
-A massive, violent thunderstorm knocks out the power at dusk, plunging the village into pitch-black darkness illuminated only by chaotic lightning. To comfort his frightened young daughter, a loving father strikes a match in the dark kitchen, lighting a warm, glowing fire in a traditional clay Chulha. He rhythmically prepares crispy onion pakoras and super-heats an empty clay cup directly in the red-hot coals. When he pours the spiced milk tea into the glowing cup, it erupts into a visually stunning, steaming volcano of smoky Tandoori Chai. As they safely sip the incredibly hot tea on the porch, a massive crack of thunder hits, creating a perfect, invisible loop back to the terrifying pitch-black storm outside.
+A massive, violent thunderstorm knocks out the power at dusk, plunging the village into a deep indigo, richly colored darkness illuminated by chaotic teal lightning. To comfort his frightened young daughter, a loving father strikes a match in the dark kitchen, lighting a warm, glowing fire in a traditional clay Chulha. He rhythmically prepares crispy onion pakoras and super-heats an empty clay cup directly in the red-hot coals. When he pours the spiced milk tea into the glowing cup, it erupts into a visually stunning, steaming volcano of smoky Tandoori Chai. As they safely sip the incredibly hot tea on the porch, a massive crack of thunder hits, creating a perfect, invisible loop back to the vibrant teal storm outside.
 
 ---
 
 ### 1. Title Options
 *   *Tandoori Chai during a scary thunderstorm outage ⛈️☕ | Village ASMR* **[Best Upload Title]**
 *   *Authentic Indian Village Tandoori Chai (No Talking ASMR) 🌧️*
-*   *Crispiest Onion Pakora in the pitch black dark 🧅*
+*   *Crispiest Onion Pakora in the vibrant, shadowy storm 🧅*
 
 ### 2. Distribution Mode
 Feed-first (Optimized for deep emotional retention and the Visual Anchor Loop).
 
 ### 3. Description For Short
-Experience the ultimate comfort of authentic Indian village life! When a terrifying, pitch-black thunderstorm knocks out the power, a loving father creates warmth and light for his frightened daughter. Watch him light a traditional clay Chulha to fry crispy onion pakoras and super-heat a clay Kulhad in the glowing coals. The result? A massive, bubbling eruption of authentic smoky Tandoori Chai. Listen to the satisfying crackle of the fire and the roaring thunder in this relaxing, cozy ASMR cooking video. *A cinematic, 2D anime-inspired artistic exploration of traditional Indian village cooking and ASMR.*
+Experience the ultimate comfort of authentic Indian village life! When a terrifying, vibrant indigo thunderstorm knocks out the power, a loving father creates warmth and light for his frightened daughter. Watch him light a traditional clay Chulha to fry crispy onion pakoras and super-heat a clay Kulhad in the glowing coals. The result? A massive, bubbling eruption of authentic smoky Tandoori Chai. Listen to the satisfying crackle of the fire and the roaring thunder in this relaxing, cozy ASMR cooking video. *A cinematic, 2D anime-inspired artistic exploration of traditional Indian village cooking and ASMR.*
 
 ### 4. Optional Research Hashtags
 `#tandoorichai #onionpakora #indianstreetfood #asmrcooking #villagecooking #ghiblistyle #thunderstorm #cozy`
@@ -33,12 +33,12 @@ Experience the ultimate comfort of authentic Indian village life! When a terrify
 `tandoori chai recipe, onion pakora ASMR, village cooking, village rasoi, ASMR cooking, no talking ASMR, indian street food, food ASMR, crunchy treats, ghibli style cooking, anime food, cozy rainy day, thunderstorm cooking, desi style cooking, satisfying cooking sounds, father and daughter`
 
 ### 7. The 1-Frame Anchor Protocol (Thumbnail Selection)
-> **AI Text Prompt:** `A stunning, high-contrast Extreme Macro Hero Shot. In a heavily blurred, pitch-black 2D anime village kitchen illuminated only by the warm golden glow of firelight. A hyper-realistic, glowing red-hot clay cup (Kulhad) sits on a rustic surface. Hyper-realistic, spiced milk tea is being poured into the glowing cup, instantly erupting into a massive, overflowing, bubbling volcano of thick, steaming, frothy Tandoori Chai. Next to it sits a hyper-realistic, perfectly golden-brown, crispy onion pakora. The food is 100% photorealistic and mouth-watering. 2D anime aesthetic for any non-food background elements.`
+> **AI Text Prompt:** `A stunning, high-contrast Extreme Macro Hero Shot. In a heavily blurred, deeply shadowed teal-lit 2D anime village kitchen illuminated only by the warm golden glow of firelight. A hyper-realistic, glowing red-hot clay cup (Kulhad) sits on a rustic surface. Hyper-realistic, spiced milk tea is being poured into the glowing cup, instantly erupting into a massive, overflowing, bubbling volcano of thick, steaming, frothy Tandoori Chai. Next to it sits a hyper-realistic, perfectly golden-brown, crispy onion pakora. The food is 100% photorealistic and mouth-watering. 2D anime aesthetic for any non-food background elements.`
 
 ---
 
 ### 8. Pre-Production Pacing Map (70 Seconds)
-*   **Block 1 (0-10s):** The Scenic Establishing Shot (The Disruption: Pitch-Black Thunderstorm).
+*   **Block 1 (0-10s):** The Scenic Establishing Shot (The Disruption: Vibrant Indigo Thunderstorm).
 *   **Block 2 (10-20s):** The Awakening / Routine (Frightened daughter clutching father).
 *   **Block 3 (20-30s):** The Harvest / Sourcing (Striking a match, lighting the Chulha).
 *   **Block 4 (30-40s):** The Ingredients Prep (Slicing onions, mixing batter).
@@ -51,31 +51,31 @@ Experience the ultimate comfort of authentic Indian village life! When a terrify
 ### 9. The High-Retention Mega-Prompts
 
 #### **Block 1: The Scenic Establishing Shot (0-10s)**
-*   **CONSISTENCY:** Heavy monsoon rain, violent thunderstorm, dusk lighting, pitch-black mud-house village.
+*   **CONSISTENCY:** Heavy monsoon rain, violent thunderstorm, dusk lighting, deep indigo mud-house village.
 *Generate all 3 options and A/B test the first frame for maximum STW retention. Establish the harsh disruption.*
 > **Hook A (The Flash):** 
-> *Shot 1 (0-3s):* `[Wide Angle] Millisecond 1: A massive, blinding flash of white lightning instantly illuminates a pitch-black, dark 2D anime village. A violent thunderstorm pours down.`
+> *Shot 1 (0-3s):* `[Wide Angle] Millisecond 1: A massive, blinding flash of white lightning instantly illuminates a deep indigo, richly colored 2D anime village. A violent thunderstorm pours down.`
 > *Shot 2 (3-6s):* `[Extreme Macro] Heavy, hyper-realistic raindrops aggressively pound into a deep, muddy puddle, splashing violently.`
 > *Shot 3 (6-10s):* `[Medium Shot] The camera tilts up to a heavily flooded 2D anime village courtyard, the mud houses completely dark as the power is knocked out.`
 > **Hook B (The Wind):** 
-> *Shot 1 (0-3s):* `[Wide Angle] A pitch-black 2D anime village at dusk. Violent, howling winds whip the heavy rain sideways into the mud walls.`
+> *Shot 1 (0-3s):* `[Wide Angle] A deep indigo 2D anime village at dusk. Violent, howling winds whip the heavy rain sideways into the mud walls.`
 > *Shot 2 (3-6s):* `[Close Up] A wooden window shutter slams violently against a mud wall in the heavy wind and rain.`
-> *Shot 3 (6-10s):* `[Wide Angle] Periodic flashes of lightning briefly illuminate the completely dark, powerless village as the thunderstorm rages on.`
+> *Shot 3 (6-10s):* `[Wide Angle] Periodic flashes of lightning briefly illuminate the deeply shadowed, powerless village as the thunderstorm rages on.`
 > **Hook C (The Flood):** 
-> *Shot 1 (0-3s):* `[Wide Angle] The camera looks out into absolute pitch-black darkness. A sudden flash of lightning reveals a completely flooded 2D anime village courtyard.`
+> *Shot 1 (0-3s):* `[Wide Angle] The camera looks out into a deep indigo, ambient moonlight. A sudden flash of lightning reveals a completely flooded 2D anime village courtyard.`
 > *Shot 2 (3-6s):* `[Close Up] Muddy floodwater rushes rapidly past a traditional clay pot sitting on the ground in the heavy rain.`
-> *Shot 3 (6-10s):* `[Wide Angle] The rain pounds relentlessly on the thatched roofs of the pitch-black, powerless mud houses.`
+> *Shot 3 (6-10s):* `[Wide Angle] The rain pounds relentlessly on the thatched roofs of the deep blue, powerless mud houses.`
 *   **Foley Sync:** `[Constant]` Extremely heavy, roaring monsoon rain and howling wind (-12dB bed). `[0.0s - 3.0s]` A terrifying, deafening crack of thunder (-3dB spike).
 
 #### **Block 2: The Routine / Awakening (10-20s)**
-*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), Daughter (brown skin, distinct rural Indian features, large expressive eyes, braided dark hair, bright yellow cotton frock), rustic mud-house porch, pitch-black rainstorm.
-> *Shot 1 (10-15s):* `[Medium Shot] On a dark, covered 2D anime porch of a rustic Indian mud-house, the young Daughter (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, bright yellow cotton frock) clutches her Father's arm, shivering and looking frightened by the pitch-black darkness and roaring thunder.`
-> *Shot 2 (15-20s):* `[Close Up] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta, gentle, reassuring smile) gently pats her head in the dark, turning toward the pitch-black rustic kitchen to create some warmth.`
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), Daughter (brown skin, distinct rural Indian features, large expressive eyes, braided dark hair, bright yellow cotton frock), rustic mud-house porch, vibrant indigo rainstorm.
+> *Shot 1 (10-15s):* `[Medium Shot] On a dark, covered 2D anime porch of a rustic Indian mud-house, the young Daughter (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, bright yellow cotton frock) clutches her Father's arm, shivering and looking frightened by the deep shadows and roaring thunder.`
+> *Shot 2 (15-20s):* `[Close Up] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta, gentle, reassuring smile) gently pats her head in the dark, turning toward the deeply shadowed rustic kitchen to create some warmth.`
 *   **Foley Sync:** `[10.0s - 20.0s]` The continuous heavy rain, mixed with a soft, nervous rustle of clothing.
 
 #### **Block 3: The Harvest / Sourcing (20-30s)**
-*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, pitch-black darkness to warm golden firelight.
-> *Shot 1 (20-25s):* `[Extreme Macro] In absolute pitch-black darkness, a wooden match is struck. It bursts into a bright, warm golden flame. The light reveals flat 2D anime hands (brown Indian skin) holding the match.`
+*   **CONSISTENCY:** Father (brown skin, distinct rural Indian features, short dark hair, gentle stubble, faded blue cotton kurta), rustic mud-house kitchen, deep indigo shadows to warm golden firelight.
+> *Shot 1 (20-25s):* `[Extreme Macro] In deep indigo shadows, a wooden match is struck. It bursts into a bright, warm golden flame. The light reveals flat 2D anime hands (brown Indian skin) holding the match.`
 > *Shot 2 (25-30s):* `[Medium Shot] The Father (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, faded blue cotton kurta) uses the match to light a traditional clay Chulha (stove) inside a rustic Indian mud-house. The warm, golden firelight instantly pushes back the darkness, casting beautiful, cozy shadows on the clay wall.`
 *   **Foley Sync:** `[20.0s - 25.0s]` The sharp, crisp *SSSS-CRACK* of a match striking. `[25.0s - 30.0s]` The comforting, low *WHOOSH* and crackle of dry wood catching fire.
 
@@ -105,7 +105,7 @@ Experience the ultimate comfort of authentic Indian village life! When a terrify
 > *Shot 1 (60-63s):* `[Extreme Macro] Flat 2D anime teeth (brown Indian skin) bite rapidly into a hyper-realistic, perfectly golden, crunchy onion pakora, steam escaping from the inside.`
 > *Shot 2 (63-66s):* `[Medium Shot] Sitting safely on the rustic mud-house porch, the young Daughter (Flat 2D anime, brown Indian skin, distinct rural Indian facial features, bright yellow cotton frock, huge happy smile) holds the warm clay cup with both hands, lifting it rapidly to her mouth.`
 > *Shot 3 (66-70s):* `[Extreme Macro] She takes a deep sip of the steaming, frothy Tandoori Chai.`
-> *Shot 4 (70.0s):* `**[THE VISUAL ANCHOR LOOP CUT]** [Wide Angle] Exactly as she swallows, a massive lightning flash hits, and the camera hard-cuts to the pitch-black, lightning-lit wide shot of the thunderstorm. **CRITICAL:** This final 1-frame cut MUST perfectly match the establishing shot in Block 1.`
+> *Shot 4 (70.0s):* `**[THE VISUAL ANCHOR LOOP CUT]** [Wide Angle] Exactly as she swallows, a massive lightning flash hits, and the camera hard-cuts to the vibrant indigo, lightning-lit wide shot of the thunderstorm. **CRITICAL:** This final 1-frame cut MUST perfectly match the establishing shot in Block 1.`
 *   **Foley Sync:** `[60.0s - 63.0s]` A deafening, dry *CRUNCH* of the pakora. `[63.0s - 66.0s]` Soft blowing on hot tea. `[66.0s - 70.0s]` A soft slurp and contented sigh. Exactly at 70.0s, the audio hard-clips instantly back to the roaring thunder of Block 1.
 
 ---

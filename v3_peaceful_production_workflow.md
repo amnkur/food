@@ -61,6 +61,10 @@ You must execute the following mathematical pacing structure to craft short, rep
 **Rule:** Because each 10-second block is generated separately by the AI, characters will randomly change clothes, facial features, or hairstyles between shots unless explicitly locked.
 **Execution:** You must define the EXACT physical characteristics (age, hair, facial features) and the EXACT attire for each character (e.g., "Father: short dark hair, gentle smile, faded blue cotton kurta"). You must enforce this by adding a dedicated `*   **CONSISTENCY:**` tag at the top of EVERY 10-second prompt block to guarantee these traits are passed directly to the generator.
 
+### H. The Vibrant Night Protocol (No Dullness)
+**Rule:** AI generators will default to dull, grey, desaturated mud when prompted with "dark," "night," or "power cut." You must NEVER generate a dull or colorless frame.
+**Execution:** Even during storms or nighttime, you must explicitly prompt for vibrant, rich Ghibli colors. Use terms like `deep indigo night, glowing teal storm clouds, rich saturated colors, high contrast ambient moonlight`. Never use the word `pitch-black`.
+
 ---
 
 ## 4. STRICT ASMR FOLEY RULES
@@ -136,4 +140,4 @@ Generate the video using the sequential prompt blocks dictated by your Pacing Ma
 *   The pinned comment must be highly polarizing or intensely nostalgic.
 
 ### 11. Negative Prompt
-Must exclude: violent, aggressive, chaotic, frenzy, photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, text, text artifacts, extra hands, modern kitchen, dull, slow, european architecture, japanese architecture, pale skin, western clothing, modern furniture, white nightgown.
+Must exclude: pitch-black, dull, grey, desaturated, colorless, violent, aggressive, chaotic, frenzy, photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, text, text artifacts, extra hands, modern kitchen, slow, european architecture, japanese architecture, pale skin, western clothing, modern furniture, white nightgown.
