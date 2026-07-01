@@ -90,6 +90,10 @@ After a full workflow audit, the implementation should also enforce:
 - Finished-food or near-final food promise before 2 seconds.
 - Meal abundance signal in the first 3 seconds or thumbnail anchor.
 - Optional editor-added hook caption guidance, with no AI-generated text inside visual prompts.
+- Separate live-researched metadata packs for YouTube Shorts and Instagram Reels.
+- YouTube output: title, description, hashtags, backend tags, and pinned comment.
+- Instagram output: title/cover line, description/caption, CTA, hashtags, and pinned comment.
+- Platform SEO research summary with source date, keyword patterns, official guidance, and confidence level.
 - Block-specific minimum cut counts based on duration.
 - Literal `Millisecond 1:` first-frame hook in the first shot.
 - Literal `Loop Match:` note in the final shot.

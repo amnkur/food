@@ -53,6 +53,7 @@ Before generating metadata, story stakes, or final prompts, perform a live web r
 
 Research must cover:
 - Trending semantic keywords for YouTube Shorts in the episode's food/weather niche.
+- Trending semantic keywords for Instagram Reels in the episode's food/weather niche.
 - Dish-specific cultural details, serving context, ingredient behavior, or regional texture.
 - Comparable high-performing visual patterns when relevant, such as rainy food, family meal, harvest-to-plate, fried snack, breakfast, dinner, or nostalgia.
 - Reference-channel pattern audit when the user provides example channels or Shorts: first-frame food visibility, character count, emotional expression, weather/light contrast, title structure, caption strategy, dish abundance, and recurring nostalgia objects.
@@ -64,6 +65,14 @@ The final bundle must include a short **Research Notes Used** section with links
 **Professional Writer Research Rule:** Research must be converted into visible story texture. For example, if the dish is poori aloo, the story should use believable actions such as dough resting, oil temperature testing, potato masala thickness, brass thali plating, and morning serving context. Do not merely add researched words to SEO fields.
 
 **Competitive Alignment Rule:** When reference channels are provided, the final bundle must include a short **Reference Alignment Notes** section explaining which observable winning patterns were adopted and which were intentionally rejected. Do not copy a reference video beat-for-beat; translate the pattern into a fresh story.
+
+**Platform Metadata Research Rule:** The bundle must perform separate platform research for:
+- **YouTube Shorts SEO:** current Shorts/search keyword patterns, top comparable Shorts title phrasing, relevant hashtags, description language, backend tag variants, pinned comment patterns, and official YouTube metadata guidance.
+- **Instagram Reels SEO:** current Reels keyword patterns, caption/title phrasing, CTA style, hashtag limits or best practices, pinned comment patterns, share/save language, and official or current platform guidance.
+
+Do not reuse the same metadata blindly on both platforms. YouTube metadata should be search/title/description/tag optimized. Instagram metadata should be caption/CTA/share/save/hashtag optimized.
+
+**Source Priority Rule:** For platform rules, prefer official YouTube/Google and Instagram/Meta sources. If official Instagram guidance is not publicly accessible, use current reputable reporting and clearly label it. For trend keywords, use live web/channel/reference observations and mark the date.
 
 ---
 
@@ -450,52 +459,78 @@ The bundle must contain:
 4. **Story Stakes**
 5. **Cinematic Story Summary**
 6. **Why This Can Loop Past 100% Retention**
-7. **Title Options**
-8. **Distribution Mode**
-9. **Description For Short**
-10. **Optional Research Hashtags**
-11. **Recommended Upload Hashtags**
-12. **YouTube Backend Tags**
-13. **1-Frame Anchor Protocol**
-14. **4-Color Palette**
-15. **70-Second 5-Block Pacing Map**
-16. **7-Group AI Generation Map**
-17. **Cross-Group Consistency Locks**
-18. **Dual-Band ASMR Foley Map**
-19. **High-Retention Mega-Prompts**
-20. **Optional Editor-Added Hook Caption**
-21. **Best Pinned Comment**
-22. **Retention QA Checklist**
-23. **Brightness and Color QA Checklist**
-24. **Generator Safety QA Checklist**
-25. **Suggested History Log Entry**
-26. **Negative Prompt**
+7. **Platform SEO Research Summary**
+8. **YouTube Shorts Metadata Pack**
+9. **Instagram Reels Metadata Pack**
+10. **Distribution Mode**
+11. **1-Frame Anchor Protocol**
+12. **4-Color Palette**
+13. **70-Second 5-Block Pacing Map**
+14. **7-Group AI Generation Map**
+15. **Cross-Group Consistency Locks**
+16. **Dual-Band ASMR Foley Map**
+17. **High-Retention Mega-Prompts**
+18. **Optional Editor-Added Hook Caption**
+19. **Retention QA Checklist**
+20. **Brightness and Color QA Checklist**
+21. **Generator Safety QA Checklist**
+22. **Platform Metadata QA Checklist**
+23. **Suggested History Log Entry**
+24. **Negative Prompt**
 
 ---
 
-## 18. Metadata Rules
+## 18. Platform SEO and Metadata Rules
 
-The description must include:
+Every bundle must include two separate metadata packs: one for YouTube Shorts and one for Instagram Reels.
+
+### YouTube Shorts Metadata Pack
+
+Must include:
+- **YouTube Title:** 3 options, mark one `[Best Upload Title]`.
+- **YouTube Description:** 3-4 keyword-rich sentences.
+- **YouTube Hashtags:** 3-5 recommended hashtags for the description.
+- **YouTube Backend Tags:** 15-20 comma-separated tags, including spelling variants and semantic bridges.
+- **YouTube Pinned Comment:** 1 comment designed for nostalgia, debate, or emotional response.
+
+The YouTube description must include:
 
 `A cinematic, 2D anime-inspired artistic exploration of traditional Indian village cooking and ASMR.`
 
-The description must be 3-4 rich sentences using researched semantic keywords. It should bridge:
-- Indian village cooking
-- Food ASMR
-- Dish name
-- Weather mood
-- Anime/Ghibli-inspired visual style
-- Emotional hook
+YouTube rules:
+- Lead with food + weather + emotional payoff in the title.
+- Description should bridge Indian village cooking, food ASMR, dish name, weather mood, anime/Ghibli-inspired style, and emotional hook.
+- Backend tags are useful mainly for misspellings and alternate terms; do not overvalue them.
+- Do not stuff excessive hashtags into the description.
+- Use official YouTube guidance as a baseline: title, thumbnail, and description matter more for discovery than tags; tags have a minimal role except for misspellings or alternate spellings.
 
-Backend tags must include 15-20 comma-separated tags bridging:
-- Dish
-- Weather
-- ASMR
-- Village cooking
-- Anime/Ghibli-inspired style
-- Regional food terms when relevant
+### Instagram Reels Metadata Pack
 
-Titles should be concrete and emotional. Prefer food + weather + feeling.
+Must include:
+- **Instagram Title/Cover Line:** 2-4 short options, optimized for the first line or cover text.
+- **Instagram Description/Caption:** 1-3 short paragraphs, emotionally readable and less keyword-stuffed than YouTube.
+- **Instagram CTA:** 3 options, each asking for one simple action such as save, share, comment, or follow.
+- **Instagram Hashtags:** 3-5 highly relevant hashtags unless current research indicates a different limit.
+- **Instagram Pinned Comment:** 1 comment designed to trigger replies, saves, or shares.
+
+Instagram rules:
+- Use a warmer caption voice than YouTube. Make it feel human and save/share-worthy.
+- Put the strongest hook in the first line.
+- Prefer 3-5 specific hashtags over a long generic block.
+- Include one CTA only. Do not ask the viewer to like, save, share, comment, and follow all at once.
+- If current research indicates Reels discovery or hashtag rules have changed, follow the latest researched guidance and cite it in `Platform SEO Research Summary`.
+
+### Shared Metadata Rules
+
+All metadata must be generated from live platform research plus the episode's actual story, dish, weather, character, and visual hook.
+
+The **Platform SEO Research Summary** must include:
+- Date of research.
+- YouTube Shorts keyword patterns found.
+- Instagram Reels keyword patterns found.
+- Reference video/channel metadata patterns if examples were provided.
+- Official/platform guidance used.
+- Confidence level: `high`, `medium`, or `low`.
 
 Winning title patterns to prefer:
 - Weather + dish + village life.
@@ -621,7 +656,23 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 24. Preflight Failure Rules
+## 24. Platform Metadata QA Checklist
+
+Before finalizing a bundle, answer `PASS` or `FIXED` to all:
+- Does the Platform SEO Research Summary include a research date?
+- Does the Platform SEO Research Summary separately list YouTube Shorts and Instagram Reels findings?
+- Does the YouTube pack include title, description, hashtags, backend tags, and pinned comment?
+- Does the YouTube title prioritize food + weather + emotional hook?
+- Does the YouTube description include the required algorithmic bridge sentence?
+- Are YouTube backend tags used for semantic variants and misspellings rather than spam?
+- Does the Instagram pack include title/cover line, description/caption, CTA, hashtags, and pinned comment?
+- Does the Instagram CTA ask for only one simple action?
+- Are Instagram hashtags specific, current, and not copied blindly from YouTube?
+- Are platform differences visible instead of duplicated generic metadata?
+
+---
+
+## 25. Preflight Failure Rules
 
 If any QA checklist item fails:
 - Do not finalize the bundle.
@@ -641,7 +692,7 @@ QA checklists in the final bundle must be filled out as `PASS` or `FIXED`, not l
 
 ---
 
-## 25. Negative Prompt
+## 26. Negative Prompt
 
 Every bundle must include this baseline negative prompt, adapted only when needed:
 
@@ -649,7 +700,7 @@ Every bundle must include this baseline negative prompt, adapted only when neede
 
 ---
 
-## 26. Final Instruction To The Generator
+## 27. Final Instruction To The Generator
 
 When this workflow is used, do not create a slow scenic film. Create a 70-second, story-driven, bright, food-forward, Indian village ASMR loop where every second earns its place.
 
