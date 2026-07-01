@@ -86,6 +86,10 @@ After a full workflow audit, the implementation should also enforce:
 - Exactly 7 AI generation groups of 10.0 seconds or less: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70.
 - A dual map system: 5 story blocks for narrative logic and 7 generation groups for AI rendering.
 - Cross-group consistency locks for character, environment, weather, light, palette, props, food state, utensil state, and handoff motion.
+- Reference-channel alignment notes when examples are provided.
+- Finished-food or near-final food promise before 2 seconds.
+- Meal abundance signal in the first 3 seconds or thumbnail anchor.
+- Optional editor-added hook caption guidance, with no AI-generated text inside visual prompts.
 - Block-specific minimum cut counts based on duration.
 - Literal `Millisecond 1:` first-frame hook in the first shot.
 - Literal `Loop Match:` note in the final shot.

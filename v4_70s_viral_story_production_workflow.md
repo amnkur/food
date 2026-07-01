@@ -55,12 +55,15 @@ Research must cover:
 - Trending semantic keywords for YouTube Shorts in the episode's food/weather niche.
 - Dish-specific cultural details, serving context, ingredient behavior, or regional texture.
 - Comparable high-performing visual patterns when relevant, such as rainy food, family meal, harvest-to-plate, fried snack, breakfast, dinner, or nostalgia.
+- Reference-channel pattern audit when the user provides example channels or Shorts: first-frame food visibility, character count, emotional expression, weather/light contrast, title structure, caption strategy, dish abundance, and recurring nostalgia objects.
 
 The final bundle must include a short **Research Notes Used** section with links. Research should improve authenticity and metadata. It must not turn the video into an educational lecture.
 
 **Research Failure Protocol:** If live web research is unavailable, the generated bundle must explicitly state `Live research unavailable` and use only locally available config, prior channel notes, and stable culinary knowledge. Do not invent current trends, rankings, view counts, or platform changes. Mark metadata confidence as `medium` instead of `high`.
 
 **Professional Writer Research Rule:** Research must be converted into visible story texture. For example, if the dish is poori aloo, the story should use believable actions such as dough resting, oil temperature testing, potato masala thickness, brass thali plating, and morning serving context. Do not merely add researched words to SEO fields.
+
+**Competitive Alignment Rule:** When reference channels are provided, the final bundle must include a short **Reference Alignment Notes** section explaining which observable winning patterns were adopted and which were intentionally rejected. Do not copy a reference video beat-for-beat; translate the pattern into a fresh story.
 
 ---
 
@@ -151,6 +154,10 @@ The first 0.5 seconds must contain a high-clarity sensory hook:
 
 The first shot of Block 1 must literally include `Millisecond 1:` followed by the exact visual action that appears at the first frame.
 
+**Finished-Food Promise Rule:** Even when the episode is harvest-to-plate, the viewer must see a near-final or fully finished food promise before 2.0 seconds. This can be a flash-forward hero frame, a plated meal preview, a gravy dip, a puffed bread, or a full thali reveal. Do not make the viewer wait until Block 4 or 5 to understand the food reward.
+
+**Abundance Frame Rule:** The first 3 seconds or the thumbnail anchor must include a sense of meal abundance: main dish plus at least two supporting elements such as rice, roti/poori/paratha, chutney, onion, pickle, salad, papad, tea, dahi, or garnish. The food should feel like a complete village meal, not a lonely bowl.
+
 After the first sensory hook, the shot may reveal the scenic village world.
 
 Generate 3 first-frame hook variants:
@@ -171,7 +178,8 @@ Must include:
 - Sensory hook in the first 0.5 seconds.
 - A wide village reveal after the hook.
 - Visible warm light source: chulha, doorway, lantern, sunrise, stove flame, or brass reflection.
-- Clear food or ingredient promise before 3 seconds.
+- Clear finished-food or near-finished food promise before 2 seconds.
+- Meal abundance signal before 3 seconds.
 - At least 4 cuts.
 
 ### Block 2: The Routine or Awakening (12-24s)
@@ -247,6 +255,7 @@ Rules:
 - The first shot must include `Millisecond 1:` inside the Visual Prompt.
 - The final shot must include `Loop Match:` inside the Continuity Link.
 - Every shot duration must be 3.5 seconds or shorter.
+- If a shot is the opening hook, its Retention Purpose must explicitly state `finished-food promise` or `near-final food promise`.
 
 ---
 
@@ -278,6 +287,8 @@ Food, utensils, and serving details must feel Indian:
 - Brass thali, katori, lota, clay handi, iron kadhai, stone sil-batta, khal-dasta, banana leaf, sal leaf, bamboo basket, clay chulha.
 - Hands should perform culturally plausible actions.
 - Cooking methods should match the dish.
+
+**Complete Meal Context Rule:** Unless the user asks for a single-item snack, the visual food world must include the requested dish plus plausible accompaniments. Examples: aloo matar with poori and onion; dal tadka with rice, papad, pickle; pakoda with chutney and chai; paratha with dahi, pickle, and butter.
 
 ---
 
@@ -398,6 +409,8 @@ The hero shot must be placed in the middle or final third of the video so the ed
 
 Hero shot requirements:
 - Food must dominate the frame.
+- The finished dish must be instantly recognizable.
+- The frame must show abundance: main dish plus at least two supporting elements unless the episode is explicitly a single snack.
 - One human emotional cue must be visible.
 - Weather or village context must be visible.
 - Warm light must touch the food.
@@ -433,28 +446,30 @@ The bundle must contain:
 
 1. **Configuration Matrix Used**
 2. **Research Notes Used**
-3. **Story Stakes**
-4. **Cinematic Story Summary**
-5. **Why This Can Loop Past 100% Retention**
-6. **Title Options**
-7. **Distribution Mode**
-8. **Description For Short**
-9. **Optional Research Hashtags**
-10. **Recommended Upload Hashtags**
-11. **YouTube Backend Tags**
-12. **1-Frame Anchor Protocol**
-13. **4-Color Palette**
-14. **70-Second 5-Block Pacing Map**
-15. **7-Group AI Generation Map**
-16. **Cross-Group Consistency Locks**
-17. **Dual-Band ASMR Foley Map**
-18. **High-Retention Mega-Prompts**
-19. **Best Pinned Comment**
-20. **Retention QA Checklist**
-21. **Brightness and Color QA Checklist**
-22. **Generator Safety QA Checklist**
-23. **Suggested History Log Entry**
-24. **Negative Prompt**
+3. **Reference Alignment Notes**
+4. **Story Stakes**
+5. **Cinematic Story Summary**
+6. **Why This Can Loop Past 100% Retention**
+7. **Title Options**
+8. **Distribution Mode**
+9. **Description For Short**
+10. **Optional Research Hashtags**
+11. **Recommended Upload Hashtags**
+12. **YouTube Backend Tags**
+13. **1-Frame Anchor Protocol**
+14. **4-Color Palette**
+15. **70-Second 5-Block Pacing Map**
+16. **7-Group AI Generation Map**
+17. **Cross-Group Consistency Locks**
+18. **Dual-Band ASMR Foley Map**
+19. **High-Retention Mega-Prompts**
+20. **Optional Editor-Added Hook Caption**
+21. **Best Pinned Comment**
+22. **Retention QA Checklist**
+23. **Brightness and Color QA Checklist**
+24. **Generator Safety QA Checklist**
+25. **Suggested History Log Entry**
+26. **Negative Prompt**
 
 ---
 
@@ -482,9 +497,35 @@ Backend tags must include 15-20 comma-separated tags bridging:
 
 Titles should be concrete and emotional. Prefer food + weather + feeling.
 
+Winning title patterns to prefer:
+- Weather + dish + village life.
+- Dish stack + family meal.
+- Nostalgia/emotion + concrete food.
+- Rainy morning/night + hot food.
+
+Avoid vague titles where the food is unclear.
+
 ---
 
-## 19. Prompt Language Safety
+## 19. Optional Editor-Added Hook Caption Rule
+
+Some successful reference Shorts use a top caption to make the situation instantly readable. AI image/video generators often create garbled text, so captions must not be generated inside the AI visual prompt.
+
+If a caption would improve STW, include an **Optional Editor-Added Hook Caption** section with:
+- One short caption, 3-8 words.
+- Placement: top safe area, outside the main food/face region.
+- Style: clean high-contrast editor text added after generation.
+- Purpose: clarify nostalgia, joke, weather problem, or food promise.
+
+Examples:
+- `Rainy Morning Aloo Poori`
+- `Dadi's Fast Breakfast`
+- `Before School Hot Poori`
+- `Rainy Night Family Dinner`
+
+---
+
+## 20. Prompt Language Safety
 
 Use:
 - swift
@@ -523,11 +564,12 @@ Safety wording:
 
 ---
 
-## 20. Retention QA Checklist
+## 21. Retention QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does the first 0.5 seconds contain a food/weather/tactile hook?
-- Is food or ingredient promise clear before 3 seconds?
+- Is finished-food or near-final food promise clear before 2 seconds?
+- Is meal abundance visible in the first 3 seconds or thumbnail anchor?
 - Does every 7-second span contain a sensory reward?
 - Are there no shots longer than 3.5 seconds?
 - Are there exactly 7 AI generation groups?
@@ -550,7 +592,7 @@ Before finalizing a bundle, answer yes to all:
 
 ---
 
-## 21. Brightness and Color QA Checklist
+## 22. Brightness and Color QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Does every shot contain a specific light source?
@@ -561,10 +603,11 @@ Before finalizing a bundle, answer yes to all:
 - Does every macro shot describe the surrounding environment?
 - Are rain, fog, mud, or night balanced by saturated color?
 - Does the thumbnail frame read clearly on a phone screen?
+- Does the thumbnail/anchor show the finished dish clearly, not only ingredients?
 
 ---
 
-## 22. Generator Safety QA Checklist
+## 23. Generator Safety QA Checklist
 
 Before finalizing a bundle, answer yes to all:
 - Are all humans explicitly 2D anime and never photorealistic?
@@ -574,10 +617,11 @@ Before finalizing a bundle, answer yes to all:
 - Are positive prompts free of banned tone words?
 - Does the negative prompt include all required exclusions?
 - Has the final bundle been scanned so banned prompt words appear only in the negative prompt or in rule explanations, not inside shot Visual Prompts?
+- Is any hook caption marked as editor-added rather than AI-generated visual text?
 
 ---
 
-## 23. Preflight Failure Rules
+## 24. Preflight Failure Rules
 
 If any QA checklist item fails:
 - Do not finalize the bundle.
@@ -597,7 +641,7 @@ QA checklists in the final bundle must be filled out as `PASS` or `FIXED`, not l
 
 ---
 
-## 24. Negative Prompt
+## 25. Negative Prompt
 
 Every bundle must include this baseline negative prompt, adapted only when needed:
 
@@ -605,7 +649,7 @@ Every bundle must include this baseline negative prompt, adapted only when neede
 
 ---
 
-## 25. Final Instruction To The Generator
+## 26. Final Instruction To The Generator
 
 When this workflow is used, do not create a slow scenic film. Create a 70-second, story-driven, bright, food-forward, Indian village ASMR loop where every second earns its place.
 
