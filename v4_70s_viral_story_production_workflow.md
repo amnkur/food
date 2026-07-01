@@ -75,6 +75,21 @@ The workflow uses 5 macro story blocks. Each block contains multiple short cuts.
 - **Block 4 (40-58s): Detailed ASMR Cooking**
 - **Block 5 (58-70s): The Shared Meal & Cozy Climax**
 
+**AI Generation Group Rule:** Most AI video generators can reliably generate only up to 10 seconds per prompt/group. Therefore, every 70-second bundle must also be divided into exactly 7 generation groups:
+- **Group 1 (0-10s)**
+- **Group 2 (10-20s)**
+- **Group 3 (20-30s)**
+- **Group 4 (30-40s)**
+- **Group 5 (40-50s)**
+- **Group 6 (50-60s)**
+- **Group 7 (60-70s)**
+
+No generation group may exceed 10.0 seconds. The 5 story blocks may cross group boundaries, but the prompt output must always include both views:
+- The **5-block story map** for narrative logic.
+- The **7-group generation map** for AI rendering.
+
+When a story block crosses a 10-second group boundary, repeat the relevant consistency locks at the start of the new group. Do not assume the AI remembers anything from the previous group.
+
 **Shot Rules:**
 - No shot may exceed 3.5 seconds.
 - Minimum cut count is based on block duration:
@@ -94,6 +109,8 @@ The workflow uses 5 macro story blocks. Each block contains multiple short cuts.
 **Continuity Math Rule:** The generator must not leave time gaps between shots. The last frame of each shot should motivate the next shot through motion, gaze, hand position, steam direction, sound, or object placement.
 
 **Timeline Checksum Rule:** The pacing map and mega-prompts must prove the runtime totals exactly 70.0 seconds. Shot timestamps must start at 0.0s, end at 70.0s, and contain no gaps or overlaps. If the timeline does not add up, rewrite before finalizing.
+
+**Dual Map Checksum Rule:** The 5-block story map and 7-group generation map must reference the same shot timestamps. A shot may not be assigned to two different times, and no shot may disappear from one map.
 
 ---
 
@@ -277,7 +294,22 @@ Before prompts, define exact character identities:
 
 If an existing character reference file in the workspace matches the selected archetype, use it as the starting identity lock. If no reference exists, create a new identity lock in the bundle before writing shots.
 
-At the top of every block, include a **CONSISTENCY** tag that repeats these traits.
+At the top of every story block and every 10-second generation group, include a **CONSISTENCY** tag that repeats these traits.
+
+Because each 10-second group may be generated independently, every group must include a **CROSS-GROUP LOCK** with:
+- Exact character identity and attire.
+- Exact environment: village type, house style, courtyard/kitchen position, fields, trees, props.
+- Exact weather: rain direction, fog density, sunlight/moonlight, cloud color, wind level.
+- Exact lighting: foreground warm light source, background cool light source, shadow direction.
+- Exact 4-color palette.
+- Exact recurring memory object and its position.
+- Exact food state at the start of the group and expected food state at the end of the group.
+- Exact utensil state and placement.
+- Exact camera continuity if the group begins or ends mid-action.
+
+Each generation group must begin with a brief **Previously Visible:** sentence describing what the viewer saw in the last 1 second of the previous group. Each group except Group 7 must end with a **Next Group Handoff:** sentence describing the visual motion that continues into the next group.
+
+Group 1 must define the complete world lock. Groups 2-7 must repeat and update it instead of inventing a new environment, outfit, food color, weather intensity, or prop layout.
 
 Every character mention inside a shot must include:
 - `(Flat 2D cell-shaded anime style)`
@@ -413,14 +445,16 @@ The bundle must contain:
 12. **1-Frame Anchor Protocol**
 13. **4-Color Palette**
 14. **70-Second 5-Block Pacing Map**
-15. **Dual-Band ASMR Foley Map**
-16. **High-Retention Mega-Prompts**
-17. **Best Pinned Comment**
-18. **Retention QA Checklist**
-19. **Brightness and Color QA Checklist**
-20. **Generator Safety QA Checklist**
-21. **Suggested History Log Entry**
-22. **Negative Prompt**
+15. **7-Group AI Generation Map**
+16. **Cross-Group Consistency Locks**
+17. **Dual-Band ASMR Foley Map**
+18. **High-Retention Mega-Prompts**
+19. **Best Pinned Comment**
+20. **Retention QA Checklist**
+21. **Brightness and Color QA Checklist**
+22. **Generator Safety QA Checklist**
+23. **Suggested History Log Entry**
+24. **Negative Prompt**
 
 ---
 
@@ -496,8 +530,14 @@ Before finalizing a bundle, answer yes to all:
 - Is food or ingredient promise clear before 3 seconds?
 - Does every 7-second span contain a sensory reward?
 - Are there no shots longer than 3.5 seconds?
+- Are there exactly 7 AI generation groups?
+- Is every AI generation group 10.0 seconds or shorter?
+- Does every generation group include a CROSS-GROUP LOCK?
+- Does each Group 2-7 include `Previously Visible:`?
+- Does each Group 1-6 include `Next Group Handoff:`?
 - Does the cut count satisfy the minimum for each block duration?
 - Does the timeline start at 0.0s, end at 70.0s, and contain no gaps or overlaps?
+- Do the 5-block story map and 7-group generation map use the same timestamps?
 - Does the first shot include a literal `Millisecond 1:` hook?
 - Are there no two quiet shots back-to-back?
 - Does every block contain both human emotion and tactile action?

@@ -83,6 +83,9 @@ This preserves retention intensity while protecting the peaceful aesthetic and n
 ## Hardening Addendum
 After a full workflow audit, the implementation should also enforce:
 - Exact 70.0-second timeline checksum with no shot gaps or overlaps.
+- Exactly 7 AI generation groups of 10.0 seconds or less: 0-10, 10-20, 20-30, 30-40, 40-50, 50-60, 60-70.
+- A dual map system: 5 story blocks for narrative logic and 7 generation groups for AI rendering.
+- Cross-group consistency locks for character, environment, weather, light, palette, props, food state, utensil state, and handoff motion.
 - Block-specific minimum cut counts based on duration.
 - Literal `Millisecond 1:` first-frame hook in the first shot.
 - Literal `Loop Match:` note in the final shot.
