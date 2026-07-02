@@ -64,7 +64,7 @@ The final bundle must include a short **Research Notes Used** section with links
 
 **Professional Writer Research Rule:** Research must be converted into visible story texture. For example, if the dish is poori aloo, the story should use believable actions such as dough resting, oil temperature testing, potato masala thickness, brass thali plating, and morning serving context. Do not merely add researched words to SEO fields.
 
-**Competitive Alignment Rule:** When reference channels are provided, the final bundle must include a short **Reference Alignment Notes** section explaining which observable winning patterns were adopted and which were intentionally rejected. Do not copy a reference video beat-for-beat; translate the pattern into a fresh story.
+**Competitive Alignment Rule:** When reference channels are provided, the compact **Research Notes Used** section must include a short **Reference Alignment Notes** subsection explaining which observable winning patterns were adopted and which were intentionally rejected. Do not copy a reference video beat-for-beat; translate the pattern into a fresh story.
 
 **Platform Metadata Research Rule:** The bundle must perform separate platform research for:
 - **YouTube Shorts SEO:** current Shorts/search keyword patterns, top comparable Shorts title phrasing, relevant hashtags, description language, backend tag variants, pinned comment patterns, and official YouTube metadata guidance.
@@ -451,39 +451,27 @@ At the end of the bundle, include a **Suggested History Log Entry** JSON object 
 
 Save the final generated asset bundle as Markdown under `output/`.
 
-The bundle must contain:
+The saved `output/` bundle must be a compact operator file, not a full planning dossier. It must contain only these sections:
 
-1. **Configuration Matrix Used**
+1. **Episode Setup**
 2. **Research Notes Used**
-3. **Reference Alignment Notes**
-4. **Story Stakes**
-5. **Cinematic Story Summary**
-6. **Why This Can Loop Past 100% Retention**
-7. **Platform SEO Research Summary**
-8. **YouTube Shorts Metadata Pack**
-9. **Instagram Reels Metadata Pack**
-10. **Distribution Mode**
-11. **1-Frame Anchor Protocol**
-12. **4-Color Palette**
-13. **70-Second 5-Block Pacing Map**
-14. **7-Group AI Generation Map**
-15. **Cross-Group Consistency Locks**
-16. **Dual-Band ASMR Foley Map**
-17. **High-Retention Mega-Prompts**
-18. **Copy-Ready 10-Second Prompt Blocks**
-19. **Optional Editor-Added Hook Caption**
-20. **Retention QA Checklist**
-21. **Brightness and Color QA Checklist**
-22. **Generator Safety QA Checklist**
-23. **Platform Metadata QA Checklist**
-24. **Suggested History Log Entry**
-25. **Negative Prompt**
+3. **Story + Loop Summary**
+4. **YouTube Shorts Metadata Pack**
+5. **Instagram Reels Metadata Pack**
+6. **1-Frame Anchor + Optional Caption**
+7. **Copy-Ready 10-Second Prompt Blocks**
+8. **Suggested History Log Entry**
+9. **Negative Prompt**
+
+The workflow must still internally create and verify the 5-block pacing map, 7-group generation map, consistency locks, foley map, QA checklists, and metadata checks before finalizing. Do not save those internal planning/QA sections in the final `output/` bundle unless the user explicitly asks for a full audit bundle.
+
+The **Copy-Ready 10-Second Prompt Blocks** section must carry all generation-critical details that would otherwise live in the pacing map, group map, consistency locks, foley map, mega-prompts, and negative prompt. This prevents the user from needing to copy from multiple sections.
 
 ---
 
 ## 18. Copy-Ready 10-Second Prompt Blocks Rule
 
-Every bundle must include a dedicated **Copy-Ready 10-Second Prompt Blocks** section immediately after **High-Retention Mega-Prompts**.
+Every saved output bundle must include a dedicated **Copy-Ready 10-Second Prompt Blocks** section.
 
 This section exists so the user can generate each 10-second clip without copying from multiple sections. It must contain exactly 7 self-contained prompt blocks:
 
@@ -518,7 +506,7 @@ No copy block may say:
 
 The copy blocks may duplicate content from other sections. Duplication is required here because usability matters more than brevity.
 
-The **7-Group AI Generation Map** and **High-Retention Mega-Prompts** should still exist for planning and QA, but the copy-ready blocks are the only section the user should need during generation.
+The **7-Group AI Generation Map** and **High-Retention Mega-Prompts** should still be created internally for planning and QA, but the copy-ready blocks are the only prompt section saved in the final output file.
 
 ---
 
@@ -696,7 +684,7 @@ Before finalizing a bundle, answer yes to all:
 - Are modern kitchens, modern furniture, western clothing, pale skin, Japanese architecture, and European architecture excluded?
 - Are positive prompts free of banned tone words?
 - Does the negative prompt include all required exclusions?
-- Has the final bundle been scanned so banned prompt words appear only in the negative prompt or in rule explanations, not inside shot Visual Prompts?
+- Has the saved output bundle been scanned so banned prompt words appear only in the negative prompt or in rule explanations, not inside shot Visual Prompts?
 - Is any hook caption marked as editor-added rather than AI-generated visual text?
 
 ---
@@ -733,7 +721,7 @@ If a prompt accidentally includes a banned positive word:
 - Replace it before final output.
 - Keep the word only inside the negative prompt.
 
-QA checklists in the final bundle must be filled out as `PASS` or `FIXED`, not left as empty questions.
+QA checklists must be completed internally as `PASS` or `FIXED` before saving the compact output bundle. Do not include QA checklists in the saved `output/` file unless the user explicitly asks for a full audit bundle.
 
 ---
 
