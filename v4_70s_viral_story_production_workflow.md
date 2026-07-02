@@ -103,7 +103,7 @@ No generation group may exceed 10.0 seconds. The 5 story blocks may cross group 
 When a story block crosses a 10-second group boundary, repeat the relevant consistency locks at the start of the new group. Do not assume the AI remembers anything from the previous group.
 
 **Shot Rules:**
-- No shot may exceed 3.5 seconds.
+- No shot may exceed 4.0 seconds.
 - Minimum cut count is based on block duration:
   - Block 1, 0-12s: at least 4 cuts.
   - Block 2, 12-24s: at least 4 cuts.
@@ -119,6 +119,8 @@ When a story block crosses a 10-second group boundary, repeat the relevant consi
 **Mobile Format Rule:** All prompts must assume vertical YouTube Shorts framing: 9:16 composition, 1080x1920 safe framing, important food and faces centered in the middle 70% of the frame, no important action hidden behind the right-side Shorts UI, and no tiny food details that only read on desktop.
 
 **Continuity Math Rule:** The generator must not leave time gaps between shots. The last frame of each shot should motivate the next shot through motion, gaze, hand position, steam direction, sound, or object placement.
+
+**Sequential Story Integrity Rule:** The shot sequence must always be narratively and temporally correct. Each shot must follow logically from the previous shot, advance the same central story, and prepare the next shot. Do not create random montage order, repeated actions without progress, skipped preparation steps, sudden location jumps, unexplained food-state changes, or emotional beats that appear before their cause.
 
 **Timeline Checksum Rule:** The pacing map and mega-prompts must prove the runtime totals exactly 70.0 seconds. Shot timestamps must start at 0.0s, end at 70.0s, and contain no gaps or overlaps. If the timeline does not add up, rewrite before finalizing.
 
@@ -139,6 +141,10 @@ Before prompts, generate a **Story Stakes** section:
 - **Why does the final bite loop?** The final action must restart the first sensory hook or mirror the opening composition.
 
 The story must be understandable with no dialogue, no text on screen, and no voiceover. Emotion must be visible through hands, posture, eyes, sharing, waiting, relief, and warmth.
+
+**Full-Video Story Rule:** The entire 70 seconds must function as one complete, interesting story, not as isolated beautiful clips. Every block and every 10-second generation group must contain a clear piece of the same narrative chain: immediate food promise, visible human need, obstacle, careful action, sensory transformation, shared payoff, and loop trigger. If any group can be removed without weakening the story, rewrite it.
+
+**Top-Notch Interest Rule:** The story must include escalating curiosity, not only cozy routine. Add a small visible problem, a caring human decision, a sensory transformation surprise, and a final emotional payoff. The viewer should always be waiting for the next answer: Will the fire catch? Will the poori puff? Will the meal reach the waiting person? Will the first bite complete the loop?
 
 **Story Red-Team Rule:** Before writing prompts, reject any premise where the emotional need is invisible. "Cooking because it is morning" is too weak. "A child must leave for school before the rain worsens, and grandmother quietly prepares hot breakfast" is strong because the viewer can read the stakes without words.
 
@@ -263,7 +269,7 @@ Rules:
 - `Continuity Link` must prevent random-feeling cuts.
 - The first shot must include `Millisecond 1:` inside the Visual Prompt.
 - The final shot must include `Loop Match:` inside the Continuity Link.
-- Every shot duration must be 3.5 seconds or shorter.
+- Every shot duration must be 4.0 seconds or shorter.
 - If a shot is the opening hook, its Retention Purpose must explicitly state `finished-food promise` or `near-final food promise`.
 
 ---
@@ -636,7 +642,7 @@ Before finalizing a bundle, answer yes to all:
 - Is finished-food or near-final food promise clear before 2 seconds?
 - Is meal abundance visible in the first 3 seconds or thumbnail anchor?
 - Does every 7-second span contain a sensory reward?
-- Are there no shots longer than 3.5 seconds?
+- Are there no shots longer than 4.0 seconds?
 - Are there exactly 7 AI generation groups?
 - Is every AI generation group 10.0 seconds or shorter?
 - Does the bundle include exactly 7 copy-ready 10-second prompt blocks?
@@ -648,10 +654,14 @@ Before finalizing a bundle, answer yes to all:
 - Does the cut count satisfy the minimum for each block duration?
 - Does the timeline start at 0.0s, end at 70.0s, and contain no gaps or overlaps?
 - Do the 5-block story map and 7-group generation map use the same timestamps?
+- Is every shot duration 4.0 seconds or shorter?
+- Does every shot follow the previous shot in correct narrative and temporal sequence?
+- Does every 10-second generation group advance the same central story instead of becoming a detachable montage?
 - Does the first shot include a literal `Millisecond 1:` hook?
 - Are there no two quiet shots back-to-back?
 - Does every block contain both human emotion and tactile action?
 - Does Block 4 contain the strongest food transformation?
+- Would removing any block or generation group weaken the story, emotional stakes, or food transformation?
 - Does Block 5 avoid aftermath and fade-out?
 - Does the final frame restart or mirror the first hook?
 - Does the final shot include a `Loop Match:` continuity note?
