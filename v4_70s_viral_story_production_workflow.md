@@ -535,6 +535,7 @@ The YouTube description must include:
 
 YouTube rules:
 - Lead with food + weather + emotional payoff in the title.
+- Add 1-2 related, interesting emojis/smileys to each title option when they improve emotional pull or visual recognition. The symbols must match the episode's food, weather, warmth, or family feeling. Do not use random emojis, more than 2 symbols, or symbols that push the dish/weather keywords out of the readable title.
 - Description should bridge Indian village cooking, food ASMR, dish name, weather mood, anime/Ghibli-inspired style, and emotional hook.
 - Backend tags are useful mainly for misspellings and alternate terms; do not overvalue them.
 - Do not stuff excessive hashtags into the description.
@@ -552,6 +553,7 @@ Must include:
 Instagram rules:
 - Use a warmer caption voice than YouTube. Make it feel human and save/share-worthy.
 - Put the strongest hook in the first line.
+- Add 1-2 related, interesting emojis/smileys to each Instagram title/cover-line option when they strengthen the mood, food craving, or cozy emotion. Keep them relevant to the dish, weather, warmth, village life, or family bond.
 - Prefer 3-5 specific hashtags over a long generic block.
 - Include one CTA only. Do not ask the viewer to like, save, share, comment, and follow all at once.
 - If current research indicates Reels discovery or hashtag rules have changed, follow the latest researched guidance and cite it in `Platform SEO Research Summary`.
@@ -573,6 +575,11 @@ Winning title patterns to prefer:
 - Dish stack + family meal.
 - Nostalgia/emotion + concrete food.
 - Rainy morning/night + hot food.
+
+Emoji/smiley title rule:
+- Every YouTube title option and Instagram title/cover-line option should include 1-2 relevant symbols unless platform research shows they reduce clarity for that topic.
+- Match symbols to the story: rain/storm for weather, fire/steam for hot food, leaf/thali/plate for serving, heart/smile for family comfort, lamp for power cut or night warmth.
+- Never let emojis replace searchable words. A title must still make the dish, weather, and emotional hook clear without reading the symbols.
 
 Avoid vague titles where the food is unclear.
 
@@ -706,9 +713,11 @@ Before finalizing a bundle, answer `PASS` or `FIXED` to all:
 - Does the Platform SEO Research Summary separately list YouTube Shorts and Instagram Reels findings?
 - Does the YouTube pack include title, description, hashtags, backend tags, and pinned comment?
 - Does the YouTube title prioritize food + weather + emotional hook?
+- Do all YouTube title options include 1-2 relevant emojis/smileys without hurting keyword clarity?
 - Does the YouTube description include the required algorithmic bridge sentence?
 - Are YouTube backend tags used for semantic variants and misspellings rather than spam?
 - Does the Instagram pack include title/cover line, description/caption, CTA, hashtags, and pinned comment?
+- Do all Instagram title/cover-line options include 1-2 relevant emojis/smileys without feeling random or cluttered?
 - Does the Instagram CTA ask for only one simple action?
 - Are Instagram hashtags specific, current, and not copied blindly from YouTube?
 - Are platform differences visible instead of duplicated generic metadata?
