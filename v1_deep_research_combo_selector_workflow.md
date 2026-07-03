@@ -12,6 +12,8 @@ Utensil:
 Story:
 ```
 
+**Version Scope:** This V1 selector is a legacy single-winner scout for 70-second production workflows. If the user is planning to use `v6_80s_viral_story_production_workflow.md`, prefer the dedicated V6 selector workflow instead: `v6_80s_deep_research_topic_selector_workflow.md`. V6 selection requires a 5-topic shortlist first, then a V6-ready input block after the user chooses one.
+
 The objective is ambitious: choose topics with the best realistic chance of million-view behavior, **STW >90%**, and **retention/APV >120%**. These metrics can never be guaranteed, but weak topic selection can make them nearly impossible. This workflow must reject weak ideas before production begins.
 
 ---
@@ -23,13 +25,14 @@ Return exactly one recommended combo, not a generic list of ideas.
 The selected combo must:
 - Stop the swipe in the first 0.5 seconds through food, weather, human need, or visible ASMR action.
 - Show a finished-food or near-finished-food promise before 2 seconds.
+- Make the first frame behave like a moving thumbnail: food, human relationship, weather/mood, warm light, and one memory object should be visible together whenever possible.
 - Feel colorful, bright, warm, abundant, and appetizing even in rain, fog, night, or storm.
 - Be readable with no dialogue, no voiceover, no text dependency, and no explanation.
 - Appeal to both North Indian and South Indian viewers when possible.
 - Fit a 70-second final-upload story with enough sensory rewards to support replay.
 - Support YouTube Shorts SEO and Instagram Reels discovery separately.
 
-If the best idea is only beautiful but not clickable, reject it. If it is clickable but has no emotional story, reject it. If it is emotional but visually slow, reject it.
+If the best idea is only beautiful but not clickable, reject it. If it is clickable but has no emotional story, reject it. If it is emotional but visually slow, reject it. If the idea only works as a recipe sequence and not as a thumbnail-readable village story, reject it.
 
 ---
 
@@ -69,6 +72,7 @@ Research must cover:
    - Research current title/search phrasing for the dish or food category.
    - Check current hashtag and topic language around Indian village food, rainy food, thali, breakfast, dinner, husband-wife cooking, and ASMR cooking.
    - Prefer official YouTube/Google metadata guidance for rules, then use observed competitor patterns for trend language.
+   - Prefer concrete title/topic patterns over generic ASMR wording: `weather/mood + concrete food + village/family/90s context`.
 
 4. **Instagram Reels research**
    - Research current Reels caption, hook, CTA, hashtag, and share/save patterns for the niche.
@@ -107,6 +111,7 @@ Strong dish families include:
 - Rainy fried or hot comfort food with clear steam/sizzle.
 - Dal, sambar, potato, rice, poori, paratha, dosa, chutney, pickle, papad, ghee, curd, or achar combinations.
 - Festival, school morning, field return, guest arrival, power cut, or monsoon comfort meals.
+- Topics that can open as a full illustrated village tableau: complete meal, character relationship, weather/mood, warm light, and a recurring object such as tiffin, lantern, umbrella, brass thali, banana leaf, or clay bowl.
 
 Weak dish families usually include:
 - Very niche vegetables with low instant recognition.
@@ -122,6 +127,7 @@ Weak dish families usually include:
 Reject a candidate immediately if any of these are true:
 
 - The first frame cannot show food, human need, or a visible sensory action.
+- The first frame cannot work as a moving thumbnail with food, relationship, weather/mood, warm light, and story object.
 - The dish reward cannot be understood by 2 seconds.
 - The story cannot be understood silently.
 - The food looks dull, muddy, beige-only, or low contrast.
@@ -129,6 +135,7 @@ Reject a candidate immediately if any of these are true:
 - The weather is decorative instead of creating pressure, contrast, or comfort.
 - The utensil is decorative instead of creating visible ASMR.
 - The idea cannot support 70 seconds without filler.
+- The preparation path is slow and cannot be compressed into 2-3 strong tactile beats before peak cooking.
 - The ending cannot loop back to the opening action.
 - The topic has weak search language on both YouTube and Instagram.
 
@@ -147,7 +154,7 @@ Score each surviving candidate from 1 to 10 in every category. Use weighted tota
 | Emotional story clarity | 12 | Need, obstacle, care, and payoff are silent and obvious |
 | ASMR transformation density | 10 | Multiple visible sound spikes across the full story |
 | Color/brightness potential | 8 | Strong warm-cool contrast, saturated ingredients, appetizing light |
-| Competitor pattern alignment | 8 | Uses proven niche patterns without copying |
+| Competitor pattern alignment | 8 | Uses proven niche patterns without copying, especially village tableau + concrete food + weather/mood |
 | SEO/discovery strength | 8 | Strong YouTube and Instagram keyword/caption potential |
 | Production feasibility | 4 | Practical to generate consistently with AI video tools |
 

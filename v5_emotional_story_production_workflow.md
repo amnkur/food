@@ -128,55 +128,47 @@ When a story block crosses a 10-second group boundary, repeat the relevant consi
 
 ---
 
-## 5. Professional Story Engine
+## 5. Dynamic Story Engine (The 6 Archetypes)
 
-Every episode must be built around this dramatic engine:
+Every episode must be built around a specific emotional or sensory engine. Instead of forcing a "struggle" into every video, you must dynamically select one of the following 6 high-performing YouTube Shorts archetypes based on the chosen dish, weather, and character:
 
-`Someone needs comfort now; nature or circumstance delays it; careful hands transform ingredients into hot food; sharing the first bite completes the emotional loop.`
+1. **The Backyard Harvest (Nature's Bounty):** Starts with picking fresh ingredients in a lush village backyard or garden. Focuses on the peaceful journey from nature to the chulha. *Best for: fresh vegetables, daytime, clear weather, peaceful mood.*
+2. **The Weather Struggle (Cozy Relief):** Focuses on the contrast between an intense outside storm/night and the extreme warmth and safety of the kitchen. Ends with deep relief. *Best for: fried foods, heavy rain, or cold winter.*
+3. **The Peaceful Routine (Togetherness):** A purely positive, calm preparation without external struggle, emphasizing pure family bonding, sharing, and love. *Best for: breakfast, tea time, clear mornings.*
+4. **The Giant Feast (Community Cooking):** Inspired by massive viral channels, focusing on preparing a huge volume of food to share with the community. *Best for: biryani, massive stews, festival days, or large gatherings.*
+5. **The ASMR Process Tease (Sensory Drive):** Focuses heavily on the rhythmic, hypnotic sounds of traditional cooking (wood fire crackling, sil-batta grinding, sizzling oil) rather than a character's emotional problem. The "struggle" is purely sensory anticipation. *Best for: highly textured snacks, spicy curries, macro-heavy focus.*
+6. **The Village Mela (Fair/Celebration):** Focuses on the vibrant, bustling, and colorful atmosphere of a village fair or festival. Features outdoor stalls, joyful crowds, and exciting street-food style preparations using traditional methods. *Best for: sweets (jalebi, malpua), fast snacks (chaat, pakoda), and festive moods.*
 
-Before prompts, generate a **Story Stakes** section:
-- **Who needs comfort?** A child, farmer, grandmother, mother, couple, guest, sibling, village cook, or neighbor.
-- **What delays comfort?** Rain, cold, damp chulha, missing ingredient, waiting guest, school time, festival timing, power cut, market delay, or returning from fields.
-- **What food transformation solves it?** Puffing, frying, simmering, roasting, steaming, grinding, pouring, or plating.
-- **Why does the final bite loop?** The final action must restart the first sensory hook or mirror the opening composition.
+Before writing prompts, generate a **Story Strategy** section:
+- **Selected Archetype:** (Which of the 6 did you choose?)
+- **Why this archetype?** (Explain why it fits the dish and weather).
+- **What is the central drive?** (Relief, Togetherness, Abundance, or Sensory Anticipation?)
+- **Why does the final bite loop?** (The final action must restart the first sensory hook or mirror the opening composition).
 
-The story must be understandable with no dialogue, no text on screen, and no voiceover. Emotion must be visible through hands, posture, eyes, sharing, waiting, relief, and warmth.
+**Full-Video Story Rule:** The entire 70 seconds must function as one complete, interesting story, not as isolated beautiful clips. Every 10-second generation group must contain a clear piece of the same narrative chain.
 
-**Full-Video Story Rule:** The entire 70 seconds must function as one complete, interesting story, not as isolated beautiful clips. Every block and every 10-second generation group must contain a clear piece of the same narrative chain: immediate food promise/emotional need, visible human obstacle, careful action, sensory transformation, shared payoff, and loop trigger. If any group can be removed without weakening the story, rewrite it.
+**One-Object Memory Rule:** Every story must include one recurring visual object that helps memory and looping: a brass thali, red umbrella, school slate, clay lantern, bamboo basket, or favorite bowl. It must appear in Block 1, return in Block 3 or 4, and become emotionally meaningful in Block 5.
 
-**Top-Notch Interest Rule:** The story must include escalating curiosity, not only cozy routine. Add a small visible problem, a caring human decision, a sensory transformation surprise, and a final emotional payoff. The viewer should always be waiting for the next answer: Will the fire catch? Will the poori puff? Will the meal reach the waiting person? Will the first bite complete the loop?
-
-**Story Red-Team Rule:** Before writing prompts, reject any premise where the emotional need is invisible. "Cooking because it is morning" is too weak. "A tired farmer returns home covered in mud, and the wife quietly prepares a special hot meal" is strong because the viewer can read the stakes without words and anticipates the comfort reward.
-
-**One-Object Memory Rule:** Every story must include one recurring visual object that helps memory and looping: a brass thali, red umbrella, school slate, wet shawl, clay lantern, bamboo basket, or favorite bowl. It must appear in Block 1, return in Block 3 or 4, and become emotionally meaningful in Block 5.
-
-**No Subplot Rule:** A 70-second Short may have only one emotional problem and one food solution. Do not introduce extra guests, side conflicts, multiple meals, or unrelated village events unless they directly support the central comfort need.
+**No Subplot Rule:** A 70-second Short may have only one central drive and one food solution. Do not introduce unrelated village events unless they directly support the central drive.
 
 ---
 
-## 6. Millisecond-1 STW Hook Rule
+## 6. Researched Hook Strategy (Millisecond-1 Rule)
 
-Block 1 is called "The Scenic Establishing Shot," but it must never start as passive scenery.
+Block 1 is called "The Scenic Establishing Shot," but it must never start as passive scenery. You must dynamically select the most optimal 0.5-second visual hook based on live web research of Instagram/YouTube trends for the specific dish. 
 
-The first 0.5 seconds must contain EITHER a high-clarity sensory food hook OR a high-empathy narrative hook.
+You must select one of these three researched hook strategies:
+1. **The Visual Reveal (Hero Shot):** A 1-2 second flash of the final mouth-watering dish, immediately setting the expectation. (Highly effective for crave-worthy foods).
+2. **The ASMR Action Hook:** Starting immediately with a hyper-satisfying sound/action (a crisp chop, a bright pour, or sizzling oil) before showing the environment. (Highly effective for heavily textured foods).
+3. **The Pattern Interrupt (Transformation):** Showing a raw, rustic ingredient (like a dirty vegetable pulled from the garden) followed instantly by the beautiful, plated dish, then rewinding to the process.
 
-**Option A: The Finished-Food Promise Rule (Standard)**
-The viewer must see a near-final or fully finished food promise before 2.0 seconds. This can be a flash-forward hero frame, a plated meal preview, a gravy dip, a puffed bread, or a full thali reveal. 
-*Example hooks:* Poori puffing in oil, gravy pouring over rice, brass thali ringing.
+**The Emotional Suspense Exception:** If using the *Weather Struggle* archetype, you may optionally bypass the food promise in the first 3 seconds to focus 100% on the visual exhaustion, urgency, or empathy (e.g., a shivering silhouette in a storm).
 
-**Option B: The Emotional Suspense Hook Exception (V5 Addition)**
-If the episode uses a strong human-struggle template (e.g., Tired Farmer returning, Shivering Child in rain, Damp Chulha crisis), the AI is allowed to bypass the "Finished-Food Promise" in the first 3 seconds. Instead, Block 1 must focus 100% on the **Visual Exhaustion, Urgency, or Empathy** (e.g., muddy feet collapsing, a shivering silhouette in a storm, a husband desperately coughing in smoke). The food reveal is intentionally delayed to maximize retention through narrative curiosity. The viewer will wait to see how the character is comforted.
-
-**Abundance Frame Rule:** If using Option A, the first 3 seconds must include a sense of meal abundance (main dish + sides). If using Option B, the meal abundance must be heavily emphasized later in Block 6 during plating to pay off the emotional buildup.
+**Abundance Frame Rule:** By the end of the video, the meal abundance (main dish + sides) must be heavily emphasized during plating to pay off the hook.
 
 The first shot of Block 1 must literally include `Millisecond 1:` followed by the exact visual action that appears at the first frame.
 
-Generate 3 first-frame hook variants based on the chosen path:
-- **Hook A: Food Payoff First** (Standard)
-- **Hook B: Pure Narrative/Empathy Hook** (V5 Exception)
-- **Hook C: Weather-Conflict Collision** 
-
-Each hook must be designed for STW, not only beauty.
+Generate 3 first-frame hook variants based on the chosen strategy, and select the best one. Each hook must be designed for STW (Swipe-Through-Rate), not only beauty.
 
 ---
 
@@ -306,9 +298,15 @@ Every character mention inside a shot must include:
 
 ---
 
-## 12. Brightness and Color Formula
+## 12. The "Ever-Green Positivity" Aesthetic & Color Formula
 
-`warm amber foreground light + saturated cool rainy/atmospheric background + reflective brass/steel + visible steam + strong food color contrast`
+**CRITICAL AESTHETIC LOCK:** Every single scene must look beautiful, positive, and highly aesthetic. 
+- **No Bleakness Allowed:** Even if the weather is a "dark stormy night" or "cold winter dawn," the environment must always feature incredibly lush, vibrant, thriving green flora. 
+- **Beautiful Architecture:** Homes must be beautiful, nostalgic 70s-style mud-houses with rich clay walls and beautiful wooden beams. Never use terrifying, dull, or bleak aesthetics.
+- **Night/Storm Rule:** Night scenes must use deep indigo skies contrasting with extremely warm, golden lantern/chulha light. 
+
+Use this lighting formula:
+`warm amber foreground light + saturated cool rainy/atmospheric background + lush vibrant greenery + reflective brass/steel + visible steam + strong food color contrast`
 
 **Color Palette Rule:** Each episode must define a 4-color palette before prompts (Warm food, Cool background, Clothing accent, Utensil reflection).
 
@@ -329,7 +327,20 @@ Use a repeating rhythm: `Extreme Macro -> Medium Human Action -> Close-Up Hands 
 
 ## 15. Thumbnail Anchor Protocol
 
-Include a dedicated 1-frame hero shot prompt. Food must dominate, showing high color contrast, warm light, and abundance.
+Every bundle must include a dedicated 1-frame hero shot prompt.
+
+Hero shot requirements:
+- Food must dominate the frame.
+- The finished dish must be instantly recognizable.
+- The frame must show abundance: main dish plus at least two supporting elements unless the episode is explicitly a single snack.
+- One human emotional cue must be visible.
+- Weather or village context must be visible.
+- Warm light must touch the food.
+- Food must have high color contrast.
+- No text artifacts.
+
+Example structure for the **Thumbnail Still Image Prompt**:
+`hyper-realistic golden food in brass thali + red-orange gravy + steam + 2D anime Indian character smiling silently + rainy emerald village + warm chulha light`
 
 ---
 
@@ -351,7 +362,7 @@ The saved `output/` bundle must contain ONLY:
 3. **Story + Loop Summary**
 4. **YouTube Shorts Metadata Pack**
 5. **Instagram Reels Metadata Pack**
-6. **1-Frame Anchor + Optional Caption**
+6. **1-Frame Anchor + Optional Caption** (Must include explicitly formatted 'Thumbnail Still Image Prompt' string and an 'Anchor Description')
 7. **Copy-Ready 10-Second Prompt Blocks**
 8. **Suggested History Log Entry**
 9. **Negative Prompt**

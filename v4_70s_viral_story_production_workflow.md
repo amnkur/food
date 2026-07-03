@@ -15,7 +15,7 @@ Every generated bundle must create a **70-second final upload**, not a master ve
 The video must:
 - Hold a simple silent story for the full 70 seconds.
 - Start with a sensory reason to stop swiping in the first 0.5 seconds.
-- Deliver a visual or audio reward at least every 7 seconds.
+- Deliver a clear visual or audio reward at least every 5 seconds.
 - Stay bright, colorful, warm, and appetizing even in rain, fog, night, or storms.
 - Loop so cleanly that the viewer can rewatch without feeling the restart.
 
@@ -24,6 +24,8 @@ If any generated block feels optional, decorative, or slow, the workflow has fai
 **Metric Reality Rule:** 120% APV on a 70-second Short means the average viewer effectively watches about 84 seconds. The only plausible path is a clean loop plus repeated sensory rewards. Therefore, the workflow must design the final 3 seconds and the first 3 seconds as one continuous action, not as an ending and a beginning.
 
 **No Dead-Air Rule:** Never create a visible black frame, fade-out, end-card, empty plate, aftermath, title card, subscribe prompt, or still ending inside the 70-second render. "Hard cut" means the export ends exactly on a mid-action frame and YouTube's replay returns to the first frame.
+
+**V4.1 Reference-Channel Correction:** Do not treat the opening as a recipe macro or scenic film. The first frame must behave like a moving Shorts cover: recognizable food, readable human relationship, weather/mood, warm light, and one story object should be visible together as early as possible. This correction is designed to address weak STW from macro-only openings, passive scenery, slow prep, unclear emotional stakes, and mismatch between title, cover, and first seconds.
 
 ---
 
@@ -103,7 +105,7 @@ No generation group may exceed 10.0 seconds. The 5 story blocks may cross group 
 When a story block crosses a 10-second group boundary, repeat the relevant consistency locks at the start of the new group. Do not assume the AI remembers anything from the previous group.
 
 **Shot Rules:**
-- No shot may exceed 4.0 seconds.
+- No shot may exceed 3.0 seconds. Preferred shot duration is 1.5-2.5 seconds.
 - Minimum cut count is based on block duration:
   - Block 1, 0-12s: at least 4 cuts.
   - Block 2, 12-24s: at least 4 cuts.
@@ -112,9 +114,11 @@ When a story block crosses a 10-second group boundary, repeat the relevant consi
   - Block 5, 58-70s: at least 4 cuts.
 - No two quiet shots may appear back-to-back.
 - No two wide environmental shots may appear back-to-back.
-- No two extreme macro texture shots may appear back-to-back.
+- No two food-detail texture shots may appear back-to-back unless the second adds a new story object or emotional context.
 - Every block must include at least one human emotional beat and at least one tactile sensory beat.
-- Every 7 seconds must include a retention reward: puff, dip, tear, pour, steam, bubble, crackle, grind, slice, rain burst, brass tap, handoff, first bite, or loop trigger.
+- Every 5 seconds must include a retention reward: puff, dip, tear, pour, steam, bubble, crackle, grind, slice, rain burst, brass tap, tiffin clack, handoff, first bite, butter melt, chai pour, thali ring, or loop trigger.
+- Prep must be compressed into only the strongest tactile beats. Do not show a full recipe sequence when 2-3 high-texture actions can carry the same story: mash, stuff, roll, pour, fry, plate, pack, serve.
+- Peak cooking transformation must begin before 45 seconds, abundance must be visible before 58 seconds, and first bite or first relief must begin before 65 seconds.
 
 **Mobile Format Rule:** All prompts must assume vertical YouTube Shorts framing: 9:16 composition, 1080x1920 safe framing, important food and faces centered in the middle 70% of the frame, no important action hidden behind the right-side Shorts UI, and no tiny food details that only read on desktop.
 
@@ -158,7 +162,16 @@ The story must be understandable with no dialogue, no text on screen, and no voi
 
 Block 1 is called "The Scenic Establishing Shot," but it must never start as passive scenery.
 
-The first 0.5 seconds must contain a high-clarity sensory hook:
+The first 0.5 seconds must contain a high-clarity sensory hook, but not an isolated macro with no story context. The first frame must show at least 4 of these 5 STW signals:
+- Recognizable food or complete meal.
+- Human emotion or relationship.
+- Weather/mood contrast.
+- Warm light source.
+- Memory object or story prop.
+
+The first 2 seconds must show all 5 signals. The viewer should instantly understand: `hot food + weather mood + caring relationship + village nostalgia`.
+
+Strong opening hooks include:
 - Poori puffing in oil.
 - Gravy pouring over rice or bread.
 - Rain bursting on a banana leaf beside hot food.
@@ -166,21 +179,25 @@ The first 0.5 seconds must contain a high-clarity sensory hook:
 - Brass thali ringing as hot food lands.
 - Steam opening over a smiling silent face.
 - Dough pressing, tearing, dipping, or folding.
+- A complete illustrated village meal tableau with family/couple/child, hot food, rain/fog/night, warm doorway or chulha light, and one emotional prop such as tiffin, lantern, umbrella, or brass thali.
 
 The first shot of Block 1 must literally include `Millisecond 1:` followed by the exact visual action that appears at the first frame.
 
-**Finished-Food Promise Rule:** Even when the episode is harvest-to-plate, the viewer must see a near-final or fully finished food promise before 2.0 seconds. This can be a flash-forward hero frame, a plated meal preview, a gravy dip, a puffed bread, or a full thali reveal. Do not make the viewer wait until Block 4 or 5 to understand the food reward.
+**Finished-Food Promise Rule:** Even when the episode is harvest-to-plate, the viewer must see a near-final or fully finished food promise before 2.0 seconds. This can be a flash-forward hero frame, a plated meal preview, a gravy dip, a puffed bread, or a full thali reveal. Do not make the viewer wait until Block 4 or 5 to understand the food reward. The food promise should appear with a human and weather/mood cue whenever possible.
 
 **Abundance Frame Rule:** The first 3 seconds or the thumbnail anchor must include a sense of meal abundance: main dish plus at least two supporting elements such as rice, roti/poori/paratha, chutney, onion, pickle, salad, papad, tea, dahi, or garnish. The food should feel like a complete village meal, not a lonely bowl.
 
-After the first sensory hook, the shot may reveal the scenic village world.
+After the first sensory hook, the shot may reveal the scenic village world only if food and human stakes remain visible or immediately return. Do not cut from food to empty scenery.
 
-Generate 3 first-frame hook variants:
-- **Hook A: Food Payoff First**
-- **Hook B: Weather-Food Collision**
-- **Hook C: Human Need First**
+Generate 4 first-frame hook variants:
+- **Hook A: Full Meal Tableau**
+- **Hook B: Food Payoff First**
+- **Hook C: Weather-Food Collision**
+- **Hook D: Human Need First**
 
 Each hook must be designed for STW, not only beauty.
+
+**Thumbnail Parity Rule:** The title, cover frame, and first 3 seconds must promise the same video. If the title says `Rainy Day Aloo Paratha in a Village Home`, the first 3 seconds must visibly show rain, aloo paratha, village home, and human warmth. If the title says `Foggy School Tiffin`, the first 3 seconds must show fog, schoolchild/tiffin, hot food, and caring relationship.
 
 ---
 
@@ -228,7 +245,7 @@ Purpose: Deliver the strongest retention section.
 
 Must include:
 - Multiple visible food transformations.
-- At least one extreme macro of food or utensil.
+- At least one close food-detail shot of food or utensil.
 - At least one medium shot of the peaceful cook.
 - Strong sound moments: sizzle, bubble, crackle, ladle scrape, brass tap, dough puff, steam release.
 - Warm foreground light and saturated food color in every shot.
@@ -262,30 +279,31 @@ Every shot inside every block must use this structure. Do not omit fields.
 `> *Shot N (start-end, duration X.Xs) [Scale]:* **Retention Purpose:** [why this shot prevents swipe/drop-off]. **Visual Prompt:** [style tags, exact character identity, exact hand action, food/utensil treatment, environment, light source, color contrast, camera movement]. **ASMR Foley:** [constant bed + transient spike]. **Continuity Link:** [how this shot connects to previous/next shot].`
 
 Rules:
-- `Scale` must be one of: Extreme Macro, Close-Up Hands, Medium Human Action, Wide Village Context, Over-Shoulder, Insert Detail.
+- `Scale` must be one of: Food Detail, Close-Up Hands, Medium Human Action, Wide Village Context, Over-Shoulder, Insert Detail, Poster Tableau.
 - `Retention Purpose` must name a concrete reward: food reveal, tactile anticipation, emotional need, transformation, relief, or loop trigger.
-- `Visual Prompt` must include the hybrid style distinction whenever food or humans appear.
+- `Visual Prompt` must include the unified illustrated V4.1 style lock whenever food or humans appear.
 - `ASMR Foley` must map to visible action, not generic ambience.
 - `Continuity Link` must prevent random-feeling cuts.
 - The first shot must include `Millisecond 1:` inside the Visual Prompt.
 - The final shot must include `Loop Match:` inside the Continuity Link.
-- Every shot duration must be 4.0 seconds or shorter.
+- Every shot duration must be 3.0 seconds or shorter.
 - If a shot is the opening hook, its Retention Purpose must explicitly state `finished-food promise` or `near-final food promise`.
 
 ---
 
-## 9. Extreme Aesthetic Split
+## 9. Unified Illustrated Aesthetic Lock
 
-Every image/video prompt must explicitly enforce the hybrid style:
+Every image/video prompt must explicitly enforce one coherent illustrated world by default:
 
-**World, characters, animals, weather, sky, houses, fields, trees, and village objects:** 100% Flat 2D cell-shaded anime style, Indian village life inspired, hand-drawn warmth.
+`cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, warm expressive rural Indian characters, richly detailed illustrated food with visible steam, gloss, flakes, bubbles, and serving texture, hand-drawn rustic environment, no live action, no photorealistic human`
 
-**Food and utensils in extreme close-ups:** 100% hyper-realistic, 8k, photorealistic macro photography.
+Food should be highly appetizing, richly textured, and readable on a phone, but it must belong inside the same illustrated world as the characters and village. Use steam, shine, flakes, bubbling, butter melt, chutney color, brass/steel reflections, and scale to make food craveable instead of switching to a separate photoreal macro style.
 
 Important:
-- Photorealism is allowed only for food and utensils.
 - Humans must never become photorealistic.
-- When humans appear near food, repeat `(Flat 2D cell-shaded anime style)` directly after every character mention.
+- Food and utensils must not default to photorealistic macro photography.
+- When humans appear near food, repeat `(cozy hand-painted 2D illustrated Indian village anime look)` directly after every character mention.
+- If the user explicitly requests the old hybrid style, use it as an adaptation and label it clearly. Otherwise, V4.1 defaults to unified illustrated style because it better matches the audited reference-channel tableau pattern.
 
 ---
 
@@ -338,7 +356,7 @@ Each generation group must begin with a brief **Previously Visible:** sentence d
 Group 1 must define the complete world lock. Groups 2-7 must repeat and update it instead of inventing a new environment, outfit, food color, weather intensity, or prop layout.
 
 Every character mention inside a shot must include:
-- `(Flat 2D cell-shaded anime style)`
+- `(cozy hand-painted 2D illustrated Indian village anime look)`
 - `brown Indian skin, distinct rural Indian facial features`
 - `(lips strictly sealed shut, completely silent)`
 
@@ -404,11 +422,11 @@ Every shot must include foley notes. Sound should reinforce the visual action ex
 
 Use a repeating rhythm:
 
-`Extreme Macro -> Medium Human Action -> Close-Up Hands -> Wide Village Context -> Extreme Macro`
+`Poster Tableau -> Food Detail -> Medium Human Action -> Close-Up Hands -> Weather/Utensil Detail -> Food Detail`
 
 Never place:
 - Two wide shots back-to-back.
-- Two extreme macro shots back-to-back.
+- Two food-detail shots back-to-back unless the second adds a new emotional or story object.
 - Two quiet emotional shots back-to-back.
 - Two similar hand-action shots back-to-back.
 
@@ -420,10 +438,10 @@ If the story needs two similar actions, separate them with weather, face reactio
 
 Every bundle must include a dedicated 1-frame hero shot prompt.
 
-The hero shot must be placed in the middle or final third of the video so the editor can select it as the Shorts cover.
+The hero shot should usually be visible in the first 10 seconds as a moving-thumbnail frame, then may return in the middle or final third as a stronger cover option. Do not make the best cover frame unrelated to the opening promise.
 
 Hero shot requirements:
-- Food must dominate the frame.
+- Food must be instantly readable and prominent, but it should share the frame with human relationship, weather/mood, and warm village light.
 - The finished dish must be instantly recognizable.
 - The frame must show abundance: main dish plus at least two supporting elements unless the episode is explicitly a single snack.
 - One human emotional cue must be visible.
@@ -431,9 +449,11 @@ Hero shot requirements:
 - Warm light must touch the food.
 - Food must have high color contrast.
 - No text artifacts.
+- One memory object must be visible: tiffin, brass thali, umbrella, lantern, school slate, market basket, favorite bowl, or equivalent.
+- The cover frame, upload title, and first 3 seconds must all communicate the same promise.
 
 Example structure:
-`hyper-realistic golden food in brass thali + red-orange gravy + steam + 2D anime Indian character smiling silently + rainy emerald village + warm chulha light`
+`cozy hand-painted illustrated Indian village tableau + hot golden food in brass thali + steam + caring rural Indian family/couple/child + rainy/foggy/night village mood + warm chulha or lantern light + memory object`
 
 ---
 
@@ -493,7 +513,7 @@ Each copy block must be inside one fenced code block and must include everything
 
 1. `PROMPT BOX:` label.
 2. Clip duration and vertical format: `Create a 10-second vertical 9:16 video, 1080x1920 safe framing`.
-3. Hybrid style lock.
+3. Unified illustrated V4.1 style lock.
 4. Full character identity lock.
 5. Full environment, weather, lighting, palette, food-state, utensil-state, and memory-object lock for that group.
 6. `Previously Visible:` sentence for Groups 2-7. For Group 1, write `Previously Visible: opening group, no prior footage`.
@@ -534,12 +554,15 @@ The YouTube description must include:
 `A cinematic, 2D anime-inspired artistic exploration of traditional Indian village cooking and ASMR.`
 
 YouTube rules:
-- Lead with food + weather + emotional payoff in the title.
+- Lead with concrete weather/mood + concrete food + village/family context in the title.
 - Add 1-2 related, interesting emojis/smileys to each title option when they improve emotional pull or visual recognition. The symbols must match the episode's food, weather, warmth, or family feeling. Do not use random emojis, more than 2 symbols, or symbols that push the dish/weather keywords out of the readable title.
 - Description should bridge Indian village cooking, food ASMR, dish name, weather mood, anime/Ghibli-inspired style, and emotional hook.
 - Backend tags are useful mainly for misspellings and alternate terms; do not overvalue them.
 - Do not stuff excessive hashtags into the description.
 - Use official YouTube guidance as a baseline: title, thumbnail, and description matter more for discovery than tags; tags have a minimal role except for misspellings or alternate spellings.
+- Avoid generic title leads such as `Ghibli Inspired Cooking ASMR`, `A Beautiful Story`, `Peaceful Village Life`, or `Cinematic Cooking` when they hide the actual food. Those phrases may appear later only if the concrete food and mood are already clear.
+- Preferred title formula: `Weather/Mood + Concrete Food + Village/Family/90s Context`.
+- Good examples: `Rainy Day Aloo Paratha in a Village Home`, `Foggy School Tiffin: Hot Aloo Paratha`, `90s Village Night Dinner: Dal, Rice, Roti`, `Rainy Village Fish Fry and Family Dinner`.
 
 ### Instagram Reels Metadata Pack
 
@@ -552,11 +575,12 @@ Must include:
 
 Instagram rules:
 - Use a warmer caption voice than YouTube. Make it feel human and save/share-worthy.
-- Put the strongest hook in the first line.
+- Put the strongest concrete hook in the first line: weather/mood + food + relationship or memory object.
 - Add 1-2 related, interesting emojis/smileys to each Instagram title/cover-line option when they strengthen the mood, food craving, or cozy emotion. Keep them relevant to the dish, weather, warmth, village life, or family bond.
 - Prefer 3-5 specific hashtags over a long generic block.
 - Include one CTA only. Do not ask the viewer to like, save, share, comment, and follow all at once.
 - If current research indicates Reels discovery or hashtag rules have changed, follow the latest researched guidance and cite it in `Platform SEO Research Summary`.
+- Cover lines should be short and concrete, such as `Rainy Paratha Tiffin`, `90s Lantern Dinner`, or `Foggy Morning Chai`, rather than generic mood labels.
 
 ### Shared Metadata Rules
 
@@ -571,10 +595,11 @@ The **Platform SEO Research Summary** must include:
 - Confidence level: `high`, `medium`, or `low`.
 
 Winning title patterns to prefer:
-- Weather + dish + village life.
+- Weather/mood + concrete dish + village/family context.
 - Dish stack + family meal.
-- Nostalgia/emotion + concrete food.
-- Rainy morning/night + hot food.
+- 90s nostalgia/emotion + concrete food.
+- Rainy/foggy/night morning + hot food.
+- Memory object + food + emotional context, such as school tiffin, lantern dinner, brass thali, or red umbrella.
 
 Emoji/smiley title rule:
 - Every YouTube title option and Instagram title/cover-line option should include 1-2 relevant symbols unless platform research shows they reduce clarity for that topic.
@@ -646,10 +671,12 @@ Safety wording:
 
 Before finalizing a bundle, answer yes to all:
 - Does the first 0.5 seconds contain a food/weather/tactile hook?
+- Does the first frame show at least 4 of 5 STW signals: food, human relationship, weather/mood, warm light, memory object?
+- Do the first 2 seconds show all 5 STW signals?
 - Is finished-food or near-final food promise clear before 2 seconds?
 - Is meal abundance visible in the first 3 seconds or thumbnail anchor?
-- Does every 7-second span contain a sensory reward?
-- Are there no shots longer than 4.0 seconds?
+- Does every 5-second span contain a sensory reward?
+- Are there no shots longer than 3.0 seconds?
 - Are there exactly 7 AI generation groups?
 - Is every AI generation group 10.0 seconds or shorter?
 - Does the bundle include exactly 7 copy-ready 10-second prompt blocks?
@@ -661,19 +688,24 @@ Before finalizing a bundle, answer yes to all:
 - Does the cut count satisfy the minimum for each block duration?
 - Does the timeline start at 0.0s, end at 70.0s, and contain no gaps or overlaps?
 - Do the 5-block story map and 7-group generation map use the same timestamps?
-- Is every shot duration 4.0 seconds or shorter?
+- Is every shot duration 3.0 seconds or shorter?
 - Does every shot follow the previous shot in correct narrative and temporal sequence?
 - Does every 10-second generation group advance the same central story instead of becoming a detachable montage?
 - Does the first shot include a literal `Millisecond 1:` hook?
+- Does the first shot work as a moving thumbnail rather than only an isolated macro or passive scenic image?
 - Are there no two quiet shots back-to-back?
 - Does every block contain both human emotion and tactile action?
 - Does Block 4 contain the strongest food transformation?
+- Does peak cooking transformation begin before 45 seconds?
+- Is full-meal abundance visible before 58 seconds?
+- Does first bite or first relief begin before 65 seconds?
 - Would removing any block or generation group weaken the story, emotional stakes, or food transformation?
 - Does Block 5 avoid aftermath and fade-out?
 - Does the final frame restart or mirror the first hook?
 - Does the final shot include a `Loop Match:` continuity note?
 - Are there no visible black frames inside the 70-second render?
 - Would the story make sense with all audio muted?
+- Do the title, cover anchor, and first 3 seconds promise the same video?
 
 ---
 
@@ -695,7 +727,8 @@ Before finalizing a bundle, answer yes to all:
 ## 24. Generator Safety QA Checklist
 
 Before finalizing a bundle, answer yes to all:
-- Are all humans explicitly 2D anime and never photorealistic?
+- Are all humans explicitly illustrated and never photorealistic?
+- Does food use the unified illustrated V4.1 style by default instead of a photorealistic/anime split?
 - Does every character mention include sealed lips and silence?
 - Are rural Indian features, clothing, and architecture repeated wherever needed?
 - Are modern kitchens, modern furniture, western clothing, pale skin, Japanese architecture, and European architecture excluded?
@@ -703,6 +736,7 @@ Before finalizing a bundle, answer yes to all:
 - Does the negative prompt include all required exclusions?
 - Has the saved output bundle been scanned so banned prompt words appear only in the negative prompt or in rule explanations, not inside shot Visual Prompts?
 - Is any hook caption marked as editor-added rather than AI-generated visual text?
+- Are there no isolated ingredient intros or passive scenery intros?
 
 ---
 
@@ -713,6 +747,7 @@ Before finalizing a bundle, answer `PASS` or `FIXED` to all:
 - Does the Platform SEO Research Summary separately list YouTube Shorts and Instagram Reels findings?
 - Does the YouTube pack include title, description, hashtags, backend tags, and pinned comment?
 - Does the YouTube title prioritize food + weather + emotional hook?
+- Does the YouTube title follow the concrete pattern `weather/mood + food + village/family/90s context` instead of generic ASMR wording?
 - Do all YouTube title options include 1-2 relevant emojis/smileys without hurting keyword clarity?
 - Does the YouTube description include the required algorithmic bridge sentence?
 - Are YouTube backend tags used for semantic variants and misspellings rather than spam?
@@ -748,7 +783,7 @@ QA checklists must be completed internally as `PASS` or `FIXED` before saving th
 
 Every bundle must include this baseline negative prompt, adapted only when needed:
 
-`pitch-black, dull, grey, desaturated, colorless, violent, aggressive, chaotic, frenzy, photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, voice, talking, speaking, screaming, open mouth, moving lips, photorealistic human, live action human, text, text artifacts, extra hands, modern kitchen, slow, european architecture, japanese architecture, pale skin, western clothing, modern furniture, white nightgown`
+`pitch-black, dull, grey, desaturated, colorless, violent, aggressive, chaotic, frenzy, photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, voice, talking, speaking, screaming, open mouth, moving lips, photorealistic human, live action human, text, text artifacts, generated captions, title card, watermark, extra hands, extra fingers, warped hands, modern kitchen, slow, european architecture, japanese architecture, generic fantasy village, pale skin, western clothing, modern furniture, white nightgown, isolated ingredient intro, passive scenery intro, empty plate ending, fade out, end card`
 
 ---
 
