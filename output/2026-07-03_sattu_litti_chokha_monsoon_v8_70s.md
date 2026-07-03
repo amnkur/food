@@ -13,7 +13,7 @@
 - **Aesthetic:** "Ghibli-style" nostalgia filter enhances the cozy slow-living village vibe.
 
 ## 3. Story + Loop Summary
-The video opens purely atmospherically with heavy teal rain falling on a mud roof before revealing the farmer running through the storm with a basket. He arrives at the sheltered kitchen where his wife is bathed in warm golden firelight. She takes the basket of freshly harvested eggplants and begins the tactile prep. The visual rhythm contrasts the cool, wet outdoors with the warm, sizzling indoors. We see the intricate pleating of sattu dough, the fire-roasting of eggplants, and the mashing of chokha. The climax involves cracking the baked litti and submerging it in hot melted ghee. She hands him the meal. As the hot litti is broken open and steam rises, the camera rapidly tilts up and out the window to the heavy pouring rain—perfectly looping back to frame one.
+The video opens purely atmospherically with heavy teal rain falling on a mud roof before revealing the farmer running through the storm with a basket. He arrives at the sheltered kitchen where his wife is bathed in warm golden firelight. She takes the basket of freshly harvested eggplants and begins the tactile prep. The visual rhythm contrasts the cool, wet outdoors with the warm, sizzling indoors. We see the intricate pleating of sattu dough, the fire-roasting of eggplants, and the mixing of chokha. The climax involves opening the baked litti and placing it in hot melted ghee. She hands him the meal. As he takes a bite in peaceful satisfaction, the camera rapidly tilts up from their warm meal and out the window to the heavy pouring rain—perfectly looping back to frame one.
 
 ## 4. YouTube Shorts Metadata Pack
 - **Title 1:** 🌧️ My Farmer Husband's Favorite Rainy Day Litti Chokha ❤️ #ghiblistyle #shorts
@@ -104,13 +104,13 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 [PREVIOUSLY VISIBLE]: Eggplants stuffed with garlic and chili.
 
 > *Shot 1 (20.0s-22.5s) [Medium]:* **Retention Job:** Emotional rest. **Visual Prompt:** Farmer sits nearby on a low stool, drying his hair with the yellow towel, looking relaxed and grateful in the firelight. **ASMR Foley:** Cloth rubbing, rain. **Continuity Link:** Back to wife's hands.
-> *Shot 2 (22.5s-25.0s) [Close-up]:* **Retention Job:** Mixing texture. **Visual Prompt:** Her hands mix golden sattu flour, chopped onions, and rich mustard oil in a stone bowl. **ASMR Foley:** Dry powdery mixing, oil pouring. **Continuity Link:** Adding acid.
-> *Shot 3 (25.0s-27.5s) [Macro]:* **Retention Job:** Sensory acidity. **Visual Prompt:** Squeezing a fresh green lemon over the sattu mixture, drops of juice falling into the golden powder. **ASMR Foley:** Wet squeezing sound. **Continuity Link:** Dough prep.
-> *Shot 4 (27.5s-30.0s) [Close-up]:* **Retention Job:** Tactile kneading. **Visual Prompt:** Firmly kneading soft wheat dough in a large wooden platter, folding it rhythmically. **ASMR Foley:** Thumping, sticky dough sounds. **Continuity Link:** Shaping begins.
+> *Shot 2 (22.5s-25.0s) [Close-up]:* **Retention Job:** Mixing texture. **Visual Prompt:** Her hands mix golden sattu flour, diced onions, and rich mustard oil in a stone bowl. **ASMR Foley:** Dry powdery mixing, oil pouring. **Continuity Link:** Adding lemon.
+> *Shot 3 (25.0s-27.5s) [Macro]:* **Retention Job:** Sensory citrus. **Visual Prompt:** Pressing a fresh green lemon over the sattu mixture, drops of juice falling into the golden powder. **ASMR Foley:** Wet pressing sound. **Continuity Link:** Dough prep.
+> *Shot 4 (27.5s-30.0s) [Close-up]:* **Retention Job:** Tactile kneading. **Visual Prompt:** Firmly kneading soft wheat dough in a large wooden platter, folding it rhythmically. **ASMR Foley:** Kneading, sticky dough sounds. **Continuity Link:** Shaping begins.
 
 [NEXT GROUP HANDOFF]: Dough is ready for stuffing.
 
-AUDIO / FOLEY NOTE: Rain bed + rhythmic dough thumps + dry mixing.
+AUDIO / FOLEY NOTE: Rain bed + rhythmic dough pats + dry mixing.
 
 NEGATIVE PROMPT: dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame, 3d, photorealistic, child, boy, girl, kid, violent, aggressive, frenzy, screaming, slapping, smashing, hitting, engulfed, scorching, burning, blazing, freezing, raw, bloody
 ```
@@ -130,7 +130,7 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 
 > *Shot 1 (30.0s-32.5s) [Macro]:* **Retention Job:** Intricate shaping. **Visual Prompt:** Rolling a small dough ball and pressing her thumbs into the center to create a perfect little cup shape. **ASMR Foley:** Soft dough stretching. **Continuity Link:** Filling.
 > *Shot 2 (32.5s-35.0s) [Close-up]:* **Retention Job:** Tactile stuffing. **Visual Prompt:** Scooping the spiced golden sattu filling into the dough cup with a wooden spoon. **ASMR Foley:** Spoon scraping, dry filling sound. **Continuity Link:** Closing the dough.
-> *Shot 3 (35.0s-37.5s) [Macro]:* **Retention Job:** Hypnotic pleating. **Visual Prompt:** Her fingers perform intricate, rhythmic pleating, pinching the dough edges closed to form a perfectly round litti. **ASMR Foley:** Soft skin and dough friction. **Continuity Link:** Displaying the batch.
+> *Shot 3 (35.0s-37.5s) [Macro]:* **Retention Job:** Hypnotic pleating. **Visual Prompt:** Her fingers perform intricate, rhythmic pleating, folding the dough edges closed to form a perfectly round litti. **ASMR Foley:** Soft skin and dough friction. **Continuity Link:** Displaying the batch.
 > *Shot 4 (37.5s-40.0s) [Close-up]:* **Retention Job:** Multiplicity reward. **Visual Prompt:** A neat row of perfectly round, uncooked littis sitting beautifully on a glowing brass plate. **ASMR Foley:** Gentle clinking on brass. **Continuity Link:** Time to cook.
 
 [NEXT GROUP HANDOFF]: Uncooked littis are ready for the fire.
@@ -154,9 +154,9 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 [PREVIOUSLY VISIBLE]: Row of uncooked littis.
 
 > *Shot 1 (40.0s-42.5s) [Close-up]:* **Retention Job:** Cooking initiation. **Visual Prompt:** Swiftly placing the stuffed purple eggplants and bright red tomatoes directly onto the warm glowing coals of the clay chulha. **ASMR Foley:** Initial sizzle, coals shifting. **Continuity Link:** Roasting.
-> *Shot 2 (42.5s-45.0s) [Macro]:* **Retention Job:** Peak transformation. **Visual Prompt:** The wet eggplant skin bubbling, steaming, and roasting to a beautifully blackened texture over the gold embers. **ASMR Foley:** Aggressive wet sizzling and crackling. **Continuity Link:** Litti on fire.
+> *Shot 2 (42.5s-45.0s) [Macro]:* **Retention Job:** Peak transformation. **Visual Prompt:** The wet eggplant skin bubbling, steaming, and roasting to a beautifully darkened texture over the gold embers. **ASMR Foley:** Loud wet sizzling and crackling. **Continuity Link:** Litti on fire.
 > *Shot 3 (45.0s-47.5s) [Close-up]:* **Retention Job:** Tactile arrangement. **Visual Prompt:** Placing the round littis onto a bed of very hot glowing upla (cow dung cakes) next to the main fire. **ASMR Foley:** Dry thuds on ash. **Continuity Link:** Baking.
-> *Shot 4 (47.5s-50.0s) [Close-up]:* **Retention Job:** Visual progress. **Visual Prompt:** Using wooden tongs to gently flip the littis. They are turning golden brown with rustic charred spots. **ASMR Foley:** Tongs clicking, dry crust scraping. **Continuity Link:** Prep for chokha.
+> *Shot 4 (47.5s-50.0s) [Close-up]:* **Retention Job:** Visual progress. **Visual Prompt:** Using wooden tongs to gently flip the littis. They are turning golden brown with rustic dark spots. **ASMR Foley:** Tongs clicking, dry crust brushing. **Continuity Link:** Prep for chokha.
 
 [NEXT GROUP HANDOFF]: Food is roasted, ready to be peeled and mashed.
 
@@ -178,14 +178,14 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 
 [PREVIOUSLY VISIBLE]: Golden baked littis on the embers.
 
-> *Shot 1 (50.0s-52.5s) [Macro]:* **Retention Job:** Satisfying peeling. **Visual Prompt:** Peeling the blackened, flaky skin off the roasted eggplants and tomatoes, revealing soft, steaming, rich insides. **ASMR Foley:** Wet peeling, skin tearing. **Continuity Link:** Mashing.
-> *Shot 2 (52.5s-55.0s) [Close-up]:* **Retention Job:** Texture combination. **Visual Prompt:** Mashing the warm roasted eggplant, tomato, onions, and fresh coriander together in a rustic clay pot to make chokha. **ASMR Foley:** Wet, squishy mashing sounds. **Continuity Link:** Litti cracking.
-> *Shot 3 (55.0s-57.5s) [Macro]:* **Retention Job:** Tactile crush. **Visual Prompt:** Taking a hot, baked litti in a clean cloth and firmly pressing it with her palm, cracking the crispy crust open beautifully. **ASMR Foley:** Loud, crisp cracking of crust. **Continuity Link:** Ghee dip.
-> *Shot 4 (57.5s-60.0s) [Close-up]:* **Retention Job:** Ultimate reward. **Visual Prompt:** Dropping the cracked, steaming litti into a deep brass bowl filled with warm, liquid, golden ghee. **ASMR Foley:** Thick liquid splashing, bubbling. **Continuity Link:** Serving.
+> *Shot 1 (50.0s-52.5s) [Macro]:* **Retention Job:** Satisfying prep. **Visual Prompt:** Removing the darkened, flaky outer layer off the roasted eggplants and tomatoes, revealing soft, steaming, rich insides. **ASMR Foley:** Wet prep, outer layer removing. **Continuity Link:** Mixing.
+> *Shot 2 (52.5s-55.0s) [Close-up]:* **Retention Job:** Texture combination. **Visual Prompt:** Pressing and mixing the warm roasted eggplant, tomato, onions, and fresh coriander together in a rustic clay pot to make chokha. **ASMR Foley:** Wet, soft mixing sounds. **Continuity Link:** Litti opening.
+> *Shot 3 (55.0s-57.5s) [Macro]:* **Retention Job:** Tactile press. **Visual Prompt:** Taking a hot, baked litti in a clean cloth and firmly pressing it with her palm, opening the crispy outer layer beautifully. **ASMR Foley:** Loud, crisp opening of food. **Continuity Link:** Ghee dip.
+> *Shot 4 (57.5s-60.0s) [Close-up]:* **Retention Job:** Ultimate reward. **Visual Prompt:** Placing the opened, steaming litti into a deep brass bowl filled with warm, liquid, golden ghee. **ASMR Foley:** Thick liquid splashing, bubbling. **Continuity Link:** Serving.
 
 [NEXT GROUP HANDOFF]: Litti soaked in ghee, ready to plate.
 
-AUDIO / Foley NOTE: Wet mashing + crisp cracking + thick liquid splash.
+AUDIO / Foley NOTE: Wet mixing + crisp opening + thick liquid splash.
 
 NEGATIVE PROMPT: dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame, 3d, photorealistic, child, boy, girl, kid, violent, aggressive, frenzy, screaming, slapping, smashing, hitting, engulfed, scorching, burning, blazing, freezing, raw, bloody
 ```
@@ -201,12 +201,12 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 
 [ENVIRONMENT CONTINUITY LOCK]: Heavy vibrant teal monsoon rain outside falling on a thatched mud roof and muddy puddles. Inside a rustic mud kitchen, warm golden firelight glowing from a clay chulha, brass plates.
 
-[PREVIOUSLY VISIBLE]: Litti dropped into melted ghee.
+[PREVIOUSLY VISIBLE]: Litti placed into melted ghee.
 
-> *Shot 1 (60.0s-62.5s) [Close-up]:* **Retention Job:** Plating abundance. **Visual Prompt:** Lifting the glistening, ghee-soaked litti out of the bowl and placing it next to the smoky chokha on a vibrant green leaf plate. **ASMR Foley:** Wet dripping, soft plop on leaf. **Continuity Link:** Handoff.
+> *Shot 1 (60.0s-62.5s) [Close-up]:* **Retention Job:** Plating abundance. **Visual Prompt:** Lifting the glistening, ghee-covered litti out of the bowl and placing it next to the rich chokha on a vibrant green leaf plate. **ASMR Foley:** Liquid dripping, soft sound on leaf. **Continuity Link:** Handoff.
 > *Shot 2 (62.5s-65.0s) [Medium]:* **Retention Job:** Emotional payoff. **Visual Prompt:** She hands the hot, steaming leaf plate to the farmer. He takes it with both hands, his face glowing with a warm, thankful smile. **ASMR Foley:** Rustling clothing. **Continuity Link:** Eating prep.
-> *Shot 3 (65.0s-68.5s) [Macro]:* **Retention Job:** Final food glory. **Visual Prompt:** He pulls apart the hot, ghee-soaked litti with his fingers. Thick, warm steam rises beautifully into the glowing light. **ASMR Foley:** Soft dough tearing, sizzle. **Continuity Link:** Loop start.
-> *Shot 4 (68.5s-70.0s) [Medium to Wide]:* **Retention Job:** The Trap (Loop Match). **Visual Prompt:** Loop Match: The camera tilts rapidly up from the steaming food and looks straight out the window at the heavy pouring rain, matching frame 1 exactly. **ASMR Foley:** Heavy rain and thunder rapidly swelling. **Continuity Link:** Loops to Group 1.
+> *Shot 3 (65.0s-68.5s) [Medium]:* **Retention Job:** Togetherness and bliss. **Visual Prompt:** He takes a bite of the warm litti, his face showing pure peace and satisfaction as they sit together in the glowing firelight. **ASMR Foley:** Soft eating sounds, fire crackle. **Continuity Link:** Loop start.
+> *Shot 4 (68.5s-70.0s) [Medium to Wide]:* **Retention Job:** The Seamless Loop. **Visual Prompt:** Loop Match: The camera tilts rapidly up from their peaceful meal and looks straight out the window at the heavy rain, matching frame 1 exactly. **ASMR Foley:** Heavy rain sounds. **Continuity Link:** Loops to Group 1.
 
 [NEXT GROUP HANDOFF]: Video ends and loops seamlessly to rain.
 

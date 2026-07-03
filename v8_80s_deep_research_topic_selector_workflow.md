@@ -40,7 +40,7 @@ Do not choose topics like a robot following a strict template. Choose topics lik
 
 The strongest V8 topics should be expressible as:
 
-`Director's Hook (Atmosphere or B-Roll) + Emotional Core + Happy Harvest / Nature Prep + Assembly/Escalation + Shared Payoff + Seamless Loop`
+`Director's Hook (Atmosphere or B-Roll) + Emotional Core + Happy Harvest / Nature Prep + Assembly/Escalation + Peaceful Serving / Shared Payoff + Seamless Loop`
 
 Good V8 Topics:
 - `A blinding monsoon storm outside where a tired farmer works the paddy field, while his wife plucks fresh eggplants and meticulously stuffs them with ground spices to cook hot bharwa baingan for him.` (Struggle vs Care + Stuffed Assembly)
