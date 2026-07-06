@@ -32,12 +32,21 @@ Escape into the soothing rhythms of traditional South Indian village life on a h
 ### 6. YouTube Backend Tags (Comma-Separated)
 `ghibli style cooking, anime food, aesthetic vlog, cozy rainy day, indian village life, village farming, crispy dosa recipe, sambar green chutney, traditional indian food, village cooking, ASMR cooking, no talking ASMR, relaxing cooking sounds, nostalgic food, anime aesthetic, heavy rain monsoon, couple cooking, aattukkal, brass tiffin`
 
-### 7. The 1-Frame Anchor Protocol (Thumbnail Selection)
+### 7. Instagram Reels Metadata Pack
+- **Title Option 1:** Crispy Dosa & Sambar in the heavy monsoon rain. 🌧️✨
+- **Title Option 2:** The ultimate cozy village comfort food. ☕
+- **Title Option 3:** Nothing beats the sound of rain and sizzling dosa batter. 🌿
+- **Captions:** The perfect balance of a cold monsoon morning and a warm glowing kitchen. Grinding fresh green chutney and frying crispy paper dosas on the iron tawa while the rain pours outside. 🌧️ Which part of this feast is your favorite?
+- **Call to Action (CTA):** If you love cozy rainy days and crispy dosas, hit that Follow button for more village ASMR! 🌧️👇
+- **Pinned Comment:** The sound of rain + sizzling dosa is pure therapy. What’s your favorite rainy day comfort food? 🥺👇
+- **Hashtags:** #villagecooking #asmrcooking #ghiblistyle #monsoonvibes #indianvillage #crispydosa #southindianfood
+
+### 8. The 1-Frame Anchor Protocol (Thumbnail Selection)
 > **AI Text Prompt:** `A stunning, high-contrast, perfectly lit Extreme Macro Hero Shot. In a heavily blurred, dark, heavy monsoon rain, under a rustic 2D anime thatched roof in a lush 2D anime green field. On a wet, vibrant 2D anime green banana leaf sits a massive, golden-brown, perfectly crispy hyper-realistic Paper Dosa, rolled into a cylinder. Beside it is a traditional, multi-tiered shiny hyper-realistic brass tiffin carrier, open, revealing steaming, bright red spicy hyper-realistic Sambar with drumsticks and a side of bright green coconut chutney. Massive, hyper-realistic white steam billows off the hot food. The food is 100% photorealistic and mouth-watering. 2D anime aesthetic for any non-food background elements.`
 
 ---
 
-### 8. Pre-Production Pacing Map (48 Seconds)
+### 9. Pre-Production Pacing Map (48 Seconds)
 *   **Block 1 (0-10s):** The Frame-Zero Shock (Backyard Foraging - 3 variations)
 *   **Block 2 (10-20s):** The Continuity Bridge [Shot 1: Crushing Chutney (4s) -> Shot 2: Grinding Batter (3s) -> Shot 3: Sambar Boiling (3s)]
 *   **Block 3 (20-30s):** The Inverted Payoff [Shot 1: Handing Tiffin in rain (5s) -> Shot 2: Husband biting dosa (5s)]
@@ -46,7 +55,7 @@ Escape into the soothing rhythms of traditional South Indian village life on a h
 
 ---
 
-### 9. The High-Retention Mega-Prompts
+### 10. The High-Retention Mega-Prompts
 
 #### **Block 1: The Millisecond-1 Shock (0-10s)**
 *Generate all 3 options and A/B test the first frame for maximum STW retention.*
@@ -88,8 +97,8 @@ Escape into the soothing rhythms of traditional South Indian village life on a h
 
 ---
 
-### 10. Best Pinned Comment
+### 11. Best Pinned Comment
 > **Pinned Comment Text (The Loop Trap):** "What is the one specific dish your mother used to cook for you on heavy rainy days that you still crave today? 🥺👇 Let me know!"
 
-### 11. Negative Prompt
+### 12. Negative Prompt
 Must exclude: photography, live-action, real human, photograph, 3D plastic render, clay-sculpted, photorealistic human skin, natural human face, morphing, warping, voiceover, text, text artifacts, extra hands, modern kitchen, modern street, stainless steel cart, daytime, bright sun.

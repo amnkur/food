@@ -211,15 +211,16 @@ Create a 10-second vertical 9:16 video, 1080x1920 safe framing.
 
 [STYLE LOCK]: cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, no live action.
 
-[CHARACTER CONTINUITY LOCK]: Beautiful 35-year-old Indian woman wearing a bright red cotton saree with a yellow border. Two joyful youngsters wearing simple cotton clothes, slightly muddy.
+[CHARACTER CONTINUITY LOCK]: Beautiful 35-year-old Indian woman wearing a bright red cotton saree with a yellow border. Two joyful youths wearing simple cotton clothes.
 
-[ENVIRONMENT CONTINUITY LOCK]: Heavy Sunday morning drizzle outside in a lush green courtyard with small muddy puddles. Inside a rustic mud kitchen, warm golden firelight glowing from a clay chulha, traditional stone grinder (aatukallu). Cool blue rain outside contrasting with warm gold inside.
+[ENVIRONMENT CONTINUITY LOCK]: Heavy Sunday morning drizzle outside in a lush green courtyard with small puddles. Inside a rustic mud kitchen, warm golden firelight glowing from a clay chulha, traditional stone grinder (aatukallu). Cool blue rain outside contrasting with warm gold inside.
 
-[PREVIOUSLY VISIBLE]: Youngsters entering the warm kitchen.
+[PREVIOUSLY VISIBLE]: Youths entering the warm kitchen.
 
-> *Shot 1 (60.0s-63.0s, duration 3.0s) [Scale: Medium]:* **Retention Job:** Emotional payoff. **Visual Prompt:** The mother smiling warmly as she hands the banana leaf plate of steaming food to the youngsters, who look thrilled and warmed by the fire. **ASMR Foley:** Soft rustle of leaves, happy sighs. **Continuity Link:** Focus on the food.
-> *Shot 2 (63.0s-66.0s, duration 3.0s) [Scale: Extreme Close-up]:* **Retention Job:** Texture reward. **Visual Prompt:** Hands gently breaking the crispy, golden vada open, revealing the soft, steaming, airy white center inside. Steam rises thickly. **ASMR Foley:** Crisp crunch and soft tearing sound. **Continuity Link:** Match cut to the window.
-> *Shot 3 (66.0s-70.0s, duration 4.0s) [Scale: Medium]:* Loop Match: **Retention Job:** Flawless visual loop trap. **Visual Prompt:** The camera pulls back to look out through the rain-streaked kitchen window at the wet, deep blue courtyard, matching the lighting and framing of the opening atmospheric shot. **ASMR Foley:** Fade into heavy plinking rain on a tin roof. **Continuity Link:** Loops perfectly back to Shot 1.
+> *Shot 1 (60.0s-62.5s, duration 2.5s) [Scale: Medium]:* **Retention Job:** Emotional payoff. **Visual Prompt:** The mother smiling warmly as she passes the banana leaf plate of steaming food to the youths, who look joyful and warmed by the hearth. **ASMR Foley:** Soft rustle of leaves, happy sighs. **Continuity Link:** Focus on the food.
+> *Shot 2 (62.5s-65.0s, duration 2.5s) [Scale: Close-up]:* **Retention Job:** Texture reward. **Visual Prompt:** Hands gently unfolding the crispy, golden vada, revealing the soft, steaming, airy white center inside. Steam rises thickly. **ASMR Foley:** Crisp sound and soft unfolding noise. **Continuity Link:** Tasting sequence.
+> *Shot 3 (65.0s-67.5s, duration 2.5s) [Scale: Close-up]:* **Retention Job:** Satisfying consumption. **Visual Prompt:** One of the youths happily tasting the crispy Medu Vada, enjoying the meal with a warm smile, steam billowing gently. **ASMR Foley:** Very satisfying crispy sounds and joyful tasting noises. **Continuity Link:** Visual transition to the window.
+> *Shot 4 (67.5s-70.0s, duration 2.5s) [Scale: Medium]:* Loop Match: **Retention Job:** Flawless visual loop transition. **Visual Prompt:** The camera moves back to look out through the rain-streaked kitchen window at the wet, deep blue courtyard, matching the lighting and framing of the opening atmospheric shot. **ASMR Foley:** Fade into heavy rain on a tin roof. **Continuity Link:** Loops perfectly back to Shot 1.
 
 [NEXT GROUP HANDOFF]: Video ends on the atmospheric loop match.
 

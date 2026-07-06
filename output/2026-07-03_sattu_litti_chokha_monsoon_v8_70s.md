@@ -19,16 +19,17 @@ The video opens purely atmospherically with heavy teal rain falling on a mud roo
 - **Title 1:** 🌧️ My Farmer Husband's Favorite Rainy Day Litti Chokha ❤️ #ghiblistyle #shorts
 - **Title 2:** Ghibli Style Monsoon Litti Chokha Recipe 🌧️ | ASMR Cooking #shorts
 - **Title 3:** Cozy Village Rain & Sattu Litti 🌧️ | Farm to Table ASMR #shorts
-- **Title 4:** Traditional Litti Chokha on Glowing Coals 🔥 #ghiblistyle #shorts
+- **Title 4:** Litti Chokha Dipped in Pure Ghee 🤤 | Authentic Village Cooking #shorts
 - **Description:** 
-The perfect rainy day comfort food. 🌧️ Watch as we make traditional Bihari Litti Chokha from scratch in a cozy village mud kitchen. Roasted on hot embers and dipped in pure ghee, this farm-to-table ASMR cooking journey will warm your heart. 
-#villagecooking #asmr #gaonkirasoi #cozyvibes #littichokha #ghiblistyle #traditionalindianfood
-- **Tags:** village cooking tales, gaon ki rasoi, ghibli food, traditional cooking, aesthetic village, rainy day food, litti chokha recipe, asmr cooking, bihari food, monsoon recipes
+The perfect rainy day comfort food. 🌧️ Watch as we make authentic Bihari Litti Chokha from scratch in a cozy village mud kitchen. Roasted on hot embers and dipped in pure ghee, this traditional ASMR cooking journey will warm your heart. 
+#VillageCooking #ASMRCooking #LittiChokha #BihariFood #GhibliStyle #VillageFood #DesiFood
+- **Tags:** village cooking, village food, gaon ki rasoi, ghibli style, traditional cooking, litti chokha recipe, bihari food, asmr cooking, desi food, rural cooking, monsoon recipes
+- **Pinned Comment:** 📌 "Have you ever tried traditional fire-roasted Litti Chokha with pure Ghee? Let me know your favorite rainy day comfort food in the comments! 👇"
 
 ## 5. Instagram Reels Metadata Pack
-- **Title/Caption 1:** When it rains, we make traditional Litti Chokha. 🌧️❤️ #villagecooking #aesthetic #littichokha
-- **Title/Caption 2:** Ghibli-style Monsoon Sattu Litti & Fire-Roasted Chokha. 🌧️✨ #asmrfood #slowliving #cozyvibes
-- **Title/Caption 3:** The ultimate rainy day comfort food for my hardworking farmer husband. 🌧️🍂 #farmtotable #indianfood #monsoon
+- **Title/Caption 1:** When it rains, we make authentic Litti Chokha. 🌧️❤️ #VillageCooking #VillageFood #LittiChokha
+- **Title/Caption 2:** Ghibli-style Monsoon Sattu Litti & Fire-Roasted Chokha. 🌧️✨ #ASMRCooking #BihariFood #SlowLiving
+- **Title/Caption 3:** The ultimate rainy day comfort food for my hardworking farmer husband. 🌧️🍂 #TraditionalCooking #DesiFood #Monsoon
 
 ## 6. Thumbnail / Best Still Image Prompt
 `A beautiful Indian woman in a crimson saree serving a hot leaf plate of litti chokha dripping with ghee to a tired farmer in a white kurta. They are sitting in a cozy mud kitchen while heavy monsoon rain falls outside. Steam rising beautifully from the hot food, warm golden firelight inside, cool vibrant teal rain outside. Cozy hand-painted 2D illustrated Indian village anime look, vivid colors, highly detailed --ar 9:16`
