@@ -12,13 +12,14 @@ This workflow is not the final 70-second production bundle. It is the V8 topic s
 
 The first response must return exactly **5 ranked topic options**.
 
-Each topic must be built for V8:
-- **70-second final upload (exactly 7 groups of 10s).**
-- **The Un-Swipeable Hook:** The concept must start with either a stunning, uncluttered atmospheric shot (storm, moonlight) OR a World-Building B-Roll sequence (kids playing, animals) before the characters appear.
-- **The Emotional Core:** The topic must include a clear, moving relationship. This can be **"Struggle vs Care"** (someone working outside while the other cooks) OR **"Togetherness"** (a couple happily experiencing the environment and harvesting food together).
-- **The Director's Toolkit:** The food prep must strategically use **Nature-Integrated Prep** (washing rice in a stream) and/or **Intricate Tactile Assembly** (rolling, stuffing, pleating) based on what fits the dish best.
-- **Hypnotic Flow:** The food prep must be tactile, rhythmic, and dense enough to hold attention for 70 seconds, seamlessly crossing back and forth with the emotional stakes.
-- Every topic is selected to target **90%+ STW** through aesthetic vibe and **140%+ APV** through hypnotic pacing and a seamless loop.
+**CRITICAL RULE:** The channel is **100% PURE VEGETARIAN**. You must never propose a topic containing meat, poultry, fish, or eggs.
+
+Each topic must be explicitly built for one of the three **Modular Narrative Modes**:
+1. **The "Therapeutic Routine" Mode (70s):** Requires an emotional core (Struggle vs Care or Togetherness) and intricate tactile assembly.
+2. **The "Mid-Action Mystery" Mode (30-40s):** Requires a highly bizarre, visually confusing mid-action cooking hook (e.g., burning a green bamboo log, burying food in ash). The final dish must be hidden until the end.
+3. **The "Tribal Debate" Mode (50s):** Requires highly polarizing, regional street food ingredients that will force viewers into the comments.
+
+- Every topic is selected to target **90%+ STW** through breathtaking beauty or intense curiosity, and **140%+ APV** through hypnotic pacing and a seamless loop.
 
 After the user chooses one option, return exactly one V8 input block:
 
@@ -34,13 +35,13 @@ Reference Pattern:
 
 ---
 
-## 2. Core V8 Selection Philosophy (The Director's Toolkit)
+## 2. Core V8 Selection Philosophy (The Modular Playbook)
 
-Do not choose topics like a robot following a strict template. Choose topics like a Master Ghibli Director aiming for viral ASMR. You have a toolkit to pull from: Atmospheric Hooks, World-Building B-Roll, Nature-Integrated Prep, and Tactile Assembly. 
+Do not choose topics like a robot following a single strict template. Choose topics like a Master Ghibli Director aiming for viral ASMR by selecting the exact right **Narrative Mode** for the specific dish.
 
-The strongest V8 topics should be expressible as:
-
-`Director's Hook (Atmosphere or B-Roll) + Emotional Core + Happy Harvest / Nature Prep + Assembly/Escalation + Peaceful Serving / Shared Payoff + Seamless Loop`
+- **For Therapeutic Mode:** `Atmospheric Hook + Emotional Core + Happy Harvest + Assembly + Peaceful Serving + Seamless Loop`
+- **For Mystery Mode:** `Jarring Bizarre Hook + Intense Sensory Transformation + Rapid Micro-Reveal + Seamless Loop`
+- **For Tribal Debate Mode:** `Polarizing Ingredient Closeups + Extreme ASMR + Question Prompt + Seamless Loop`
 
 Good V8 Topics:
 - `A blinding monsoon storm outside where a tired farmer works the paddy field, while his wife plucks fresh eggplants and meticulously stuffs them with ground spices to cook hot bharwa baingan for him.` (Struggle vs Care + Stuffed Assembly)
@@ -106,11 +107,12 @@ Sources Used:
 Best 5 V8 Topics:
 
 1. [Topic Title: Vibe + Food] - Score: __/100
-Dish:
-Atmospheric Vibe (The Hook):
-Emotional Story Contrast:
+Dish: (Must be 100% Vegetarian)
+Narrative Mode: [Therapeutic (70s) / Mystery (30s) / Tribal Debate (50s)]
+The Hook: [Atmospheric vibe OR Bizarre Action OR Polarizing Ingredient]
+Story/Action Flow:
 Why It Can Win STW:
-Why It Can Hit 140% APV (70s Flow):
+Why It Can Hit 140% APV:
 
 2. ...
 ```

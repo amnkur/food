@@ -18,16 +18,16 @@ V8 therefore prioritizes:
 
 ## 1. Non-Negotiable Outcome
 
-Every generated bundle must create a **70-second final upload**, divided into exactly **7 generation groups of 10 seconds each**.
+Every generated bundle must create a complete production script, divided into generation groups of exactly 10 seconds each. The total length will depend on the **Narrative Mode** chosen by the Director (ranging from 30 seconds / 3 groups up to 70 seconds / 7 groups).
 
 The video must:
-- Open with a stunning, uncluttered "Pure Vibe" atmospheric shot.
+- Open with an un-swipeable hook (Atmospheric Vibe or Mid-Action Mystery).
 - Be understandable with no dialogue, no narration, and no generated on-screen text.
 - Deliver a visible, highly tactile reward at least every 5 seconds after the hook.
 - Use one coherent illustrated visual world (cozy hand-painted 2D illustrated Indian village anime look).
-- End exactly on an atmospheric frame that seamlessly loops back to Frame 1.
+- End exactly on a frame that seamlessly loops back to Frame 1.
 
-**Performance Target Rule:** Design every bundle to target **90%+ STW** through breathtaking atmospheric beauty, and **140%+ retention** through hypnotic, fast-paced ASMR prep and a seamless loop. 
+**Performance Target Rule:** Design every bundle to target **90%+ STW** through breathtaking beauty or intense curiosity, and **140%+ retention** through hypnotic, fast-paced ASMR prep and a seamless loop. 
 
 ---
 
@@ -64,23 +64,42 @@ Every video must have an emotional core. You can choose between two main dynamic
 
 Every prompt must include:
 
-`cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, expansive beautiful village landscape, lush green forests, distant mountains, multiple cozy traditional houses, beautiful ancient architecture, beautiful or handsome warm expressive rural Indian characters, richly detailed illustrated food with visible steam and texture, hand-drawn rustic environment, no live action, no photorealistic human`
+`flat 2D Studio Ghibli style illustration, cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, expansive beautiful village landscape, lush green forests, distant mountains, multiple cozy traditional houses, beautiful ancient architecture, beautiful or handsome warm expressive 2D anime rural Indian characters, richly detailed illustrated food with visible steam and texture, hand-drawn rustic environment`
 
 Food must be deeply appetizing, glowing with warmth, and highly textured (steam, gloss, bubbles, flakes). 
 
 **The Bright & Positive Anti-Dull Rule:** AI generators often default to muddy, grey, or depressing tones when prompted with "rain," "night," or "storm." You must force the AI to keep the image **bright, positive, and colorful**. Even in a monsoon, it should feel like a *beautiful, magical* storm, not a bleak one. If it's raining, the greens must be hyper-saturated and wet. If it's night, the shadows must be deep rich indigo, not grey. The firelight must always be a luminous, glowing gold.
 
-### Absolute Visual Continuity (Zero Deviation)
-AI video generators often hallucinate changes between clips. To guarantee zero deviation across the 7 different 10-second groups, you must enforce **strict continuity locks**:
+### Absolute Visual Continuity & AI Object Permanence
+AI video generators often hallucinate changes between clips and **have zero object permanence**. If you don't explicitly describe something, it ceases to exist in the generated video. To guarantee zero deviation across the 10-second groups, you must enforce **strict continuity locks**:
 - **Character Lock:** Every single 10s prompt block MUST restate the exact clothing (e.g., "yellow cotton saree with green border"), age, and facial features. 
 - **Environment Lock:** Every single 10s prompt block MUST restate the exact weather, time of day, and specific environment details (e.g., "heavy monsoon rain outside, warm golden firelight from the mud chulha inside").
 - **Never use shortcuts:** Do not write "same as before" or "continue previous scene". The AI needs the full context in every block to maintain perfect consistency.
+- **The Object Permanence Rule (Container Reveals):** AI takes prompts literally. If a character opens a container (e.g., cracking open a bamboo log, unrolling a leaf, opening a tiffin), you MUST explicitly describe the hidden object (food) the *exact millisecond* the container is opened. If you just write "it cracks open," the AI will generate a hollow, empty container. Always write: "it cracks open, instantly revealing [exact description of the food inside]."
 
 ---
 
-## 5. The Director's Toolkit & 70-Second Architecture
+## 5. The Modular Viral Playbook & Director's Toolkit
 
-You are not a robot following a strict checklist. You are a **Master Ghibli Director**. Every dish requires a different story to maximize retention and prevent the viewer from swiping away in the first second. You must dynamically choose the right storytelling tools for the right dish.
+You are not a robot following a strict checklist. You are a **Master Ghibli Director**. Every dish requires a different story to maximize retention. You must dynamically choose the right storytelling mode for the right dish.
+
+### The 3 Narrative Modes
+When generating a video, the Director MUST select one of the following modes:
+
+1. **The "Therapeutic Routine" Mode (70 Seconds / 7 Groups):**
+   - **The Vibe:** Peaceful, slow-living, world-building.
+   - **The Structure:** Waking up / Pooja -> Harvesting -> Slow Cooking -> Eating -> Loop.
+   - **Best Used For:** Familiar, comforting, highly nostalgic foods. Optimizes for deep emotional connection and watch-time.
+
+2. **The "Mid-Action Mystery" Mode (30-40 Seconds / 3-4 Groups):**
+   - **The Vibe:** Aggressive, confusing, highly kinetic.
+   - **The Structure:** Starts at the absolute peak of the cooking action (e.g., smashing a hot clay shell). The final dish is *hidden* until the very last second.
+   - **Best Used For:** Bizarre, unusual, or highly dramatic traditional cooking techniques. Optimizes for 200% retention loops through pure curiosity.
+
+3. **The "Tribal Debate" Mode (50 Seconds / 5 Groups):**
+   - **The Vibe:** Provocative, ingredient-focused.
+   - **The Structure:** Skip world-building; focus entirely on extreme close-ups of highly polarizing ingredients being mixed. The visual pacing matches the pinned comment debate.
+   - **Best Used For:** Regional street foods with intense fandoms. Optimizes entirely for the "Comment Gap."
 
 ### The Directorial Toolkit (Choose what fits best)
 - **The Atmospheric Hook:** Breathtaking weather (massive storms, glowing fog) to immediately command attention through mood.
@@ -105,8 +124,8 @@ You are not a robot following a strict checklist. You are a **Master Ghibli Dire
 - **Nostalgic Audio Spikes:** Explicitly instruct the Foley design to include hyper-nostalgic cultural sounds (like the sudden, loud whistle of a pressure cooker or the clinking of glass bangles) during key climax moments.
 - **The Hidden Object Trigger (Comment Gamification):** Intentionally hide a tiny visual easter egg in the background of a shot (like a tiny animated frog watching the rain, or a sleeping village kitten) and use the Pinned Comment to challenge viewers to find it. This forces viewers to re-watch (spiking retention) and comment (spiking community engagement). *(NOTE: Use sparingly—e.g., 1 out of every 4 videos—so the audience doesn't get fatigued and the easter egg retains its novelty).*
 
-### The 70-Second Framework (7 Groups)
-Use your directorial judgment to flow these groups naturally based on the specific dish and the tools you chose above:
+### The Framework (Adjust Groups Based on Chosen Mode)
+Use your directorial judgment to flow these groups naturally based on the specific dish, mode, and tools you chose above:
 
 - **Group 1 (0-10s): The Un-Swipeable Hook & World Establishment**
   - Frame 1 must be breathtaking. Choose the best hook: Pure Atmosphere (storm/sunrise) OR World-Building B-Roll (village life/animals). 
@@ -124,9 +143,14 @@ Use your directorial judgment to flow these groups naturally based on the specif
 - **Group 7 (60-70s): The Shared Payoff & Fast Loop**
   - The emotional release and bliss. Handoff, laying out the mat, and peaceful serving in a beautiful location (e.g., under a banyan tree or in a cozy shelter). You do not need to show them actually eating; the beautifully plated food and their peaceful togetherness is the perfect payoff. The very last 1-2 seconds pull back into the exact atmospheric vibe from Frame 1, creating a fast, seamless loop trap.
 
-### Shot Rhythm:
-- No shot may exceed 3.0 seconds. Preferred duration is 1.5-2.5 seconds.
-- Every 5-second window must have a strong tactile or visual reward.
+### The STW & Retention Optimization Engine (Micro-Hooks)
+To consistently hit 90%+ STW and 140%+ APV, every script must mathematically integrate these rules:
+1. **The "Stop-Stack" Hook (0-3s):** Frame 1 must stack three triggers to beat the swipe: Kinetic Mid-Action Movement + A Bizarre Action (Curiosity Gap) + A Massive ASMR Audio Spike (e.g., loud hiss/crack).
+2. **Aggressive Pacing (The 2.5s Rule):** No single shot can ever exceed 2.5 seconds. The camera angle, subject, or action *must* change constantly.
+3. **Micro-Hook Cutaways:** Every 10 seconds, insert a 1-second "Micro-Hook" (e.g., an extreme microscopic close-up of fat bubbling, or a sudden cutaway to a village animal).
+4. **The Relatability Layer:** Human elements must be deeply relatable to drive Shares (e.g., struggling in the cold, blowing on burned fingers, looking exhausted).
+5. **The Delayed Payoff:** Strictly hide the final assembled dish until the last 5 seconds. The entire video must be a mystery of how the ingredients come together.
+6. **The Seamless Loop Trap:** The final action (e.g., taking a bite) must perfectly match-cut into the exact framing, lighting, and audio track of Frame 1.
 
 ---
 
@@ -141,7 +165,7 @@ Every episode must define a 5-part visual palette:
 **Always push for extreme high contrast.** Cool blue rain/moonlight MUST contrast sharply against warm golden chulha fire. Never allow beige, grey, or washed-out lighting. 
 
 **Standard Negative Prompt Additions:**
-Every negative prompt must include: `dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame`.
+Every negative prompt must include: `dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame, live action, photography, 3d render, CGI, photorealistic, realistic skin, real person, photograph`.
 
 ---
 
@@ -162,22 +186,17 @@ Filename pattern: `YYYY-MM-DD_dish_weather_v8_70s.md`
 
 ---
 
-## 8. YouTube Shorts Metadata Rules
+## 8. YouTube & Instagram Shorts/Reels Algorithmic Metadata Rules (Strict SEO)
 
-The metadata must specifically target the correct seed audience for aesthetic, Ghibli-inspired Indian village food (e.g., Gaon ki Rasoi, Village Cooking Tales fans). If the seed audience is wrong, the video dies.
+The metadata must specifically target the correct seed audience for aesthetic, Ghibli-inspired Indian village food. If the seed audience is wrong, the video dies. Do NOT use poetic titles that confuse the algorithm. 
 
-- **Flexible Title Generation:** Do not use the exact same template for every video. You must analyze the specific story and dish, and dynamically combine these high-converting components to create a natural, punchy title that best suits the concept:
-  - *Component 1 (The Hook):* Use an emotional/relational hook (e.g., "My Farmer Husband's Favorite") OR an aesthetic/weather hook (e.g., "Ghibli Style Rainy").
-  - *Component 2 (The Dish & Flag):* Name the dish clearly. Usually include `Recipe` or `Cooking` so the algorithm categorizes it as food, unless the title is already too long.
-  - *Component 3 (Tags):* Try to include `#ghiblistyle` (or explicitly say "Ghibli Style" in the text) and MUST end with `#shorts`.
-  - *Component 4 (Visuals):* Use 1-2 highly relevant emojis naturally.
-  - *Example 1 (Relational Focus):* `🍚 My Farmer Husband's Favorite Pea Rice Recipe ❤️ #ghiblistyle #shorts`
-  - *Example 2 (Aesthetic Focus):* `Ghibli Style Rainy Pathrode Recipe 🌧️ | ASMR Cooking #shorts`
-  - *Example 3 (Simple & Punchy):* `Moonlit Paneer Poori 🌙 #ghiblistyle #shorts`
-- **Description:** Must be SEO-optimized for YouTube search. The first line should describe the exact premise. Include keywords naturally: `ASMR cooking`, `traditional Indian food`, `village life`, `farm to table`, `cozy aesthetic`, `Studio Ghibli style`. MUST end with a clear Call to Action (CTA) asking the viewer to subscribe or like (e.g., "If this peaceful morning brought you joy, please subscribe!").
-- **Pinned Comment:** Must use an 'Engagement-First' CTA strategy to break the "Comment Gap." Ask a polarizing question (e.g., "Chutney or Ghee?"), an ASMR timestamp appreciation, or use the **Hidden Object Trigger** (e.g., "Only 1% of people noticed the hidden guest in the background. Did you spot it? 👇") to drive massive community interaction.
-- **Hashtags:** Use exactly 3-5 hyper-targeted hashtags in the description (e.g., `#villagecooking #asmr #gaonkirasoi #cozyvibes`).
-- **Tags:** Backend tags should capture misspellings and semantic bridges (e.g., `village cooking tales, gaon ki rasoi, ghibli food, traditional cooking, aesthetic village, rainy day food`).
+- **Keyword Front-Loading (Titles):** The main keyword (e.g., the specific food, ASMR) MUST be in the first 40 characters so the algorithm indexes it instantly.
+  - *Right:* `Ghee Podi Idli ASMR in a Ghibli Village 🤤🔥 #shorts`
+  - *Wrong:* `A Beautiful Midnight Village Cafe 🌙✨ #ghiblistyle #shorts`
+- **No Hashtag Stuffing (The Context Anchor):** You are strictly limited to **exactly 3 hashtags** maximum. The algorithm uses hashtags as a "Context Anchor." If you use more than 3, you dilute the signal and confuse the algorithm. Example: `#thatteidli #asmrfood #ghiblistyle`.
+- **Value-Exchange CTA:** Generic "Please subscribe" CTAs are invisible. End the description with a specific value-exchange prompt that drives DMs or comments. Example: `Comment "RECIPE" and we'll send you the exact spice mix! ❤️`
+- **Polarizing Pinned Comments:** Never use a generic survey question (e.g., "What's your favorite?"). You must spark a debate. State a polarizing opinion to drive angry or passionate replies. Example: `"Filter coffee is officially better than espresso. Prove me wrong! 👇☕"`
+- **Backend Tags:** Use these strictly for semantic bridging (e.g., `village cooking tales, gaon ki rasoi, ghibli food, traditional cooking, aesthetic village, rainy day food`).
 
 ---
 

@@ -19,17 +19,16 @@
 - **Loop Mechanism:** The final shot shows the mother returning to the warm glowing chulha and dropping a fresh, uncooked paratha onto the hot tawa. The visual action and sizzling sound match seamlessly into the first frame's extreme macro ASMR hook.
 
 ## 4. YouTube Shorts Metadata Pack
-- **Title:** Monsoon School Morning 🌧️ Traditional Aloo Paratha Thali #VillageLife #Monsoon
-- **Description:** Preparing a hot, comforting aloo paratha lunchbox for a cold rainy morning. Traditional chulha cooking and satisfying ASMR rain sounds. 
-- **Hashtags:** #VillageFood #MonsoonMorning #AlooParatha #ASMRCooking
+- **Title:** Aloo Paratha Thali on a Rainy Morning 🌧️🔥 #shorts
+- **Description:** Preparing a hot, comforting aloo paratha lunchbox for a cold rainy morning. Traditional chulha cooking and satisfying ASMR rain sounds. Comment "RECIPE" and we'll send you the exact aloo stuffing mix! ❤️
 - **Backend Tags:** village cooking, aloo paratha recipe, monsoon morning routine, indian village life, traditional chulha, ASMR food, cozy cooking, lunchbox packing
-- **Pinned Comment:** What is your favorite rainy day breakfast? 🌧️ Let us know below!
+- **Pinned Comment:** "People who pack sandwiches for school lunch missed out. A hot paratha in a steel tiffin is the ultimate breakfast. Prove me wrong! 👇🌧️"
+- **Hashtags:** #alooparatha #asmrcooking #monsoonvibes
 
 ## 5. Instagram Reels Metadata Pack
-- **Cover Line:** Rainy Morning Aloo Paratha
-- **Caption:** Nothing beats the warmth of a mother's hot aloo paratha on a cold rainy morning. 🌧️ The perfect cozy start to a school day! Share this with someone who misses their homemade tiffin.
-- **CTA:** Tag someone who makes the best aloo paratha! 👇
-- **Hashtags:** #monsoonvibes #indianvillage #desifood #alooparatha #lunchboxideas
+- **Cover Line:** Aloo Paratha on a Rainy Morning
+- **Caption:** Nothing beats the warmth of a mother's hot aloo paratha on a cold rainy morning. 🌧️ The perfect cozy start to a school day! Comment "RECIPE" and we will DM you the secret potato filling recipe! 👇
+- **Hashtags:** #alooparatha #asmrcooking #monsoonvibes
 
 ## 6. 1-Frame Anchor + Optional Caption
 **Thumbnail Still Image Prompt:**
@@ -200,7 +199,7 @@ RENDER THESE EXACT SHOTS:
 > *Shot 16 (40.0-42.5s, duration 2.5s) Extreme Macro:* **Retention Purpose:** ASMR reminder. **Visual Prompt:** Another thick aloo paratha sizzling on the cast-iron tawa, golden bubbles forming on the buttery crust under the warm amber firelight. **ASMR Foley:** Intense, crisp sizzling sound. **Continuity Link:** The mother's hands move away from the tawa.
 > *Shot 17 (42.5-45.0s, duration 2.5s) Close-Up:* **Retention Purpose:** Tactile closure. **Visual Prompt:** The mother's hands swiftly snapping the layers of the multi-tiered steel tiffin dabba together, locking the side clips securely. **ASMR Foley:** Sharp, satisfying metallic clack-clack of the tiffin clips locking. **Continuity Link:** The mother looks up.
 > *Shot 18 (45.0-47.5s, duration 2.5s) Close-Up:* **Retention Purpose:** Emotional warmth. **Visual Prompt:** The mother's face, warmly illuminated by the glowing fire, showing a deeply caring, satisfied expression as she finishes packing. **ASMR Foley:** Soft breathing, rain bed. **Continuity Link:** She turns her head towards the door.
-> *Shot 19 (47.5-50.0s, duration 2.5s) Extreme Macro:* **Retention Purpose:** Weather contrast. **Visual Prompt:** Heavy rain drops splashing violently onto a lush, vibrant green banana leaf just outside the window, cool blue atmospheric light. **ASMR Foley:** Loud, wet slapping sounds of rain on large leaves. **Continuity Link:** The rain sets the urgency for departure.
+> *Shot 19 (47.5-50.0s, duration 2.5s) Extreme Macro:* **Retention Purpose:** Weather contrast. **Visual Prompt:** Heavy rain drops splashing heavily onto a lush, vibrant green banana leaf just outside the window, cool blue atmospheric light. **ASMR Foley:** Loud, wet slapping sounds of rain on large leaves. **Continuity Link:** The rain sets the urgency for departure.
 
 AUDIO / FOLEY NOTE:
 Constant bed: Heavy monsoon rain (-12dB). Transient spikes: Sizzling paratha, metallic tiffin clack, rain on leaves (-3dB).
@@ -268,7 +267,7 @@ RENDER THESE EXACT SHOTS:
 > *Shot 24 (60.0-63.0s, duration 3.0s) Wide:* **Retention Purpose:** Braving the weather. **Visual Prompt:** The young student stepping out of the mud-house into the cool, blue, heavy monsoon rain, holding the warm tiffin securely, lush green trees swaying around them. **ASMR Foley:** Sudden volume increase of heavy rain and splashing footsteps. **Continuity Link:** The camera cuts back to the doorway.
 > *Shot 25 (63.0-66.0s, duration 3.0s) Medium:* **Retention Purpose:** Maternal care. **Visual Prompt:** The mother standing at the doorway, watching fondly as the student leaves, the cool blue light hitting one side of her face while the warm amber chulha light hits the other. **ASMR Foley:** Fading splashing footsteps, steady rain. **Continuity Link:** She turns back inside.
 > *Shot 26 (66.0-68.5s, duration 2.5s) Medium:* **Retention Purpose:** Returning to the routine. **Visual Prompt:** The mother walks swiftly back to the very hot, warm glowing chulha, picking up a fresh, uncooked stuffed dough round. **ASMR Foley:** Rustle of the cotton saree. **Continuity Link:** The hand lowers the dough.
-> *Shot 27 (68.5-70.0s, duration 1.5s) Extreme Macro:* **Retention Purpose:** Seamless loop trigger. **Visual Prompt:** The mother's hand drops the fresh, uncooked stuffed paratha onto the hot cast-iron tawa. The dough hits the hot metal just as the video hard-cuts. **ASMR Foley:** A sudden, explosive sizzle of wet dough hitting hot metal, cutting off abruptly. **Continuity Link:** Matches seamlessly into the loud sizzle of Shot 1.
+> *Shot 27 (68.5-70.0s, duration 1.5s) Extreme Macro:* **Retention Purpose:** Seamless loop trigger. **Visual Prompt:** The mother's hand drops the fresh, uncooked stuffed paratha onto the hot cast-iron tawa. The dough hits the hot metal just as the video hard-cuts. **ASMR Foley:** A sudden, intense sizzle of wet dough hitting hot metal, cutting off abruptly. **Continuity Link:** Matches seamlessly into the loud sizzle of Shot 1.
 
 AUDIO / FOLEY NOTE:
 Constant bed: Heavy monsoon rain (-12dB). Transient spikes: Splashing footsteps, loud dough sizzle (-3dB).

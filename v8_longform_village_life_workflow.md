@@ -120,7 +120,7 @@ PROMPT BOX: Group X (X:XX - X:XX)
 
 Create a 10-second horizontal 16:9 video.
 
-[STYLE LOCK]: cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, expansive beautiful village landscape, lush green forests, distant mountains, multiple cozy traditional houses, beautiful ancient architecture, no live action.
+[STYLE LOCK]: flat 2D Studio Ghibli style illustration, cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, expansive beautiful village landscape, lush green forests, distant mountains, multiple cozy traditional houses, beautiful ancient architecture, beautiful or handsome warm expressive 2D anime rural Indian characters, richly detailed illustrated food with visible steam and texture, hand-drawn rustic environment
 
 [CHARACTER CONTINUITY LOCK]: [Exact description of characters]
 
@@ -138,5 +138,5 @@ Create a 10-second horizontal 16:9 video.
 - **Continuous Background Bed:** [Must specify the constant environmental sound, including the weather/outside atmosphere even when indoors, e.g., "Continuous heavy monsoon rain hitting mud, natural morning breeze and bird chirps, constant crackling of the chulha fire"]
 - **Foreground Spikes:** [Specific actions, e.g., "Loud sizzle of oil, rhythmic thud of knife on wood, splashing water"]
 
-NEGATIVE PROMPT: [Standard negative prompt + dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame]
+NEGATIVE PROMPT: [Standard negative prompt + dull, desaturated, grey, muddy, washed out, low contrast, dark unreadable frame, live action, photography, 3d render, CGI, photorealistic, realistic skin, real person, photograph]
 ```
