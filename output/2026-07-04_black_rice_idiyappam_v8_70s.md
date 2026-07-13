@@ -13,20 +13,21 @@
 - Opens deep in a lush, vibrant green forest at golden sunrise. Colorful birds fly past a grazing deer (Atmospheric Hook), before revealing the husband picking giant wild mushrooms (Harvest/Heavy Carry Hook). He brings them to the village courtyard. The grandmother and young wife prepare the food together. The tactile peak is squeezing the thick black rice dough through the gleaming brass press into steaming noodle nests. The video ends with the family eating, as the camera tilts up back into the deep lush forest, looping seamlessly back to the grazing deer and birds in the golden morning sun.
 
 # 4. YouTube Shorts Metadata Pack
-- **Title 1:** South Indian Village ASMR 🌿 | Ghibli Style Idiyappam #shorts
-- **Title 2:** Traditional Kerala Mushroom Kurma ☀️ | ASMR Cooking #shorts
-- **Title 3:** Ancient Brass Press Cooking! 🤌 #desighibli #shorts
-- **Title 4:** Healing South Indian Breakfast ❤️ #shorts
-- **Description:** A beautiful golden Sunday morning in our South Indian village. We harvest wild mushrooms and use a traditional brass press to make ancient black rice idiyappam (string hoppers) with a rich coconut mushroom kurma for the family. Pure Ghibli-style slow living. If this peaceful Gramam morning brought you joy, please subscribe for more traditional South Indian cooking! ❤️ #SouthIndianVillage #ASMRCooking #DesiGhibli #VillageASMR #Idiyappam
-- **Pinned Comment:** "Which ASMR sound was your favorite? 🎧 Also, only 1% of people noticed the tiny hidden forest guest watching the cooking. Did you spot it? 👇 Subscribe for more South Indian Gramam cooking!"
+- **Title 1:** Black Rice Idiyappam in the village 🌿 #VillageCooking #Idiyappam #ASMR
+- **Title 2:** Wild Mushroom Kurma & String Hoppers ☀️ #KeralaFood #ASMRCooking #VillageLife
+- **Title 3:** Cooking with an Ancient Brass Press 🤌 #DesiGhibli #IndianFood #SlowLiving
+- **Title 4:** South Indian Breakfast ASMR ❤️ #TraditionalCooking #Idiyappam #VillageASMR
+- **Description:** A beautiful golden Sunday morning in our South Indian village. We harvest wild mushrooms and use a traditional brass press to make ancient black rice idiyappam (string hoppers) with a rich coconut mushroom kurma for the family. Comment "RECIPE" and I will DM you the exact traditional measurements! ❤️ If this peaceful morning brought you joy, please subscribe!
+- **Pinned Comment:** "Black rice idiyappam is mathematically superior to white rice idiyappam. Prove me wrong! 👇 Also, only 1% of people spotted the tiny green tree frog. Did you?"
 - **Tags:** south indian village, tamil village cooking, kerala traditional food, desi ghibli, asmr cooking, black rice idiyappam, mushroom kurma, gramam life, traditional south indian breakfast, slow living
 
 # 5. Instagram Reels Metadata Pack
-- **Title 1:** A slow Sunday morning making traditional South Indian idiyappam. 🌿☀️
-- **Title 2:** Making black rice string hoppers with our heirloom brass press! 🤌
-- **Title 3:** Nadan Wild Mushroom Kurma for the whole family ❤️
-- **Caption:** Slow Sunday mornings in our South Indian village are for wild harvesting and cooking together. Using our grandmother's heavy brass press to make authentic black rice idiyappam paired with a rich coconut mushroom kurma. Pure therapeutic slow living. 🍄🌾✨ Follow us for more cozy Gramam life and traditional South Indian recipes! #SouthIndianVillage #DesiGhibli #VillageASMR #ASMRFood #GhibliAesthetic #SouthIndianBreakfast #TraditionalCooking #Idiyappam
-- **Hashtags:** #SouthIndianVillage #DesiGhibli #VillageASMR #ASMRFood #GhibliAesthetic #SouthIndianBreakfast #TraditionalCooking #Idiyappam
+- **Title 1:** Black Rice Idiyappam & Mushroom Kurma 🌿 #VillageCooking #Idiyappam #ASMR
+- **Title 2:** Ancient Brass Press Cooking 🤌 #KeralaFood #ASMRCooking #VillageLife
+- **Title 3:** Wild Mushroom Harvest in the Village ❤️ #DesiGhibli #IndianFood #SlowLiving
+- **Caption:** Slow Sunday mornings in our South Indian village are for wild harvesting and cooking together. Using our grandmother's heavy brass press to make authentic black rice idiyappam paired with a rich coconut mushroom kurma. Pure therapeutic slow living. 🍄🌾✨ Comment "RECIPE" below and I’ll instantly DM you the secret family ingredients!
+- **Pinned Comment:** "Black rice idiyappam is mathematically superior to white rice idiyappam. Prove me wrong! 👇 Also, only 1% of people spotted the tiny green tree frog. Did you?"
+- **Hashtags:** #VillageCooking #BlackRiceIdiyappam #ASMR
 
 # 6. Thumbnail / Best Still Image Prompt
 `A beautiful Indian woman in a teal blue saree and an elderly grandmother sitting on the floor of a sunlit traditional kitchen, pressing dark black rice dough through a glowing heavy brass hand-press into noodle nests on a steaming banana leaf. A rich golden mushroom curry bubbles in a clay pot nearby. Cozy hand-painted 2D illustrated Indian village anime look, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, luminous, extreme high contrast, highly detailed --ar 9:16`

@@ -13,19 +13,19 @@
 - A massive cloud of white steam clears to reveal a bustling, wooden village cafe at midnight, beautifully decorated with glowing string lights and lanterns. Rows of rustic wooden tables are packed with people eating, while waiters rapidly rush between them. In the open kitchen, cooks work very fast over warm glowing wood stoves. We see the intense preparation of a giant Thatte Idli. The idli is firmly placed onto a banana leaf, completely covered in bright red *Podi*, and drenched in a waterfall of very hot bubbling golden ghee that intensely sizzles. A waiter takes the plate and rushes it through the glowing, decorated cafe, passing a barista pouring thick, frothy filter coffee from a massive height. The waiter serves the sizzling idli to a hungry villager. The villager pulls off a ghee-soaked piece, dunks it in thick chutney, and takes a massive bite, his eyes widening in pure bliss. He exhales a thick cloud of white steam into the cold night air, which completely fills the frame and perfectly loops back to the steam clearing in Frame 1.
 
 # 4. YouTube Shorts Metadata Pack
-- **Title 1:** Ghee Podi Idli ASMR in a Ghibli Village! 🤤🔥 #shorts
-- **Title 2:** South Indian Meter Coffee ASMR ☕✨ #shorts
-- **Title 3:** Rameshwaram Cafe Style Thatte Idli 🌴🔥 #shorts
-- **Description:** Watch this high-energy ASMR village cooking story as cooks prepare massive Thatte Idlis drenched in spicy red podi and hot ghee. Comment "RECIPE" and we'll send you the exact spice mix! ❤️
-- **Pinned Comment:** "Filter coffee is officially better than espresso. Prove me wrong! 👇☕"
-- **Tags:** village cooking, asmr food, thatte idli, ghibli style
-- **Hashtags:** #thatteidli #asmrfood #ghiblistyle
+- **Title 1:** Viral Rameshwaram Cafe Style Ghee Podi Idli in a Village! 🤤🔥 #shorts
+- **Title 2:** Midnight Village Cafe serving Rameshwaram Style Thatte Idli 🌴🔥 #shorts
+- **Title 3:** The Ultimate Ghee Podi Idli & Meter Coffee ASMR ☕✨ #shorts
+- **Description:** Recreating the viral Rameshwaram Cafe experience in a rustic midnight village cafe! Watch this high-energy ASMR cooking story as our cooks prepare massive Thatte Idlis drenched in spicy authentic South Indian red podi and an absolute waterfall of hot bubbling ghee. Paired with perfectly poured thick frothy Meter Filter Coffee under glowing lanterns. Comment "RECIPE" and we'll send you the exact secret podi mix! ❤️
+- **Pinned Comment:** "Is this village Rameshwaram Cafe better than the original? Let me know! 👇🔥"
+- **Tags:** rameshwaram cafe, ghee podi idli, thatte idli recipe, south indian breakfast, village cooking, asmr food, bangalore famous food, street food india, viral food, ghibli style cafe
+- **Hashtags:** #RameshwaramCafe #PodiIdli #ThatteIdli #GheeIdli #SouthIndianFood #BangaloreFood #VillageCooking #ASMRFood #StreetFoodIndia #ViralFood #RecipeShorts #GheeLovers #GhibliStyle #FilterCoffee #Shorts
 
 # 5. Instagram Reels Metadata Pack
-- **Title 1:** The Midnight Ghee Idli Express 🌙✨
-- **Title 2:** This lantern-lit cafe's energy is insane! ✨
-- **Caption:** Midnight in the village, but the cafe is packed! ✨🌙 Watch the cooks serve the ultimate late-night comfort food: Giant Thatte Idlis and perfectly poured Filter Coffee. ☕ Which one are you grabbing first? 👇 Comment "RECIPE" and we will DM you the secret podi mix!
-- **Hashtags:** #thatteidli #asmrfood #ghiblistyle
+- **Title 1:** The Viral Rameshwaram Cafe Experience... but in a Village! 🌙✨
+- **Title 2:** This lantern-lit Rameshwaram style cafe's energy is insane! ✨
+- **Caption:** Midnight in the village, but this Rameshwaram Style Cafe is fully packed! ✨🌙 Watch our local cooks serve the ultimate late-night comfort food: Giant Thatte Idlis completely drenched in hot golden ghee and spicy red podi, alongside perfectly poured frothy Filter Coffee. ☕ Which one are you grabbing first? 👇 Comment "RECIPE" and we will DM you the secret podi mix!
+- **Hashtags:** #RameshwaramCafe #PodiIdli #ThatteIdli #GheeIdli #SouthIndianFood #BangaloreFood #VillageCooking #ASMRFood #StreetFoodIndia #ViralFood #RecipeShorts #GheeLovers #GhibliStyle #FilterCoffee #IndianStreetFood
 
 # 6. Thumbnail / Best Still Image Prompt
 `An intense, close-up shot of a massive brass ladle pouring very hot, bubbling golden liquid ghee over a giant, fluffy white idli that is completely covered in bright red, coarse spice powder on a banana leaf. In the background, a bustling, wooden village cafe is beautifully decorated with glowing yellow string lights and lanterns, with people eating at wooden tables. flat 2D Studio Ghibli style illustration, cozy hand-painted 2D illustrated Indian anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, highly detailed --ar 9:16`
