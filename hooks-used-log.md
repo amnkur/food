@@ -8,6 +8,7 @@ To keep future scripts genuinely fresh, track what's been used so far:
 - Rooster crow + waking (Misal Pav, Homemade Ghee)
 - Mid-action churning cold open (Homemade Ghee rebuild)
 - Rain-on-dal-bowl close-up (Chana Dal Pakwan)
+- Rainy Jagannath pooja altar + tulsi courtyard wide hook (Odia Dalma, Workflow J)
 
 ## Transport/arrival methods used
 - Village bus arrival (Misal Pav)
@@ -26,12 +27,15 @@ To keep future scripts genuinely fresh, track what's been used so far:
 - Jackfruit tree harvest (Jackfruit Biryani)
 - Banana-leaf rain close-up (Homemade Ghee)
 - Market scene in rain (Chana Dal Pakwan)
+- Tulsi chaura rain loop + ducks crossing wet Odia courtyard (Odia Dalma, Workflow J)
 
 ## Dishes produced so far (full scripts)
 1. Misal Pav — "The Road Back" (Workflow D)
 2. Jackfruit Dum Biryani — "A Reason to Celebrate" (Workflow D)
 3. Homemade Ghee — "What Grandmother's Hands Remember" (Workflow D)
 4. Chana Dal Pakwan — "The Early Train" (Workflow D)
+
+5. Odia Dalma - "Rainy Jagannath Pooja Morning" (Workflow J)
 
 ## Reminder
 Before finalizing any new script, check this log and the specific hook/transport/environmental choice against it — pick something in the "Not yet used" category where possible, and update both this file and the master workflow doc afterward with what the new script used.
