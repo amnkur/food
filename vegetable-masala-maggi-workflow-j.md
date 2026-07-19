@@ -37,7 +37,7 @@ A glowing kerosene lantern illuminating a dog-eared notebook, with rain hitting 
 - **Full Semantic Sandwich Description:**
 Experience a mother's ultimate comfort with this late night village Masala Maggi cooking story 🌧️ | ghibli style cooking, ghibli style indian food, textless Cozy Village ASMR in a rainy 90s Indian village.
 
-This is not a recipe tutorial; it is a 1990s Indian village food story told through heavy rain, warm lantern light, and a mother's quiet care. As a young student struggles through late-night exams under dim kerosene light, a loving mom stays awake to provide fuel. The mother prepares a deeply comforting, upgraded bowl of vegetable masala Maggi using freshly plucked tomatoes and green peas, cooking it slowly over a smoldering mud chulha until it's perfectly thick and saucy.
+This is not a recipe tutorial; it is a 1990s Indian village food story told through heavy rain, warm lantern light, and a mother's active care. As a young student struggles through late-night exams under dim kerosene light, a loving mom stays awake to provide fuel. The mother prepares a deeply comforting, upgraded bowl of vegetable masala Maggi using freshly plucked tomatoes and green peas, cooking it actively over a smoldering mud chulha until it's perfectly thick and saucy.
 
 🍜 Dish: Vegetable Masala Maggi | 🎬 Type: textless Ghibli-style Indian village food story | 🌧️ Mood: midnight rain village life, cozy cooking, mother's care ASMR
 
@@ -72,7 +72,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 1 — 00:00-00:10
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **First-20s Retention Ladder Part 1:** Active visual curiosity + Tactile pattern interrupt.
@@ -87,7 +87,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 **Sound Design:** Foreground: the dull *thud* of a heavy pen dropping onto a wooden desk. Background: continuous heavy rain.
 
 ### Sub-shot 3 — 00:06.5–00:10.0
-**Video Generation Prompt:** [Medium Shot] A super beautiful Indian woman with warm brown skin, wearing a muted maroon cotton saree with glass bangles, silently walks past the doorway in the dimly lit mud hallway. She gently pulls her saree pallu over her shoulders against the cold damp air. Premium painterly 2D anime style, elegant hand-drawn fabric folds, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Medium Shot] A super beautiful Indian woman with warm brown skin, wearing a muted maroon cotton saree with glass bangles, silently walks past the doorway in the dimly lit mud hallway. She swiftly pulls her saree pallu over her shoulders against the cold damp air. Premium painterly 2D anime style, elegant hand-drawn fabric folds, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: soft rustle of cotton fabric and faint clink of glass bangles. Background: continuous heavy rain and distant thunder.
 
 **Retention Reason (whole block):** Instantly connects with anyone who has studied late at night; creates a comforting, nostalgic atmosphere that demands to be watched.
@@ -95,14 +95,14 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 2 — 00:10-00:20
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **First-20s Retention Ladder Part 2:** Character through action + first food mystery + payoff tease.
 **Emotional Hook Function:** The caregiver shifts the atmosphere from cold study to warm food preparation.
 
 ### Sub-shot 1 — 00:10.0–00:13.5
-**Video Generation Prompt:** [Close-Up] The dark mud kitchen is suddenly illuminated as a smoldering clay chulha fire flares up, casting a vibrant, warm orange glow directly onto the face of the super beautiful Indian woman in the maroon saree, reflecting in her gentle eyes. Premium painterly 2D anime style, glowing painted light, no 3D CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Close-Up] The dark mud kitchen is suddenly illuminated as a smoldering clay chulha fire flares up, casting a vibrant, warm orange glow directly onto the face of the super beautiful Indian woman in the maroon saree, reflecting in her bright eyes. Premium painterly 2D anime style, glowing painted light, no 3D CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the sudden, warm *whoosh* of a wood fire catching in a clay chulha. Background: continuous heavy rain.
 
 ### Sub-shot 2 — 00:13.5–00:17.0
@@ -118,7 +118,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 3 — 00:20-00:30
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Need or absence. The mother prepares the fresh ingredients, showing the extra effort going into this simple meal.
@@ -128,7 +128,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 **Sound Design:** Foreground: the crisp *snap* of pea pods breaking, followed by the light *rattle* of peas hitting a brass bowl. Background: continuous heavy rain close by.
 
 ### Sub-shot 2 — 00:23.5–00:27.0
-**Video Generation Prompt:** [Extreme Close-Up] Two fresh green chillies are held under a gentle stream of water pouring from a brass lota, the water washing away dirt and splashing brightly against the chillies. Premium painterly 2D anime style, fluid water animation, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Extreme Close-Up] Two fresh green chillies are held under a fast stream of water pouring from a brass lota, the water washing away dirt and splashing brightly against the chillies. Premium painterly 2D anime style, fluid water animation, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the splash and trickle of fresh water over vegetables. Background: continuous heavy rain.
 
 ### Sub-shot 3 — 00:27.0–00:30.0
@@ -140,7 +140,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 4 — 00:30-00:40
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Work and memory. The cooking actively begins, contrasting the study struggle.
@@ -162,7 +162,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 5 — 00:40-00:50
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Cooking begins, care becomes visible. The iconic instant noodle moment.
@@ -184,7 +184,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 6 — 00:50-01:00
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Anticipation builds as the meal comes together.
@@ -206,17 +206,17 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 7 — 01:00-01:10
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Final prep. The care gift is finished.
 
 ### Sub-shot 1 — 01:00.0–01:04.0
-**Video Generation Prompt:** [Extreme Close-Up] The vegetable noodle broth is now a thick, rich, bubbling red-orange sauce. A wooden spoon gently pushes and folds the softened, curly yellow noodles, coating them entirely in the thick glossy masala, with bright green peas trapped in the noodle curls. Premium painterly 2D anime style, intense appetizing food texture, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Extreme Close-Up] The vegetable noodle broth is now a thick, rich, bubbling red-orange sauce. A wooden spoon rapidly pushes and folds the softened, curly yellow noodles, coating them entirely in the thick glossy masala, with bright green peas trapped in the noodle curls. Premium painterly 2D anime style, intense appetizing food texture, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the thick, wet, rhythmic bubbling and slurping sound of the reduced saucy noodles being stirred. Background: continuous heavy rain.
 
 ### Sub-shot 2 — 01:04.0–01:07.0
-**Video Generation Prompt:** [Close-Up] The super beautiful Indian woman in the maroon saree, her face glowing softly in the firelight, gently smiles as she removes the hot iron kadai from the clay chulha using a thick cloth. Premium painterly 2D anime style, warm maternal expression, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Close-Up] The super beautiful Indian woman in the maroon saree, her face glowing softly in the firelight, warmly smiles as she removes the hot iron kadai from the clay chulha using a thick cloth. Premium painterly 2D anime style, warm maternal expression, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the heavy scrape of iron lifting off the clay stove. Background: continuous heavy rain.
 
 ### Sub-shot 3 — 01:07.0–01:10.0
@@ -228,7 +228,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 8 — 01:10-01:20
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Plating and moving toward the receiver.
@@ -238,25 +238,25 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 **Sound Design:** Foreground: the wet, slippery, satisfying sound of saucy noodles being twisted on a metal fork. Background: continuous heavy rain.
 
 ### Sub-shot 2 — 01:13.5–01:16.5
-**Video Generation Prompt:** [Medium Shot] The beautiful mother in the maroon saree carefully carries the steaming brass bowl through the dark mud hallway, the rising steam trailing behind her in the cool damp air. Premium painterly 2D anime style, elegant motion, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Medium Shot] The beautiful mother in the maroon saree swiftly carries the steaming brass bowl through the dark mud hallway, the rising steam trailing behind her in the cool damp air. Premium painterly 2D anime style, elegant motion, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: soft barefoot footsteps on the mud floor and faint bangle clinking. Background: continuous heavy rain.
 
 ### Sub-shot 3 — 01:16.5–01:20.0
 **Video Generation Prompt:** [Close-Up] The young student, still wearing the faded blue shirt, rests their tired head on their folded arms over the ink-stained notebook, looking exhausted under the kerosene lantern light. Premium painterly 2D anime style, expressive tired posture, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
-**Sound Design:** Foreground: a quiet, heavy, exhausted sigh. Background: continuous heavy rain.
+**Sound Design:** Foreground: a heavy, exhausted sigh. Background: continuous heavy rain.
 
 **Retention Reason (whole block):** Builds intense emotional anticipation as the care object (the hot food) travels toward the exhausted receiver.
 
 
 ### ## Block 9 — 01:20-01:30
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Serving and emotional release.
 
 ### Sub-shot 1 — 01:20.0–01:24.0
-**Video Generation Prompt:** [Medium Close-Up] The mother's bangled hand gently places the steaming brass bowl of thick masala noodles directly onto the wooden desk, right next to the ink-stained notebook and the glowing kerosene lantern. Premium painterly 2D anime style, beautiful still-life composition, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Medium Close-Up] The mother's bangled hand firmly places the steaming brass bowl of thick masala noodles directly onto the wooden desk, right next to the ink-stained notebook and the glowing kerosene lantern. Premium painterly 2D anime style, beautiful still-life composition, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the solid, comforting clink of heavy brass settling onto a wooden desk. Background: continuous heavy rain.
 
 ### Sub-shot 2 — 01:24.0–01:27.0
@@ -264,7 +264,7 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 **Sound Design:** Foreground: a soft, wordless, relieved gasp of joy. Background: continuous heavy rain.
 
 ### Sub-shot 3 — 01:27.0–01:30.0
-**Video Generation Prompt:** [Medium Shot] The mother stands warmly beside the desk in her maroon saree, resting one gentle hand on the student's shoulder, smiling down affectionately as the lantern light illuminates them both in the dark room. Premium painterly 2D anime style, touching maternal care, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Medium Shot] The mother stands warmly beside the desk in her maroon saree, resting one warm hand on the student's shoulder, smiling down affectionately as the lantern light illuminates them both in the dark room. Premium painterly 2D anime style, touching maternal care, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: the soft rustle of fabric as she places her hand on the shoulder. Background: continuous heavy rain.
 
 **Retention Reason (whole block):** The emotional climax of the story. The unspoken love is fully understood and felt.
@@ -272,13 +272,13 @@ Every video prompt below is fully standalone. Each explicitly includes camera fr
 
 ### ## Block 10 — 01:30-01:40
 ### Block Consistency Lock
-**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Gentle posture, moving with quiet grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
+**Character Lock - Mother:** Super beautiful Indian woman, warm brown skin, late 30s, hair tied in a loose low bun. Wearing a traditional muted maroon cotton saree with a simple gold border, glass bangles, no footwear (barefoot). Active posture, moving with crisp grace. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Character Lock - Young Student:** Extremely charming and beautiful Indian youth, warm brown skin, messy dark hair from running hands through it while studying, wearing a simple oversized faded blue cotton shirt. Premium painterly 2D anime beauty, glowing warm painted skin, no CGI/Pixar.
 **Environment Lock:** Beautiful positive lush-green Indian village home interior at night. Clean mud walls, a wooden window slightly ajar revealing heavy blue midnight rain outside. A glowing kerosene lantern (lalteen) on a wooden desk. A smoldering clay chulha in the indoor kitchen area. Brass and steel utensils, a woven charpai bed. Rain is audible and visible in the background throughout.
 **Emotional Hook Function:** Warm close, eating payoff, and seamless loop.
 
 ### Sub-shot 1 — 01:30.0–01:34.0
-**Video Generation Prompt:** [Extreme Close-Up] The young student's hand eagerly lifts the brass fork, bringing a large, steaming, glossy bite of the thick masala noodles toward their mouth, blowing gently on the steam. Premium painterly 2D anime style, appetizing food focus, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
+**Video Generation Prompt:** [Extreme Close-Up] The young student's hand eagerly lifts the brass fork, bringing a large, steaming, glossy bite of the thick masala noodles toward their mouth, blowing actively on the steam. Premium painterly 2D anime style, appetizing food focus, no CGI, no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 **Sound Design:** Foreground: a gentle, satisfying blowing sound to cool the hot food. Background: continuous heavy rain.
 
 ### Sub-shot 2 — 01:34.0–01:37.0
