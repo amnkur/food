@@ -11,6 +11,8 @@ The output should still belong to the same channel promise:
 
 **Indian village food stories that feel like home.**
 
+This is an emotional nostalgic Indian village cooking ASMR channel, not a recipe tutorial channel; every story must make viewers feel care, memory, longing, warmth, sacrifice, and food comfort through silent visuals and tactile sound.
+
 The major difference is pacing. A 5-minute film cannot behave like a Short stretched longer. It needs chapter rhythm, atmosphere, a fuller food journey, deeper silent emotion, slow-living ASMR, and recurring visual callbacks that reward viewers for staying.
 
 ---
@@ -37,14 +39,16 @@ These rules apply to Workflow M, Workflow N, Workflow O, and any future workflow
      - female: `super beautiful Indian woman/girl/elder woman`
      - male: `extremely handsome Indian man/boy/elder man`
      - child: `extremely charming and beautiful Indian child/boy/girl`
-   - Adult male characters must use the handsome Indian anime male face lock unless the user gives a different reference.
+   - Adult male characters must use the handsome Indian hand-drawn face lock unless the user gives a different reference: warm brown skin, thick natural black hair shaped by the region and labor, lively almond-shaped eyes, expressive brows, simple readable nose and mouth, soft 2D facial planes, beard and moustache when appropriate, region-appropriate workwear, and dignified posture. Beauty must come from Indian identity, face, cloth, gesture, warmth, and consistency, not sculpted model anatomy.
 
 4. **Premium painterly 2D anime only.**
    - Every visible-character prompt must include beautiful hand-drawn Indian facial design, elegant South Asian features, luminous warm painted skin, visible ink-and-paint linework, watercolor shading, detailed textile folds, and layered painted backgrounds.
-   - Every visible-character prompt must reject photorealism, live action, Pixar, Disney 3D, DreamWorks, glossy CGI skin, ray-traced lighting, plastic toy faces, oversized glass eyes, rounded 3D cheeks, and generic non-Indian faces.
+   - Every visible-character prompt must reject photorealism, live action, Pixar, Disney 3D, DreamWorks, glossy CGI skin, ray-traced lighting, plastic toy faces, oversized glass eyes, rounded 3D cheeks, sculpted cheekbones, sharp jawline emphasis, fashion-model anatomy, cheap flat anime, and generic non-Indian faces.
 
 5. **The village must be beautiful, lush, alive, and positive by default.**
    - Default palette: vibrant lush greens, warm gold light, saturated regional textiles, clean traditional homes, active birds/animals/leaves/water/background life.
+   - Every exterior, village, home, backyard, field, path, market, water edge, or courtyard must feel regionally researched, green where plausible, high-contrast, inhabited, and full of life through local plants, trees, crops, flowers, domestic animals, birds, insects, soil life, water, smoke, tools, textiles, and human traces.
+   - Do not invent generic tropical greenery. Select living-world details that plausibly belong to the specific Indian region, season, altitude, weather, household economy, and food story.
    - Rain, fog, dusk, or night must never become dull, muddy, grey, empty, gloomy, or depressing unless the story has a brief hardship beat that is later repaired.
 
 6. **Silent story legibility is non-negotiable.**
@@ -57,6 +61,9 @@ These rules apply to Workflow M, Workflow N, Workflow O, and any future workflow
    - The dish cannot run parallel to the story.
    - The dish must answer the wound through sourcing, prep, cooking, packing, serving, eating, sharing, or gifting.
    - The final receiver acceptance must be embodied: eating, serving, opening the tiffin, accepting the plate, feeding another, or physically using the care object.
+   - The whole film is a cooking ASMR story, not a recipe tutorial and not passive food beauty. Every major cooking event must read as a longform silent mini-story: `pre-state -> tactile action -> visible transformation -> story/emotional consequence`.
+   - For each major wash, peel, cut, grind, mix, knead, pour, fry, simmer, steam, bake, temper, garnish, serve, or bite event, show the starting state, exact hand/tool/vessel/heat contact, sound-compatible tactile motion, visible transformation, and why the change matters to the care need, memory, promise, sacrifice, or payoff.
+   - Backyard and Vegetable-Farm Harvest Beauty: When fresh vegetables, greens, herbs, edible flowers, fruits, or garden produce are important, prefer a visible backyard, kitchen-garden, courtyard patch, field-edge, or lush vegetable-farm harvest beat if the selected region, season, household economy, and recipe can plausibly support it. Preserve continuity from plant/source to washing, cutting, grinding, cooking, garnish, or serving; if harvest is not plausible, show a correct stored-source or market-source beat.
 
 8. **Every video prompt must be standalone.**
    - Each prompt must restate the location, region, weather/time, visible character identity and clothing, pose/body mechanics, object placement, food state, action sequence, visual result, style lock, anti-style negatives, and anti-speech clause.
@@ -67,6 +74,7 @@ These rules apply to Workflow M, Workflow N, Workflow O, and any future workflow
    - Food transformation and retention spikes may use 2-4 second cuts.
    - Atmospheric shots may linger 6-8 seconds only when they carry motion, ASMR texture, story setup, or emotional contrast.
    - Every 30-second chapter must contain a mini-story with a visible beginning, change, and handoff.
+   - Slow-living is allowed; slowness is not. Do not repeat stirring, chopping, pouring, smiling, walking, waiting, or scenery unless the repeated action has a new visible state, obstacle, sensory payoff, memory callback, weather shift, or emotional consequence.
 
 10. **Mandatory watchability check before final output.**
     - Will this make viewers stay for the making of it?
@@ -223,6 +231,15 @@ Create one full blueprint using this structure:
 ## Food Journey Map
 [Ingredient source -> wash -> prep -> cooking -> final serving/eating. Include mini-chains for major produce.]
 
+## Fresh Produce Harvest and Source Continuity
+[For important fresh produce, plan a regionally plausible lush backyard/kitchen-garden/field/farm harvest beat or correct stored/market source beat, then preserve continuity into washing, cutting, grinding, cooking, garnish, or serving.]
+
+## Cooking ASMR Story Map
+[For every major cooking event, map pre-state -> tactile action -> visible transformation -> story/emotional consequence.]
+
+## Living Village ASMR Intercut Opportunities
+[5-7 inserts with story/rhythm/continuity/ecology/emotional job; include regionally plausible greenery, animals, birds, insects, water, smoke, tools, textiles, and village motion.]
+
 ## 8-Chapter Story Structure
 | Chapter | Timecode | Blocks | Story Job | Food Job | Emotional Job | Retention Job |
 |---|---|---:|---|---|---|---|
@@ -276,7 +293,7 @@ Create one full blueprint using this structure:
 - Full description
 - 12 backend tags in stacked order
 - Backend tag character count under 500
-- 8-15 hashtags
+- 5-8 strong hashtags
 
 ## Swipe-Away and Drop-Off Risk Map
 [Risks at 0-5s, 20s, 45s, 1:20, 2:20, 3:20, 4:20, final 10s and fixes.]
@@ -365,40 +382,43 @@ The file must include:
 7. **Village World Lock**
 8. **Memory Object Identity Lock**
 9. **Food Journey Map**
-10. **Planned ASMR Spike Map**
-11. **Feed Thumbnail / Opening Frame Plan**
-12. **Social Metadata**
-13. **Non-Negotiable Prompt Descriptiveness Lock**
-14. **Copyable 10-Second Blocks**: exactly 30 blocks
-15. **Optional Editor Intercut Block - Environmental/Nature Hooks**
-16. **Loop Continuity Note**
-17. **Director Story Sense & Audience Likeability Audit**
-18. **Longform Watchability Audit**
+10. **Fresh Produce Harvest and Source Continuity**
+11. **Cooking ASMR Story Map**
+12. **Living Village ASMR Intercut Plan**
+13. **Planned ASMR Spike Map**
+14. **Feed Thumbnail / Opening Frame Plan**
+15. **Social Metadata**
+16. **Non-Negotiable Prompt Descriptiveness Lock**
+17. **Copyable 10-Second Blocks**: exactly 30 blocks
+18. **Optional Editor Intercut Block - Environmental/Nature Hooks**
+19. **Loop Continuity Note**
+20. **Director Story Sense & Audience Likeability Audit**
+21. **Longform Watchability Audit**
 
 ## STEP 4 - Social Metadata System
 
 The final generated longform YouTube title should use:
 
 ```md
-Ghibli-style [specific Indian regional dish] + [weather/season ambience] + 5-Min Cozy Village ASMR
+[emotional mystery/nostalgia hook] + [specific dish, ingredient, or food promise] | [Indian/Ghibli/Village/Cooking ASMR identity]
 ```
 
 Title rules:
-- Start with `Ghibli-style`.
-- Name one specific Indian regional dish.
-- Include a weather/season ambience phrase.
-- Include `5-Min Cozy Village ASMR`.
-- Do not use recipe/tutorial/restaurant-review framing.
+- Use vidIQ-informed emotional hook first: mystery, nostalgia, promise, memory, sacrifice, backyard, old recipe, family object, deadline, or reveal.
+- Include one specific Indian regional dish, ingredient, or food promise naturally for search.
+- Use one compact identity phrase such as `Indian Cooking ASMR`, `Ghibli Village ASMR`, `5-Min Cozy Village ASMR`, `Cozy Indian ASMR`, `Ghibli-inspired Cooking`, or `Village Cooking ASMR`.
+- Include weather/season ambience only when it is visually important.
+- Do not use recipe/tutorial/restaurant-review framing or generic tutorial titles like `Kadhi Chawal Recipe | Ghibli ASMR`.
 
 Description structure:
 
 ```md
 [FIRST-FOLD SEO + STORY SIGNAL]
-PRIMARY KEYWORD + " | " + ghibli style cooking + ghibli style indian food + exact dish + 5-Min Cozy Village ASMR + region/weather.
+Emotional hook + exact dish/ingredient + Indian village cooking ASMR/channel identity + longform story signal within the first 160-180 characters.
 
 [STORY + PROCESS PARAGRAPH]
-3-5 sentences explaining the relationship, care need, memory object, food journey, weather, and final embodied acceptance.
-Include: "This is not a recipe tutorial; it is a [region/era] Indian village food story told through [sensory/emotional details]."
+3-5 sentences explaining the relationship, care need, memory object, lush harvest/source beat, tactile cooking transformation, village world, weather/season if relevant, and final embodied acceptance.
+Include exactly: "Textless nostalgic Indian village cooking ASMR, not a recipe tutorial."
 
 [QUICK FORMAT LINE]
 Dish: [exact dish] | Type: textless Ghibli-style Indian village food story | Mood: [weather/season] [region] village life, cozy cooking, [relationship/theme] ASMR
@@ -407,27 +427,27 @@ Dish: [exact dish] | Type: textless Ghibli-style Indian village food story | Moo
 A warm memory-based subscribe line tied to home, family, rain, care, or village life.
 
 [VISIBLE SEO KEYWORD BANK]
-Comma-separated keyword phrases, beginning with exact primary keyword, ghibli style cooking, ghibli style indian food, exact dish, dish ASMR variant, story/theme phrase, relationship phrase, indian village cooking asmr, cozy cooking, 5-Min Cozy Village ASMR, weather/mood phrase, region phrase, Indian village food, village life cooking, final serving/meal phrase, premium painterly 2D anime, hand painted animation, cinematic food animation, traditional Indian kitchen.
+Comma-separated keyword phrases, beginning with exact primary keyword, exact dish, dish ASMR variant, Indian village cooking, cooking ASMR, cozy village ASMR, Ghibli-inspired cooking, nostalgic food story, family cooking, backyard harvest/source when true, relationship phrase, weather/mood phrase when true, region phrase, Indian village food, village life cooking, final serving/meal phrase, premium painterly 2D anime, hand painted animation, cinematic food animation, traditional Indian kitchen.
 
 [HASHTAG BANK]
-8-15 relevant hashtags. Always include #ghiblistyle #indianfood #villagecooking, then dish, region, weather, ASMR, food story, cozy cooking, anime cooking.
+5-8 strong hashtags, not 15 weak tags. Default core hashtag bank: #shorts #indianfood #cookingasmr #villagecooking #ghiblistyle #nostalgia #asmr. Add 1-3 dish, region, ingredient, weather, or occasion hashtags only when accurate.
 ```
 
 Backend tag stacking order:
 1. exact title phrase
 2. dish name
 3. dish variant
-4. `ghibli style cooking`
-5. `ghibli style indian food`
-6. `indian village cooking asmr`
-7. `cozy cooking video`
+4. exact dish ASMR variant
+5. `indian village cooking asmr`
+6. `cozy village ASMR`
+7. `Ghibli-inspired cooking`
 8. weather/mood tag
 9. regional cooking tag
 10. relationship/story tag
-11. Indian food ASMR
-12. village food
+11. backyard harvest/source tag when true
+12. nostalgic Indian food story
 
-Backend tags must stay under 500 characters.
+Backend tags must stay under 500 characters and prioritize exact dish, regional food, Indian village cooking, cooking ASMR, cozy village ASMR, Ghibli-inspired animation, nostalgic food story, family cooking, backyard harvest/source when true, and the specific occasion/ingredient. Avoid tutorial/review misrouting unless the video is intentionally educational.
 
 ## STEP 5 - Copyable 10-Second Block Template
 
@@ -442,7 +462,7 @@ Block Consistency Lock:
 - Environment Lock: [Beautiful region-specific Indian village/home/kitchen/field/market/temple/water source, house material, roof style, plants, animals/birds, weather/light, tools, background movement, positive lush atmosphere.]
 - Memory Object Lock: [Only when visible or relevant.]
 - Food State Lock: [Current ingredient/dish state and continuity from previous block.]
-- Per-Prompt Style Lock: Premium painterly hand-drawn 2D anime with beautiful Indian facial design, elegant South Asian features, luminous warm painted skin, visible ink-and-paint linework, watercolor shading, detailed textile folds, layered painted backgrounds; no photorealism, no live action, no Pixar, no Disney 3D, no DreamWorks, no glossy CGI, no ray-traced lighting, no plastic toy faces, no oversized glass eyes, no rounded 3D cheeks, no generic non-Indian faces.
+- Per-Prompt Style Lock: Premium painterly hand-drawn 2D anime with beautiful Indian facial design, elegant South Asian features, soft 2D facial planes, luminous warm painted skin, visible ink-and-paint linework, watercolor shading, detailed textile folds, layered painted backgrounds; no photorealism, no live action, no Pixar, no Disney 3D, no DreamWorks, no glossy CGI, no ray-traced lighting, no plastic toy faces, no oversized glass eyes, no rounded 3D cheeks, no sculpted cheekbones, no sharp jawline emphasis, no fashion-model anatomy, no generic non-Indian faces.
 
 Chapter Function:
 [One sentence explaining what this block does in the 5-minute arc.]
@@ -467,6 +487,8 @@ Rules for block writing:
 - Most blocks should contain 1-3 prompts.
 - Do not exceed 4 prompts unless the block is a peak food transformation block.
 - Every food-prep block must show real pre -> action -> post transformation.
+- Every major cooking prompt must include a Cooking ASMR Mini-Story: pre-state -> tactile action -> visible transformation -> story/emotional consequence.
+- When important fresh produce appears, show a regionally plausible lush harvest/source beat and preserve continuity into washing, prep, cooking, garnish, or serving.
 - Every devotional, serving, eating, kneeling, carrying, or hand-focused shot must specify natural anatomy and pose safety.
 - Hand-focused shots must specify how many human hands are visible and prevent duplicate/extra hands.
 - Memory objects must never sit on a flame, stove, hot pan, chulha, or active heat source.
@@ -479,8 +501,8 @@ After the 30 main blocks, include 5-7 optional inserts:
 ## Optional Editor Intercut Block - Environmental/Nature Hooks
 
 ### Insert [Number] - Suggested placement: [between Block X and Block Y]
-Continuity reason: [Why this exact insert belongs in this film.]
-Video Generation Prompt: [1.5-4.0s standalone prompt with exact region, season, weather/time, visible motion, matching environment, foreground ASMR detail, background ambience, premium painterly 2D anime style lock, and anti-style negatives], no dialogue, no speech, characters do not talk, mouths stay closed or move only with non-verbal expression, no subtitles, no voiceover.
+Continuity reason: [Why this exact insert belongs in this film; it must do a rhythm, continuity, pressure, ecology, contrast, or emotional job, not act as empty scenery.]
+Video Generation Prompt: [1.5-4.0s standalone prompt with exact region, season, weather/time, researched greenery or village-life detail, animals/birds/insects/soil/water/smoke/tools/textiles when plausible, visible motion, matching environment, foreground ASMR detail, background ambience, premium painterly 2D anime style lock, and anti-style negatives], no dialogue, no speech, characters do not talk, mouths stay closed or move only with non-verbal expression, no subtitles, no voiceover.
 Sound Design:
 Foreground: [specific texture].
 Background: [same film ambience continuing underneath].
@@ -515,8 +537,13 @@ Before finalizing Workflow O, include this checklist and make every item pass:
 - [ ] Every prompt ends with the no-speech/no-subtitle/no-voiceover clause.
 - [ ] Food process continuity includes sourcing, washing, prep, cooking, plating/packing, and eating/serving.
 - [ ] Major produce items get individual pre -> action -> post mini-chains.
+- [ ] Important fresh produce gets a plausible lush harvest/source beat and preserves continuity into washing, prep, cooking, garnish, or serving.
+- [ ] Every major cooking event functions as emotional Cooking ASMR Mini-Story rather than recipe tutorial footage.
+- [ ] Every exterior, village, home, backyard, field, path, market, water edge, or courtyard feels regionally researched, beautiful, green where plausible, high-contrast, inhabited, and full of life.
+- [ ] Living-world inserts do a rhythm, continuity, pressure, ecology, contrast, or emotional job rather than acting as empty scenery.
 - [ ] ASMR spike map includes opening, prep, midpoint, peak cooking, and final serving.
 - [ ] Metadata targets longform cozy village food story viewers, not recipe tutorial viewers.
+- [ ] Metadata uses vidIQ-informed emotional hook first, natural dish/ingredient search phrasing, and 5-8 strong hashtags.
 - [ ] Backend tags are under 500 characters.
 - [ ] Final loop image echoes the opening memory object, weather image, or home frame.
 ```
