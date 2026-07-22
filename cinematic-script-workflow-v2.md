@@ -251,6 +251,27 @@ Just send me a dish name and I'll execute Step 1 of the V11 Pipeline, rolling fr
 ---
 ---
 
+# WORKFLOW A: Topic & Story Ideation (Web-Researched)
+*Invoke with: "Workflow A", "Topic Ideation", or "Story Ideas".*
+
+Use this workflow to ideate and research highly engaging, nostalgic, and emotional topics for Workflows J, K, and L, backed by live web research.
+
+## Step 1: Broad Topic Generation (15-20 Topics)
+- **Action:** The AI MUST execute a `search_web` query for nostalgic Indian cultural moments, 90s memories, village life traditions, or seasonal emotional triggers (like monsoon memories, winter comforts).
+- **Output:** Present a curated list of **15 to 20 topics/themes** (e.g., "Power cut during 90s monsoon", "Grandmother's secret spice box", "First day of winter school mornings").
+- **Wait for User:** Ask the user to select one topic and specify which workflow they want to proceed with (Workflow J, K, or L), or if they prefer to provide their own custom title/topic.
+
+## Step 2: Story Idea Generation (2-3 Concepts)
+- **Action:** Based on the user's selected topic (or their custom-provided title), the AI MUST execute another targeted `search_web` query to find specific bizarre facts, cultural oddities, or deep emotional folklore related to that exact topic.
+- **Output:** Present **2 to 3 distinct, highly detailed story ideas/angles**.
+    - **MANDATORY WATCH-TILL-END FACTOR:** Every single story idea MUST contain a massive "Curiosity Gap" or unresolved mystery introduced in the first 10 seconds that is ONLY resolved in the final payoff. Viewers must have a compelling reason to stick around until the end (e.g., a strange ingredient being prepped without knowing what it's for, a hidden message in a lunchbox, a mysterious person they are cooking for). If the story doesn't make the user ask "what happens next?" or "what are they making?", it is a failed story.
+    - If the user specifically chose **Workflow L** (or any other workflow), tailor these story ideas to fit the "Feels Like Home Init" structure (focusing on the character's core wound, the memory object, and the emotional repair).
+    - If the user provided their own custom title, build the story ideas specifically around that title, ensuring it still maintains the Ghibli-style, textless emotional depth and the Mandatory AI Safety constraints.
+- **Wait for User:** Ask the user to approve one of the story ideas to proceed with their chosen workflow (J, K, or L).
+
+---
+---
+
 
 # WORKFLOW J: Feels Like Home Script
 *Invoke with: "Workflow J", "Feels Like Home Script", "family food story script", "home-feeling village script", or "emotional family cooking script".*
