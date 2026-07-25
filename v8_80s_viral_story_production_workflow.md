@@ -72,7 +72,8 @@ Food must be deeply appetizing, glowing with warmth, and highly textured (steam,
 
 ### Absolute Visual Continuity & AI Object Permanence
 AI video generators often hallucinate changes between clips and **have zero object permanence**. If you don't explicitly describe something, it ceases to exist in the generated video. To guarantee zero deviation across the 10-second groups, you must enforce **strict continuity locks**:
-- **Character Lock:** Every single 10s prompt block MUST restate the exact clothing (e.g., "yellow cotton saree with green border"), age, and facial features. 
+- **Named Character Roster & @Name Tagging:** Every character MUST be assigned a culturally authentic name (e.g., `@Bipin`, `@Kavya`). Every single 10s prompt block MUST begin the character lock with `@Name` and describe their exact clothing (e.g., "yellow cotton saree with green border"), age, and facial features. All shot descriptions across all prompt blocks MUST explicitly tag characters as `@Name` (e.g., `@Bipin holds the leaf shield`, `@Kavya grinds yellow mustard`).
+- **Standalone AI Character Sheet Prompts:** Every bundle MUST include dedicated standalone 16:9 character design prompts for Midjourney / DALL-E / Flux for each named character (showing full body views, multiple poses, Ghibli watercolor aesthetic, and neutral background).
 - **Environment Lock:** Every single 10s prompt block MUST restate the exact weather, time of day, and specific environment details (e.g., "heavy monsoon rain outside, warm golden firelight from the mud chulha inside").
 - **Never use shortcuts:** Do not write "same as before" or "continue previous scene". The AI needs the full context in every block to maintain perfect consistency.
 - **The Object Permanence Rule (Container Reveals):** AI takes prompts literally. If a character opens a container (e.g., cracking open a bamboo log, unrolling a leaf, opening a tiffin), you MUST explicitly describe the hidden object (food) the *exact millisecond* the container is opened. If you just write "it cracks open," the AI will generate a hollow, empty container. Always write: "it cracks open, instantly revealing [exact description of the food inside]."
@@ -174,15 +175,17 @@ Every negative prompt must include: `dull, desaturated, grey, muddy, washed out,
 Save the generated episode bundle under `output/`.
 Filename pattern: `YYYY-MM-DD_dish_weather_v8_70s.md`
 
-1. **Episode Setup**
-2. **Research Notes Used** (Web-wide pattern research)
-3. **Story + Loop Summary**
-4. **YouTube Shorts Metadata Pack** (4 titles, description, tags)
-5. **Instagram Reels Metadata Pack** (3 titles, captions, hashtags)
-6. **Thumbnail / Best Still Image Prompt** (The perfect cover image)
-7. **First-Frame Hook Variants** (Must be pure vibe/atmosphere focused)
-8. **Copy-Ready 10-Second Prompt Blocks** (7 Blocks)
-9. **Negative Prompt**
+1. **Character Roster & Definitions** (Named characters e.g. `@Bipin`, `@Kavya`)
+2. **Character Design Prompts (Standalone AI Character Sheets)** (16:9 Midjourney / DALL-E / Flux character design sheets)
+3. **Episode Setup**
+4. **Research Notes Used** (Web-wide pattern research)
+5. **Story + Loop Summary** (using `@Name` tags)
+6. **YouTube Shorts Metadata Pack** (4 titles, description, tags, using `@Name` tags)
+7. **Instagram Reels Metadata Pack** (3 titles, captions, hashtags, using `@Name` tags)
+8. **Thumbnail / Best Still Image Prompt** (The perfect cover image using `@Name` tags)
+9. **First-Frame Hook Variants** (Must be pure vibe/atmosphere focused)
+10. **Copy-Ready 10-Second Prompt Blocks** (7 Blocks with `@Name` tags in `[CHARACTER CONTINUITY LOCK]` and Shot 1-4 descriptions)
+11. **Negative Prompt**
 
 ---
 
@@ -223,13 +226,13 @@ Create a 10-second vertical 9:16 video.
 
 [STYLE LOCK]: cozy hand-painted 2D illustrated Indian village anime look, cinematic storybook composition, bright, positive and cheerful atmosphere, vibrant hyper-saturated colors, high contrast lighting, luminous, expansive beautiful village landscape, lush green forests, distant mountains, multiple cozy traditional houses, beautiful ancient architecture, no live action.
 
-[CHARACTER CONTINUITY LOCK]: [Exact description of characters]
+[CHARACTER CONTINUITY LOCK]: @Name1 (Exact description of character 1: clothing, age, facial features) and @Name2 (Exact description of character 2: clothing, age, facial features).
 
 [ENVIRONMENT CONTINUITY LOCK]: [Exact description of environment. Do not just describe a single hut; describe the beautiful, expansive village, lush greens, and breathtaking landscape around them].
 
 [PREVIOUSLY VISIBLE]: [Brief summary of the last shot to maintain flow]
 
-> *Shot 1 (start-end, duration X.Xs) [Scale]:* **Retention Job:** [Why viewer stays]. **Visual Prompt:** [Exact action and lighting]. **ASMR Foley:** [Sound]. **Continuity Link:** [Next action].
+> *Shot 1 (start-end, duration X.Xs) [Scale]:* **Retention Job:** [Why viewer stays]. **Visual Prompt:** [Exact action involving @Name1 or @Name2 and lighting]. **ASMR Foley:** [Sound]. **Continuity Link:** [Next action].
 > *Shot 2 (start-end, duration X.Xs)...*
 > *Shot 3 (start-end, duration X.Xs)...*
 > *Shot 4 (start-end, duration X.Xs)...*

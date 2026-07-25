@@ -64,11 +64,12 @@ Abo lifts a piece with her fingers; the paneer is pillow-soft and deeply infused
 ## 5. Character Sheet Image Prompt
 
 ```text
-High-quality painterly 2D Indian anime style, character sheet, hand-drawn anime aesthetic, Ghibli-inspired art direction. 
-Show two recurring village characters:
-1. Abo (Grandmother): Elder Indian tribal woman, 60s, gentle weathered face, warm olive skin tone, dark hair gathered in a low silver-streaked bun, wearing a traditional dark indigo woven cotton mekhela chador with subtle red border trim, silver hoop earrings, expressive kind eyes showing age and wisdom.
-2. Yug (Grandson): Young Indian tribal youth, early 18s, lean athletic build, sun-kissed skin, neat short dark hair, wearing a forest green handloom cotton tunic (kurta) and dark trousers, expressive attentive eyes, nimble calloused hands.
-Include front view, three-quarter view, profile, and hands close-up showing tactile work posture. Linework clean and dark, gouache lighting highlights, rich earthy colors. No 3D render, no plastic skin, no gloss.
+**Masterpiece, premium 2D hand-drawn anime aesthetic, Studio Ghibli inspired art direction, detailed character design reference sheet.**
+**Style & Technique:** Painterly gouache and watercolor textures, visible clean dark ink linework, no 3D rendering, zero gloss, matte finish, organic brush strokes, deeply evocative and nostalgic mood.
+**Layout Requirements:** Display front view, three-quarter profile, side profile, and a dedicated close-up of the hands in a tactile working posture (holding a wooden spoon or arranging leaves). 
+**Character 1 - Abo (The Elder Grandmother):** 60-year-old traditional Northeast Indian tribal woman. Features: Gentle, deeply weathered and expressive face showing decades of ancestral wisdom, warm olive skin tone, deep-set kind eyes, dark hair gathered neatly in a low, silver-streaked bun. Attire: Wearing a traditional dark indigo woven cotton 'mekhela chador' featuring a subtle, intricate red border trim. Accessories: Simple tarnished silver hoop earrings. Posture: Graceful, slightly stooped but resilient.
+**Character 2 - Yug (The Young Student):** 18-year-old Northeast Indian tribal youth. Features: Lean, agile, athletic build formed by physical village labor, sun-kissed warm skin, neat short dark hair, attentive and profoundly focused eyes, nimble, calloused hands accustomed to hard work. Attire: Wearing a slightly oversized, breathable forest-green handloom cotton tunic (kurta) with the sleeves rolled up, and dark earthy trousers. Posture: Alert, protective, and respectful.
+**Color Palette:** Rich earthy tones, deep indigos, forest greens, muted terracotta, illuminated by soft golden ambient light.
 ```
 
 ---
@@ -76,7 +77,12 @@ Include front view, three-quarter view, profile, and hands close-up showing tact
 ## 6. Environment Reference Image Prompt
 
 ```text
-High-quality painterly 2D Indian anime background, Ghibli-inspired monsoon scenery. View from an rustic wooden village veranda kitchen overlooking dramatic lush green misty mountains and rain-drenched valley foliage. Dark teak wood pillars framing the foreground hearth with glowing orange embers and smooth dark river stones. Deep moody blue-grey storm clouds, thick rainfall streams dropping from tiled eaves, vibrant emerald green banana leaves dripping with water drops. Rich Gouache background texture, atmospheric depth, cozy warm hearth glow contrasting cool outdoor monsoon rain.
+**Masterpiece, premium 2D hand-drawn anime background art, Studio Ghibli inspired monsoon scenery, extreme attention to architectural and environmental detail.**
+**Setting & Composition:** An interior-to-exterior view from a rustic, open-plan wooden village veranda kitchen in the Eastern Himalayas, looking out over a dramatic, sprawling valley of lush, emerald-green misty mountains. 
+**Foreground Details (The Hearth):** Massive, aged dark teak wood pillars frame the shot. A traditional clay-plastered hearth sits prominently, filled with warm glowing orange embers and smooth, dark basalt river stones radiating intense heat. A heavy stone mortar (Sil-Batta) rests nearby.
+**Midground Details (The Veranda Edge):** Thick, continuous streams of monsoon rain drop heavily from overlapping terracotta roof tiles, splashing onto the wet wooden porch. Vibrant, massive emerald-green banana trees and broad taro leaves border the porch, heavily weighed down by shimmering water droplets.
+**Background Details (The Landscape):** Deep, moody blue-grey storm clouds roll through the valley, shrouding the distant terraced bamboo groves and mountain peaks in thick white mist. 
+**Lighting & Atmosphere:** Cinematic atmospheric depth. A striking color contrast between the intimate, cozy amber glow of the indoor hearth fire and the cool, damp, moody indigo-blue of the outdoor monsoon rain. Gouache painted textures, soft diffused light, deeply immersive and nostalgic.
 ```
 
 ---
@@ -272,50 +278,50 @@ High-quality painterly 2D Indian anime background, Ghibli-inspired monsoon scene
 ## 14. Production Blocks and Sub-Shots
 
 ### **BLOCK 1: Passive Hook & ASMR Sensory Break (0:00–0:05)**
-* **Shot 01a (Wide):** Ghibli-style mountain valley under moody rain. Rain beats down on lush green banana foliage. (Duration: 2.0s)
-* **Shot 01b (Extreme Close-Up):** Camera locks on a single heavy raindrop hanging from a banana leaf tip. **AUDIO CUTS TO ABSOLUTE SILENCE.** Raindrop falls in extreme slow motion. (Duration: 1.5s)
-* **Shot 01c (Close-Up - Sizzle Hook):** Raindrop hits wet stone puddle. *CHHHAAASS!* Instant massive burst of white steam as red-hot river stone touches damp leaf parcels. (Duration: 1.5s)
+* **Shot 01a (Wide - Mountain Rain):** Masterpiece, 2D Ghibli style. A sweeping cinematic wide shot of a lush emerald mountain valley entirely shrouded in a torrential, moody indigo monsoon downpour. Heavy rain cascades over terraced hills and falls heavily onto massive, vibrant green banana trees in the foreground, creating a rich atmospheric depth. (Duration: 2.0s)
+* **Shot 01b (Extreme Close-Up - The Drop):** Camera pushes in tight on the glossy tip of a deep green banana leaf. **AUDIO CUTS TO ABSOLUTE SILENCE.** A single, perfectly spherical, heavy raindrop gathers at the leaf's edge, reflecting the moody grey sky, before falling in extreme slow motion. (Duration: 1.5s)
+* **Shot 01c (Close-Up - Sizzle Hook):** The raindrop lands in a small, dark puddle resting on smooth, heated river stones. A massive, dramatic burst of thick white steam billows upward as the intense heat meets the cold rain, instantly filling the frame with atmospheric mist. (Duration: 1.5s)
 
 ---
 
 ### **BLOCK 2: World-Building & The Aching Hands (0:05–0:20)**
-* **Shot 02a (Medium):** Abo sitting near cold clay hearth inside wooden veranda, gently massaging her damp, aching wrist with a quiet sigh. (Duration: 3.5s)
-* **Shot 02b (Medium):** Yug watching Abo attentively. He reaches for a woven rattan basket and steps out onto the wet porch steps. (Duration: 3.0s)
-* **Shot 02c (Wide):** Yug at the misty riverbank shingle, wading into shallow water to pick up smooth dark river stones. (Duration: 4.5s)
-* **Shot 02d (Medium Close-Up):** Yug carrying wet river stones back to the veranda, setting them near the hearth. (Duration: 4.0s)
+* **Shot 02a (Medium - Abo's Pain):** Masterpiece, 2D Ghibli style. Inside a dimly lit, rustic wooden veranda kitchen. Grandmother Abo sits near a cold clay hearth. Soft, cool blue light filters in from the rain outside. She gently massages her damp, weathered wrists with a quiet sigh, her face reflecting subtle discomfort from the intense monsoon humidity. (Duration: 3.5s)
+* **Shot 02b (Medium - Yug's Decision):** The youth, Yug, stands in the warm, diffused shadows of the kitchen, watching Abo attentively. His expression is focused and caring. He reaches for a beautifully textured woven rattan basket resting against a dark teak pillar, preparing to step out onto the rain-drenched wooden porch steps. (Duration: 3.0s)
+* **Shot 02c (Wide - River Foraging):** Yug stands at the misty, rocky riverbank shingle under a relentless downpour. He wades carefully into the shallow, rushing water to select smooth, dark basalt river stones. The vast, breathtaking backdrop features dramatic, mist-shrouded lush green hills rolling into the distance. (Duration: 4.5s)
+* **Shot 02d (Medium Close-Up - Returning with Stones):** Yug, his green cotton tunic soaked from the rain, carries the heavy woven basket filled with gleaming, wet river stones back onto the dry wooden veranda, carefully setting them down near the unlit clay hearth. (Duration: 4.0s)
 
 ---
 
 ### **BLOCK 3: Mise en Place & Mustard Paste Grinding (0:20–0:45)**
-* **Shot 03a (Close-Up):** Yug placing yellow mustard, black mustard, and swollen poppy seeds onto the dark stone *Sil-Batta*. (Duration: 4.0s)
-* **Shot 03b (Macro):** Heavy stone pestle crushing seeds with rhythmic grinding sound; yellow paste spreading across dark granite. (Duration: 5.0s)
-* **Shot 03c (Close-Up):** Adding fresh green chillies and turmeric; crushing into golden emulsion. (Duration: 4.0s)
-* **Shot 03d (Close-Up):** Drizzling unheated mustard oil over paste and stirring until glossy. (Duration: 4.0s)
-* **Shot 03e (Medium Close-Up):** Yug slathering thick golden paste over rectangular slabs of fresh white paneer. (Duration: 8.0s)
+* **Shot 03a (Close-Up - Spice Setup):** A top-down macro shot of the dark, textured stone mortar (*Sil-Batta*). Yug's nimble hands place vibrant yellow mustard seeds, dark black mustard seeds, and swollen, cream-colored poppy seeds onto the wet granite surface. (Duration: 4.0s)
+* **Shot 03b (Macro - The Grind):** Extreme close-up of a heavy stone pestle smoothly pressing the seeds with a rhythmic, satisfying grinding motion. The dry seeds gradually transform and spread across the dark granite as a thick, textured, golden-yellow paste. (Duration: 5.0s)
+* **Shot 03c (Close-Up - Adding Heat):** Yug's hands add fresh, bright green chillies and vibrant orange turmeric powder into the paste, blending them together until they form a brilliant, unified golden emulsion. (Duration: 4.0s)
+* **Shot 03d (Close-Up - Oil Emulsion):** An appetizing close-up of golden, unheated mustard oil drizzling gracefully from a small brass spoon over the spicy paste, Yug stirring it in until the mixture develops a thick, glossy, shimmering sheen. (Duration: 4.0s)
+* **Shot 03e (Medium Close-Up - Marinating Paneer):** Yug slathering the thick, intensely colored golden paste over large, thick rectangular slabs of fresh white paneer. In the soft-focus bokeh background, the open wooden veranda reveals breathtaking, deep green mountain slopes obscured by rain. (Duration: 8.0s)
 
 ---
 
 ### **BLOCK 4: Leaf Softening & Stone-Bed Cooking (0:45–1:10)**
-* **Shot 04a (Medium Close-Up):** Yug holding banana leaf square over glowing embers; leaf turns shiny green and soft. (Duration: 4.0s)
-* **Shot 04b (Close-Up):** Placing marinated paneer onto softened leaf with sliced green chili; folding leaf edges neatly into packet. (Duration: 5.0s)
-* **Shot 04c (Close-Up):** Fastening parcel securely with natural banana fiber string. (Duration: 4.0s)
-* **Shot 04d (Medium):** Using bamboo tongs to transfer glowing red-hot river stones from embers into earthenware trough. (Duration: 5.0s)
-* **Shot 04e (Medium Close-Up):** Placing leaf parcels directly onto glowing river stones, covering with top stones and clay lid as steam rises. (Duration: 7.0s)
+* **Shot 04a (Medium Close-Up - Wilting Leaves):** Yug holds a stiff, matte-green banana leaf square a few inches above a bed of glowing orange embers. The intense heat instantly transforms the leaf's surface, turning it shiny, flexible, and a deep, vibrant emerald green. (Duration: 4.0s)
+* **Shot 04b (Close-Up - The Wrapping):** Macro shot of the golden, marinated paneer resting in the center of the softened leaf. Yug places a thinly sliced green chili on top, then neatly and precisely folds the leaf edges inward, creating a perfect rectangular packet. (Duration: 5.0s)
+* **Shot 04c (Close-Up - Fastening):** Close-up of nimble fingers pulling a thin strand of natural, fibrous banana string tight, fastening the green leaf parcel securely with a firm, elegant knot. (Duration: 4.0s)
+* **Shot 04d (Medium - Arranging Stones):** The hearth fire glows with deep amber warmth. Yug uses traditional wooden bamboo tongs to carefully transfer glowing, red-hot river stones from the fire into a shallow, rustic earthenware trough, forming a bed of radiant heat. (Duration: 5.0s)
+* **Shot 04e (Medium Close-Up - Stone Roasting):** Yug places the green leaf parcels directly onto the glowing river stones, then gently covers them with additional warm stones and a heavy clay lid. Plumes of white steam immediately begin to rise. The dark teal window frame directly behind the hearth perfectly borders the rainy, emerald-green mountain peaks outside. (Duration: 7.0s)
 
 ---
 
 ### **BLOCK 5: Care Payoff & Serving (1:10–1:30)**
-* **Shot 05a (Close-Up):** Lifting clay lid and top stones; banana leaf parcel is dark bronze, glistening with oil condensation. (Duration: 5.0s)
-* **Shot 05b (Macro):** Hands unfastening banana fiber string and unfolding leaf; steaming paneer with golden mustard crust revealed. (Duration: 6.0s)
-* **Shot 05c (Medium):** Yug gently placing hot leaf parcel on fresh banana leaf plate before Abo. (Duration: 4.0s)
-* **Shot 05d (Close-Up):** Abo breaking soft paneer with fingers; steam rising in warm golden hearth light. (Duration: 5.0s)
+* **Shot 05a (Close-Up - Opening the Oven):** Yug lifts the heavy clay lid and removes the top stones. The once-bright green banana leaf parcels are now transformed into a dark, rich olive-bronze color, glistening beautifully with droplets of infused oil condensation. (Duration: 5.0s)
+* **Shot 05b (Macro - The Reveal):** Extreme close-up of hands gently unfastening the banana fiber string and peeling back the roasted leaf. A massive plume of thick, fragrant steam bursts upward, revealing the incredibly soft paneer enveloped in a rich, bubbling, golden mustard crust. (Duration: 6.0s)
+* **Shot 05c (Medium - Serving Abo):** Yug gently places the steaming, hot leaf parcel onto a fresh, bright green banana leaf plate set before Abo. Behind them, through the veranda pillars, the rolling lush green hills stretch out beautifully, shrouded in monsoon mist. (Duration: 4.0s)
+* **Shot 05d (Close-Up - The First Bite):** Abo's weathered fingers gently break apart the soft paneer, revealing its pillowy white interior surrounded by the deeply colored mustard spice. Steam rises constantly, illuminated by the warm, golden light of the nearby hearth. (Duration: 5.0s)
 
 ---
 
 ### **BLOCK 6: Embodied Resolution & Visual Loop (1:30–1:40)**
-* **Shot 06a (Medium Close-Up):** Abo taking a bite; eyes closing in deep comfort as warmth restores her body. She smiles proudly at Yug. (Duration: 4.0s)
-* **Shot 06b (Close-Up):** Abo gently resting her hand on Yug's, handing him her heirloom brass spice spoon. (Duration: 3.5s)
-* **Shot 06c (Wide Loop):** Camera glides back out teal wooden window frame, framing rainy green mountains while steam wafts from the stone hearth, looping seamlessly to Shot 01a. (Duration: 2.5s)
+* **Shot 06a (Medium Close-Up - Warmth Restored):** Abo takes a slow, careful bite. Her eyes close in profound comfort as the intense, warming spices chase away the damp chill. A deeply proud, gentle smile spreads across her weathered face as she looks toward Yug. (Duration: 4.0s)
+* **Shot 06b (Close-Up - Passing the Torch):** Abo's aged, olive-skinned hand gently reaches across the frame, coming to rest warmly on top of Yug's nimble hand. With a soft motion, she places her prized, heirloom brass spice spoon into his palm. (Duration: 3.5s)
+* **Shot 06c (Wide Loop - Mountain Serenity):** The camera slowly glides backward out through the rain-streaked, teal wooden window frame. The frame perfectly captures the breathtaking, rainy green mountains in the distance, while wisps of steam from the stone hearth linger in the foreground, looping seamlessly back to the opening raindrop. (Duration: 2.5s)
 
 ---
 
@@ -353,9 +359,9 @@ High-quality painterly 2D Indian anime background, Ghibli-inspired monsoon scene
 
 ## 16. Editor Intercuts
 
-* **Intercut Strategy 1 (Pre-Grinding Pause):** Insert `Sub-Shot N01` (Mountain Mist) right after Shot 02c to establish the vast, drenching mountain setting before Yug returns to the hearth.
+* **Intercut Strategy 1 (Pre-Grinding Pause):** Insert `Sub-Shot N01` (Mountain Mist) right after Shot 02c to establish the vast, breathtaking scale of the lush green hills before Yug returns to the hearth.
 * **Intercut Strategy 2 (Cooking ASMR Pause):** Insert `Sub-Shot N02` (Taro Leaf Water) and `Sub-Shot N04` (Songbird) between Shot 04d and Shot 04e while the river stones heat, accentuating the sensory contrast between cold outdoor rain and hot hearth fire.
-* **Intercut Strategy 3 (Simmering Transition):** Insert `Sub-Shot N05` (Cattle Bell) during the 16-minute stone roasting stage in Block 4 to convey peaceful passage of time.
+* **Intercut Strategy 3 (Simmering & Scenery Transition):** Insert `Sub-Shot N05` (Cattle Bell) and `Sub-Shot N06` (Rain Window & Misty Peak) during the 16-minute stone roasting stage in Block 4 to convey peaceful passage of time and reinforce the beautiful environmental mountain scale.
 
 ---
 
@@ -379,12 +385,18 @@ High-quality painterly 2D Indian anime background, Ghibli-inspired monsoon scene
 
 ### **Option A (Hero Payoff - Recommended):**
 ```text
-High-quality 2D Ghibli anime style YouTube thumbnail, 9:16 aspect ratio. Close-up hands unfolding a darkened, steaming banana leaf parcel, revealing rich golden mustard-crusted paneer inside. Background shows cozy warm village hearth embers and river stones with a rain-drenched teal window looking out to green misty mountains. Bold appetizing lighting, deep vibrant greens and ambers.
+**Masterpiece, 2D hand-drawn anime style, Studio Ghibli inspired YouTube thumbnail, vertical 9:16 aspect ratio, appetizing food photography illustration.**
+**Subject:** Extreme close-up of weathered, gentle hands carefully unfolding a darkened, roasted green banana leaf parcel. Inside, thick, pillow-soft slabs of paneer are revealed, enveloped in a rich, bubbling, golden-yellow mustard crust. Plumes of thick white steam rise elegantly from the hot food.
+**Background:** Soft-focus (bokeh) background showing a cozy village kitchen. Warm glowing embers and smooth river stones sit in a clay hearth. Behind the hearth, a rain-streaked, dark teal wooden window frame perfectly borders a view of majestic, lush green misty mountain peaks.
+**Lighting & Colors:** Bold, appetizing culinary lighting. The golden-yellow of the mustard paste and the bright amber glow of the fire contrast beautifully with the deep emerald greens of the banana leaves and the cool moody blues of the rainy mountain landscape.
 ```
 
 ### **Option B (Action Hook):**
 ```text
-High-quality 2D Ghibli anime style YouTube thumbnail, 9:16 aspect ratio. Hands using bamboo tongs to lay a green banana leaf parcel onto glowing red-hot river stones inside a village kitchen. Plumes of white steam billowing up. Rain pouring outside through a wooden window frame framing lush green hills. High visual contrast and dramatic lighting.
+**Masterpiece, 2D hand-drawn anime style, Studio Ghibli inspired YouTube thumbnail, vertical 9:16 aspect ratio, cinematic action hook.**
+**Subject:** A pair of youthful, nimble hands using traditional bamboo tongs to expertly place a neatly fastened, bright green banana leaf parcel directly onto a bed of glowing, red-hot river stones. A massive burst of dramatic white steam billows upward as the wet leaf meets the intense heat.
+**Background:** A cinematic, wide-angle soft-focus background of an open wooden veranda. Torrential rain pours outside, framing breathtaking, vast, mist-covered lush green hills that stretch into the distance. 
+**Lighting & Composition:** High visual contrast. The intense, radiant orange and red hues of the hot river stones illuminate the scene from below, casting dynamic shadows. The cool, refreshing mountain rain provides a deep, moody green and blue backdrop. Highly detailed, rich gouache texture.
 ```
 
 ---

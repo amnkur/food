@@ -515,12 +515,25 @@ Check out our channel playlist for more cozy Ghibli-style cooking loops and trad
 - exact dish/ingredient
 - ASMR/channel identity
 - story signal
+
+### High-CTR Viral Thumbnail Image Prompts (MANDATORY REQUIREMENT)
+Every completed script production bundle MUST include copyable, standalone Thumbnail Image Generation Prompts in both **9:16 (Vertical Shorts Feed)** and **16:9 (Horizontal Video)** aspect ratios. 
+
+Thumbnail prompts must be hyper-engaging, colorful, lush-green, and high-contrast:
+- **Composition:** High visual intrigue, appetite appeal peak (e.g. steam rising from charred leaf, cheese pull, oil sizzle over glowing embers), and emotional character connection.
+- **5-Color High Contrast Palette:** Moody environment background color, lush emerald natural foliage, glowing amber heat/light, rich dish color pop, and character costume contrast.
+- **Identity Locks:** Must repeat full `@` tag anchors, age-appropriate beauty locks, full hair/beard locks, and environment locks in premium painterly 2D Ghibli anime watercolor style.
+- **No Text Overlay:** Keep thumbnail image prompts free of embedded text so AI image generators create clean art keyframes.
+
+### Hashtag Rules
+- Use 5–8 strong hashtags, not 15 weak ones.
+- **Default core hashtag bank:** `#shorts #indianfood #cookingasmr #villagecooking #ghiblistyle #nostalgia #asmr`
+
 ### Upload Audit Checklist
 Before finalizing metadata, include this checklist and make every item pass:
 
 ```md
 - [ ] Primary keyword appears exactly in the first 180 characters of the description.
-- [ ] Ghibli identity appears in the description first 180 characters and top 6 backend tags.
 - [ ] Dish name appears in the description first 180 characters and top 5 backend tags.
 - [ ] Mood/format cluster appears in the description first 180 characters and top 6 backend tags.
 - [ ] Description uses the Semantic Sandwich + Keyword Bank structure: emotional hook, story/process paragraph, quick format line, CTA, visible SEO keyword bank, hashtag bank.
