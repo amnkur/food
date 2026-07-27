@@ -138,7 +138,10 @@ D. **High-Performance Food Selection:** When proposing topics or selecting a dis
    - **Action/act B:** The tactile physical movement (e.g., camera pushes into an Extreme Close-Up of the knife hitting the onion).
    - **result/post C:** The consequence (e.g., the chopped pieces falling, sizzling oil, or an environmental reaction).
    - **Anti-List Constraint:** Focus on ONE continuous sequence per shot. No lists. NEVER compress multiple unrelated steps into one subshot.
-7d. **The "Pure Vibe" Atmospheric Hook Directive (0-3s):** The very first sub-shot of Block 1 / Opening Hook (0:00-0:03) MUST prioritize an uncluttered, breathtaking atmospheric shot (e.g., heavy monsoon rain dripping off hyper-saturated green leaves, moonlit path, glowing fog) to establish rich atmospheric beauty, foliage contrast, and visual mood *before* cramming in complex human action or food items. Letting the environment breathe in Frame 1 dramatically prevents prompt clutter and maximizes Swipe-Through Rate (STW).
+7d. **The "Pure Vibe" Atmospheric Hook Directive (0-3s) [V8 STW MASTERY MANDATE]:** The first 3 seconds of the entire script MUST be a **breathtaking, simple, uncluttered pure atmospheric shot** to maximize STW (Swipe-Through Rate). NEVER force food, knives, complex tools, sap, or multi-object prep into Frame 1—over-prompting Frame 1 creates cluttered, messy AI video frames.
+   - **0:00 – 0:03 (Pure Atmospheric Vibe):** Uncluttered wide/medium environmental shot of breathtaking natural weather or landscape (e.g., a dark monsoon storm sweeping over a swollen turquoise river valley, glowing golden lantern light piercing heavy teal river mist, or torrential monsoon rain pounding against lush jungle tree canopy). Let the atmosphere breathe.
+   - **0:03 – 0:06 (Human Element / Emotional Wound):** Introduce the character or emotional struggle (e.g., character sitting soaking wet under a canvas shelter, gazing at the swollen river).
+   - **0:06 – 0:10 (Active Prep Begins):** First tactile food/labor action begins.
 7b. **Hyper-Fast Cooking Sequencing:** To prevent the video from feeling slow, prep and cooking blocks MUST be incredibly fast-paced. A 10-second prep/cooking block must contain 4-6 sub-shots (approx. 1.5s to 2s per shot). Do not use 3-shot cooking blocks. Use 3-4 sub-shots only for intentional emotional or environmental breathers. Every cut must add new story information, tactile texture, emotion, or living village detail.
 7c. **Middle-Retention Acceleration Rule (30s-50s):** If analytics show viewers stayed initially but retention steadily declines, treat the middle as too slow even if the ASMR is beautiful. The 30s-50s zone must tighten visual edits while preserving relaxing sound texture: use 5-7 micro-shots across each 10-second middle block when food/prep/labor is active, keep most shots near 1.2-1.8 seconds, and avoid lingering reaction shots unless a visible object/action changes meaning. Every middle cut must introduce one new item: ingredient transformation, hand mechanics, resistance/choice evidence, cooking state change, environmental motion, or a callback to the opening clue. If Blocks 4-6 can be summarized as "slow ASMR cooking continues," they fail and must be rebuilt with faster visual progression.
 8. **Rapid Micro-Process Pacing (The 1-2s Tactile Journey):** Transitions and journeys are NOT summaries. Never just say "they go to the camp" or "they pack a bag". The *process is the story*. Any transition must be broken down into 3-4 rapid, 1-2 second tactile micro-shots. Example for packing: (1.5s folding clothes) -> (1.5s clinking steel utensils in basket) -> (1.5s child packing a teddy bear). Example for travel: (1.5s pouring fuel) -> (1.5s tires splashing puddle) -> (1.5s driving through forest canopy). Keep shots incredibly short but highly detailed.
@@ -474,33 +477,172 @@ These examples demonstrate specificity only. Never copy their incidents, objects
 Bad title shapes (Pure recipe or generic):
 ```md
 Ghibli-style Kerala Fish Curry + Monsoon Rain + Cozy Village ASMR #shorts #ghiblistyle
-Traditional Fish Curry Recipe | Kerala Village ASMR Cooking
-How To Make Bamboo Paneer Biryani | Ghibli Village
+
+**Shot XB (0:03.5-0:07.0)**
+[Same format as above]
+
+**Shot XC (0:07.0-0:10.0)**
+[Same format as above]
 ```
 
-## STEP 3 - Mandatory SEO Metadata System
-Every Workflow J output must include a complete YouTube metadata pack: final title, description, backend tags, hashtags, primary keyword, and upload audit.
+---
 
-### Title Formula & Rules
-**Formula:** `[emotional mystery/nostalgia hook] + [specific dish, ingredient, or food promise] | [Indian/Ghibli/Village/Cooking ASMR identity]`
+## STEP 4 — Novelty Check (before finalizing)
+Quick self-audit — regenerate any block that fails:
+- [ ] Does the hook use a *different* object/action than the last 2 scripts generated in this chat?
+- [ ] Is the setting archetype different from the last script?
+- [ ] Does the loop-cut visually/acoustically rhyme with *this* script's own hook (not a copy of a previous script's loop)?
+- [ ] Does the color palette reflect the real ingredients of THIS dish (not reused defaults)?
+- [ ] Is the narrative frame (Step 1A) distinct from the last 1–2 generations?
+
+---
+
+## STEP 5 — Output
+Deliver only the final markdown table + a one-line "Loop Continuity Note" at the bottom explaining what visually/acoustically ties the last 3 seconds to the first 3 seconds. No conversational preamble. Just initiate Step 1 of the V11 Pipeline (The Pitch) and wait for user selection.
+
+---
+
+### Usage
+Just send me a dish name and I'll execute Step 1 of the V11 Pipeline, rolling fresh story DNA each time so no two scripts feel templated.
+
+---
+---
+
+# WORKFLOW A: Topic & Story Ideation (Web-Researched)
+*Invoke with: "Workflow A", "Topic Ideation", or "Story Ideas".*
+
+Use this workflow to ideate and research highly engaging, nostalgic, and emotional topics for Workflows J, K, and L, backed by live web research.
+
+## Step 1: Broad Topic Generation (15-20 Topics)
+- **Action:** The AI MUST execute a `search_web` query for nostalgic Indian cultural moments, 90s memories, village life traditions, or seasonal emotional triggers (like monsoon memories, winter comforts).
+- **Output:** Present a curated list of **15 to 20 topics/themes** (e.g., "Power cut during 90s monsoon", "Grandmother's secret spice box", "First day of winter school mornings").
+- **Wait for User:** Ask the user to select one topic and specify which workflow they want to proceed with (Workflow J, K, or L), or if they prefer to provide their own custom title/topic.
+
+## Step 2: Story Idea Generation (2-3 Concepts)
+- **Action:** Based on the user's selected topic (or their custom-provided title), the AI MUST execute another targeted `search_web` query to find specific bizarre facts, cultural oddities, or deep emotional folklore related to that exact topic.
+- **Output:** Present **2 to 3 distinct, highly detailed story ideas/angles**.
+    - **MANDATORY WATCH-TILL-END FACTOR:** Every single story idea MUST contain a massive "Curiosity Gap" or unresolved mystery introduced in the first 10 seconds that is ONLY resolved in the final payoff. Viewers must have a compelling reason to stick around until the end (e.g., a strange ingredient being prepped without knowing what it's for, a hidden message in a lunchbox, a mysterious person they are cooking for). If the story doesn't make the user ask "what happens next?" or "what are they making?", it is a failed story.
+    - If the user specifically chose **Workflow L** (or any other workflow), tailor these story ideas to fit the "Feels Like Home Init" structure (focusing on the character's core wound, the memory object, and the emotional repair).
+    - If the user provided their own custom title, build the story ideas specifically around that title, ensuring it still maintains the Ghibli-style, textless emotional depth and the Mandatory AI Safety constraints.
+- **Wait for User:** Ask the user to approve one of the story ideas to proceed with their chosen workflow (J, K, or L).
+
+---
+---
+
+
+# WORKFLOW J: Feels Like Home Script
+*Invoke with: "Workflow J", "Feels Like Home Script", "family food story script", "home-feeling village script", or "emotional family cooking script".*
+
+Use this workflow when the user wants the final copyable script/prompt output, but wants it optimized for **home, family, village love, nostalgia, care, and subscriber conversion** rather than only dish + ASMR + Ghibli styling. This is the script-level copy of Workflow G, rebuilt so the emotional identity is not optional.
+
+## Core Channel Promise
+Every Workflow J output must feel like:
+
+**Indian village food stories that feel like home.**
+
+The food is important, but the food is not the whole promise. The real promise is family care expressed through food. Examples such as a mother waiting, a father returning, a wife preparing something before rain, a grandmother preserving memory, a child being comforted, or a family eating together after work are illustrative only, not default plots. Do not reuse a listed example when a more specific story can be constructed from the user's dish, region, object, ritual, labor, or family history.
+
+## STEP 0 - Trigger
+Use Workflow J when the user asks for:
+- "Workflow J"
+- "Feels Like Home Script"
+- "make this dish emotional"
+- "write a family food story script"
+- "turn this dish into a Feels Like HOME style short"
+- "make a 90s Indian village family cooking short"
+- "write the final script from Workflow K"
+
+If the user gives only a dish name, privately run STEP 1B's memory-first construction and novelty audit before creating the final script. Do not default directly to rain, illness, tiredness, a simple homecoming, a festival meal, or a generic parent comforting a child.
+
+## STEP 1 - Emotional Story Lock
+Before writing any scenes, determine the input path:
+
+### Path A - Approved Workflow K/L Input
+Copy the approved Story-DNA fields verbatim: emotional engine; central relationship and caregiver/receiver roles; specific past event; physical evidence; present trigger; wound/need; resistance/choice; exact food-repair action; embodied acceptance; memory-object identity/transformation; ending tone/loop image; and one-sentence silent audience test.
+
+Workflow J may expand camera direction, body mechanics, food process, environment, sound, and retention detail, but it must not replace or weaken an approved field. If a production constraint creates a genuine conflict, preserve the emotional meaning and explicitly resolve the conflict before scripting rather than silently rerolling the story.
+
+### Path B - Dish-Only or Incomplete Input
+Construct and lock these fields privately:
+
+1. **Emotional Story Engine:** Choose a context-specific engine such as hidden sacrifice, repaired shame, restored ritual, fulfilled promise, role reversal, last ordinary day, inheritance through action, restrained reconciliation, or discovery of the truth behind an old family habit.
+2. **Relationship and Roles:** Choose exactly one central relationship with a clear caregiver and receiver. Relationship examples are illustrative only and must not become a repeated default.
+3. **Specific Past Event:** Define one concrete incident, promise, sacrifice, embarrassment, departure, ritual, or family habit.
+4. **Physical Evidence:** Give the past a visible fixed mark, object state, placement, or repeated behavior.
+5. **Present-Day Trigger:** Make an event happening now reactivate the past. Weather alone is atmosphere, not a trigger.
+6. **Unspoken Wound/Care Need:** Define what must be repaired, accepted, forgiven, continued, or released so it is understandable without words.
+7. **Emotional Resistance or Difficult Choice:** Give the receiver a tender reason not to accept the care immediately. Do not create a villain merely to manufacture conflict.
+8. **Exact Food Repair:** Make sourcing, preparation, packing, serving, eating, sharing, or teaching the hero dish answer the exact wound. If removing the dish leaves the emotional story unchanged, rebuild it.
+9. **Embodied Acceptance:** Define the visible action—eating, serving, sharing, opening, using, returning, teaching, or repeating a gesture—that proves acceptance where the wound matters.
+10. **Memory Object Identity and Transformation:** Lock shape, material, color, marks, placement, and meaning, then return the same object with visibly changed state, placement, ownership, or emotional meaning.
+11. **Weather/Time System:** Choose a context-specific weather/time progression. Do not default to monsoon, and do not force weather to perform the work of a story event.
+12. **Ending Tone and Loop Image:** Choose a warm, bittersweet, restrained, hopeful, quietly joyful, or gently unresolved tone and return to the exact opening clue with changed meaning.
+13. **One-Sentence Silent Audience Test:** State the precise story a viewer should understand from visuals alone.
+14. **1990s Rural India and Brand Lock:** Use regionally accurate era-safe objects and make the metadata clearly signal an Indian village family food story rather than a tutorial.
+
+### STEP 1B - Direct-Generation Novelty Audit
+For Path B, compare the proposed premise with recent concepts available in the conversation or project context. Reject and rebuild it if it substantially repeats the same relationship + wound + engine + acceptance pattern, even when the dish, region, weather, or prop differs.
+
+Do not use more than one of these common devices as the entire premise: returning soaked from rain, leaving the village, tired after labor, illness, exam day, first rasoi, festival happiness, waiting for father, or missing an old habit. These are non-binding examples, not a story menu. A valid direct story still requires a specific past event, physical evidence, present trigger, resistance/choice, exact food repair, embodied acceptance, and object transformation.
+
+### STEP 1C - Mandatory Research Inheritance and Direct-Research Gate
+Workflow J must not write copyable blocks until the exact recipe and cultural details are verified.
+
+For approved Workflow K input:
+- Require a complete `Recipe Accuracy Dossier` with `Research Status: Verified live research`.
+- Copy the selected recipe variant, sources, ingredient order, pre-preparation, cooking sequence, cookware/tools/heat, timing/doneness cues, serving practice, conflict resolution, cultural facts, and do-not-invent guardrails.
+- If the dossier is missing, incomplete, internally inconsistent, or labeled non-researched fallback, perform the full Workflow K research requirement before scripting.
+
+For selected Workflow L input without a K blueprint, dish-only input, or incomplete input:
+- Perform live research equivalent to Workflow K STEP 1.
+- Use at least two credible culinary sources for the hero dish.
+- Select one coherent regional/community/seasonal variant and resolve disagreements before planning shots.
+- Verify every visible culinary action and state change, including soaking, fermenting, resting, marinating, washing, peeling, cutting, grinding, tempering, heat, doneness, finishing, and serving when applicable.
+- Verify any ritual, occupation, family custom, village tool, market behavior, or memory object that materially affects the story.
+
+Research-honesty fallback:
+- If live research is unavailable, stop before script generation and state `Live research unavailable - Workflow J cannot verify the final recipe process`.
+- Continue only after explicit user approval of a `Non-Researched Fallback`.
+- A fallback must list unresolved assumptions, must not invent citations, and must never be described as researched or authentic.
+
+Before writing Block 1, include:
+- `Research Inheritance Check:` inherited verified K dossier / direct J research / user-approved non-researched fallback
+- `Recipe Variant Selected:`
+- `Culinary Sources:` direct links, titles, authors/institutions, and access dates
+- `Verified Process Sequence:`
+- `Cultural Facts Used:`
+- `Fictional Story Elements:`
+- `Source Conflicts and Resolution:`
+- `What Research Changed:`
+- `Do-Not-Invent Guardrails:`
+
+## STEP 2 - Title Formula & Rules (PROVEN HIGH-RETENTION FORMULA)
+Analytics prove that generic or textless titles fail (e.g. `Cozy Village Morning | Tiny Pani Puri` = 14K views), while titles combining **POV / Emotional Hook + Specific Dish + Sensory/Weather Keyword** blow up (e.g. `🌧️ Monsoon Train Journey | Crispy Aloo Samosa ASMR` = 4.49M views; `POV: You cook a secret meal for your mom 🤫✨` = 267K views / 89.5% retention in 3 days).
+
+**Mandatory Winning Title Formula:**
+`POV: [Emotional Hook / Secret / Sacrifice / Memory] 🤫✨ | [Specific Dish + Sensory Keyword] + [Weather / Ghibli Village ASMR] 🌧️🍛`
 
 **Title rules:**
-- Start with a curiosity gap, emotional mystery, or broad human situation before the dish when targeting Shorts feed discovery.
-- Include exact dish, ingredient, or food promise naturally.
-- Do not make it sound like recipe tutorial SEO.
-- Use one compact identity phrase, such as: `Indian Cooking ASMR`, `Ghibli Village ASMR`, `Cozy Indian ASMR`, `Ghibli-inspired Cooking`, or `Village Cooking ASMR`.
-- Do not reveal the entire story in the title. Preserve one unanswered question that the first 3 seconds and ending will resolve.
-- Generate both subscriber-facing emotional titles and broad-feed curiosity titles; the final recommendation must choose based on the intended audience route.
-- Avoid generic tutorial titles like: `Kadhi Chawal Recipe | Ghibli ASMR`.
-- Mention rain only if rain is actually present.
-- **MANDATORY EMOJIS:** You MUST include 2-3 highly aesthetic, context-relevant emojis (e.g., 🥺, ❤️, 🌧️, ✨, 🥘) organically within the title to maximize feed engagement. Do not leave the title text-only.
-- **Example style being encouraged:** `The Lunch He Promised Before Sunset 🥺❤️ | Kadhi Chawal Village ASMR 🌧️✨`
+- **POV & Emotional Framing First:** Lead with `POV:` or an emotional human hook (`POV: You cook a secret meal for...`, `POV: You wake up at 4am to make father's favorite...`, `POV: It's 1998 and your grandmother...`, `POV: You surprise your partner on a rainy evening...`).
+- **Include All 4 Core Elements:** (1) POV / Emotional Context + (2) Specific Dish Name + (3) Sensory Word (*crispy, smoky, hot, secret, ancestral*) + (4) Weather / Setting (*monsoon, thunderstorm, misty morning, village porch*).
+- **MANDATORY EMOJIS:** Include 2–3 aesthetic emojis organically (🤫, ✨, 🌧️, 🍛, ❤️, 👵, 🍃, 🥘).
+- Do not make titles generic, pure recipe, or cold tutorial titles (e.g. `Paneer Recipe | Ghibli ASMR` is BANNED).
+- **Example Winning Title Patterns:**
+  * `POV: You cook a secret meal for your mom 🤫✨ | Ghibli style village ASMR #shorts`
+  * `POV: You wake up at 4am to make your father's favorite breakfast before he leaves 🌧️❤️ | Ghibli ASMR`
+  * `POV: You surprise your partner with an ancestral stone recipe on a rainy evening 🌧️🍃 | Paneer Ngatok ASMR`
+  * `🌧️ Monsoon Train Journey | Crispy Aloo Samosa ASMR 🍛`
 
-### Curiosity Title A/B System
-Every Workflow J final metadata pack must include 6 title candidates split into three lanes:
-- **Broad Shorts Feed Curiosity (2):** Short, human-first hooks that make casual viewers ask what happened, without naming every plot detail. Example patterns: `He had almost nothing left, but did this for her...`, `She opened the box and stopped smiling...`, `The village surprise no one expected...`
-- **Subscriber Emotional Story (2):** Warmer titles for existing viewers who already like emotional family food stories. These may name the relationship, memory object, or promise more directly.
-- **Search/Identity Hybrid (2):** Titles that keep the dish and channel identity clear for routing while still using a curiosity hook.
+### Curiosity & POV Title A/B System
+Every final metadata pack MUST include 6 title candidates across these exact 3 proven high-retention lanes:
+1. **POV & Emotional Hook (2 Titles):** `POV:` led titles leveraging secret, sacrifice, reunion, or nostalgic family bond.
+2. **Weather + Sensory Dish Context (2 Titles):** Atmosphere + sensory dish texture + weather downpour/mist.
+3. **Search & Identity Hybrid (2 Titles):** Combining high-search dish name with emotional curiosity and `#shorts #ghiblistyle`.
+
+Choose one **Recommended Upload Title** (defaulting to the POV or Weather+Sensory Dish formula) and explain its retention trigger.
+
+## STEP 3 - Mandatory SEO Metadata System
+Every Workflow J output must include a complete YouTube metadata pack.
 
 ### Description Rules & Mandatory Template Format
 **MANDATORY EMOJIS:** The entire description must be enriched with aesthetic, story-relevant emojis placed at key sentences and CTAs (e.g., 🌧️, ☔, 🥺, ❤️, 🥘, ✨, 👇, 💬). Never output a text-only description.

@@ -321,12 +321,19 @@ Saturated watercolor colors: moody monsoon indigo blue, deep lush emerald green,
 
 ## SEO & Social Media Metadata
 
-### Title Variants (High-CTR Shorts Titles)
-1. Tribal River-Stone Cooking in Heavy Monsoon Rain 🍃🌧️ Paneer Ngatok ASMR
-2. Ghibli Rain & Hot River Stones: The Healing Banana Leaf Parcel 🌿🔥
-3. Cooking Paneer on Red-Hot River Stones in Monsoon Mist 🌧️ ASMR Food Film
-4. Ancestral Tribal Stone Cooking in a Rain-Drenched Mountain Village 🍃✨
-5. The Monsoon Banana Leaf Secret: Mustard Paneer on Hot Stones 🌿🔥
+### Title Variants (Proven High-Retention Formulas)
+
+#### Lane 1: POV & High-Emotion Angle (89.5% Retention Winner Formula)
+1. `POV: You cook an ancestral secret meal for your shivering partner on a rainy evening 🤫🌧️ | Paneer Ngatok ASMR #shorts` *(RECOMMENDED UPLOAD TITLE — Highest Retention Trigger)*
+2. `POV: You wake up early to make your partner's lost family recipe on hot river stones 🍃❤️ | Ghibli Village ASMR`
+
+#### Lane 2: Weather + Sensory Dish Context Formula (4.49M Views Winner Formula)
+3. `🌧️ Monsoon Stream Journey | Smoked Mustard Paneer on Hot River Stones ASMR 🌿🔥`
+4. `🌧️ Heavy Monsoon Rain | Hot Banana Leaf Paneer Parcel ASMR 🍃✨`
+
+#### Lane 3: Search & Identity Hybrid
+5. `Ancestral Tribal Stone Cooking in a Rain-Drenched Mountain Village 🍃✨ | Paneer Ngatok #shorts`
+6. `The Monsoon Banana Leaf Secret: Mustard Paneer on Hot River Stones 🌿🔥 | Ghibli ASMR`
 
 ### Optimized YouTube Shorts Description (Formatted per Attached Template)
 
