@@ -29,13 +29,18 @@ Before any Workflow A-L concept, blueprint, final script, or future workflow out
 5. **Gate 5 - Food Crave Quality:** Before 30s, show at least one strong appetite transformation: sizzle, puff, crackle, steam burst, pour, tear, stretch, grind, fry, ladle lift, glossy coating, or bite reveal. Soft/bland dishes need a stronger companion texture or must be rejected for a more visual dish.
 6. **Gate 6 - Dips Prevention Scan:** Scan the first 30 seconds and reject any beat that repeats the same information, pauses on passive looking, shows scenery without story/food consequence, hides the food, compresses a food process, or fails to change object/ingredient/emotional state.
 7. **Gate 7 - Prompt Execution Proof:** Every Video Generation Prompt in the first 30 seconds must be standalone, start with framing and movement, name the visible food state, show exact hand/body mechanics, include foreground/midground/background color separation, and end with the no-speech clause.
-8. **Gate 8 - Metric-to-Rewrite Loop:** Every output must include the failure diagnosis table below so post-publish analytics automatically rewrite the next script:
+8. **Gate 8 - Village Detail Function Gate:** Any tractor, birds, cattle, hand pump, field, cart, lantern, smoke, rain, pond, tool, animal, crop, or village-life insert must perform at least one job: food source, food process, story stakes, ASMR texture, or motion layer while food/story stays dominant. Before 30s, no village-only shot is allowed. If the detail is only beautiful scenery, remove it.
+9. **Gate 9 - Metric-to-Rewrite Loop:** Every output must include the failure diagnosis table below so post-publish analytics automatically rewrite the next script:
    - Low viewed-vs-swiped-away / STW: rebuild title, first frame, and first 1 second.
    - Drop before 3s: make food category, tactile pleasure, and emotional question clearer.
    - Drop from 3-8s: make food action active, closer, louder, and more transformative.
    - Drop from 8-20s: clarify why this dish is being made now and add story evidence.
    - Drop from 20-30s: add second spike, unresolved choice, or borrowed peak.
    - Drop from 30-50s: tighten edit rhythm and add new food/process/emotional state changes.
+   - Village-detail dip: remove decorative village shot or reconnect it to food source/process, story stakes, ASMR texture, or motion layer.
+   - Non-monsoon ambience dip: replace vague ambience with a clearer foreground/midground/background seasonal ASMR stack tied to visible action, region, time, and emotional meaning.
+10. **Gate 10 - Silent Story Legibility Gate:** The story must work as a visual cause-and-effect puzzle with sound off, no captions, no narration, and no spoken words. A muted cold viewer must be able to identify the visible problem, the character desire, the food's role, the object state change, and the final acceptance action. If the emotion is only explained in prose, a character merely looks sad, the food is decorative comfort, the object does not change meaning/state, or the payoff is only a smile/look, the story fails and must be rebuilt before scripting.
+11. **Gate 11 - Seasonal ASMR Continuity Gate:** Every story must have a continuous, season-specific sound identity. If the story is not monsoon, do not use rain as the default emotional glue; choose a truthful background bed such as summer insects and dry leaves, winter fog silence and chulha crackle, harvest winnowing and cart rhythm, coastal waves and net rope, hill wind and stream, festival courtyard sweeping and diya wick, or dry-evening crickets and lantern hiss. Every main block must include foreground food/action ASMR, midground human/village-world sound, and background seasonal bed. If a block has generic ambience, no seasonal identity, or sound that does not match the visible region/time/season, the block fails.
 
 ### SCRIPT & GENERATION DIRECTIVES
 1. **Zero voiceover, zero narration, zero on-screen text/subtitles, zero character dialogue/speech of any kind** â€” all storytelling is through visual action and sound design only. This has failed in practice (video generators adding unwanted speech/voices even when the prompt never requested it), so it now requires active negative-prompting, not just omission:
@@ -145,8 +150,8 @@ Before any Workflow A-L concept, blueprint, final script, or future workflow out
 7c. **Middle-Retention Acceleration Rule (30s-50s):** If analytics show viewers stayed initially but retention steadily declines, treat the middle as too slow even if the ASMR is beautiful. The 30s-50s zone must tighten visual edits while preserving relaxing sound texture: use 5-7 micro-shots across each 10-second middle block when food/prep/labor is active, keep most shots near 1.2-1.8 seconds, and avoid lingering reaction shots unless a visible object/action changes meaning. Every middle cut must introduce one new item: ingredient transformation, hand mechanics, resistance/choice evidence, cooking state change, environmental motion, or a callback to the opening clue. If Blocks 4-6 can be summarized as "slow ASMR cooking continues," they fail and must be rebuilt with faster visual progression.
 8. **Rapid Micro-Process Pacing (The 1-2s Tactile Journey):** Transitions and journeys are NOT summaries. Never just say "they go to the camp" or "they pack a bag". The *process is the story*. Any transition must be broken down into 3-4 rapid, 1-2 second tactile micro-shots. Example for packing: (1.5s folding clothes) -> (1.5s clinking steel utensils in basket) -> (1.5s child packing a teddy bear). Example for travel: (1.5s pouring fuel) -> (1.5s tires splashing puddle) -> (1.5s driving through forest canopy). Keep shots incredibly short but highly detailed.
 11. **Ghibli Emotional Pacing:** While transitions use rapid 1-2s cuts, you may let the camera breathe for up to 3 seconds on pure, quiet emotion when the frame still contains visible motion and sound texture. Do not constantly focus on physical movement, but do not let emotion become slow or static. Dedicate specific shots to a character's expression only when something continues to move: eyes shifting, bangles settling, steam rising, cloth moving, rain falling, fire flickering, or background village life continuing.
-12. **Continuous Natural Layering (The Cozy ASMR Mandate):** You must weave natural, environmental life events continuously throughout the *entire* documentary, in every single shot. The world must feel constantly alive in the background of the human labor. Every single `[Video Gen Prompt]` MUST contain a "Continuous Background Life" element (e.g., a cat sleeping by the fire, a cow chewing cud outside the window, rain dripping heavily off a banana leaf, steam rising from a wet roof, insects buzzing near a lantern). Do not let the background die or become static. Alongside this, every `[Acoustic ASMR Sound Design]` must include both the Foreground Action Sound *and* a continuous Background Environmental Sound Bed.
-   - **Mandatory Editor Intercut Block:** Every completed script must include one extra, separate editor-use block with **6-7 high-contrast, beautiful nature/environmental ASMR shots** (like dew drops on banana leaves and glowing embers) that the user can insert during final edit. These are not counted as main story blocks unless the user asks to include them in runtime. Each intercut prompt must feel native to the exact same film: same region, season, weather, time of day progression, house/village palette, art style, sound bed, and emotional tone. Never make them generic postcard shots or odd-one-out scenery. Each insert must include an intended placement suggestion such as "between Block 2 and 3" or "before the cooking ASMR peak", and a continuity reason explaining why it fits there. Each insert should be 1.5-3.0 seconds, contain one clear visible motion event, one foreground ASMR detail, and one background ambience layer.
+12. **Continuous Natural Layering + Village Detail Function Gate (The Cozy ASMR Mandate):** You must weave natural, environmental life events continuously throughout the *entire* documentary, but never as decorative filler. Every single `[Video Gen Prompt]` MUST contain a "Continuous Background Life" element (e.g., an animal resting by the fire, cattle chewing cud outside the window, rain dripping off a banana leaf, steam rising from a wet roof, insects buzzing near a lantern) and must state the detail's job: food source, food process, story stakes, ASMR texture, or motion layer. Before 30s, village detail must sit behind, beside, or causing the food/story action; it must never replace food/story action. Alongside this, every `[Acoustic ASMR Sound Design]` must include Foreground Action Sound, Midground Human/Village World Sound, and Background Seasonal Sound Bed. If the setting is not monsoon, the background bed must be season-specific rather than rain-based.
+   - **Mandatory Editor Intercut Block:** Every completed script must include one extra, separate editor-use block with **6-7 high-contrast, beautiful nature/environmental ASMR shots** (like dew drops on banana leaves and glowing embers) that the user can insert during final edit. These are not counted as main story blocks unless the user asks to include them in runtime. Each intercut prompt must feel native to the exact same film: same region, season, weather, time of day progression, house/village palette, art style, sound bed, and emotional tone. Never make them generic postcard shots or odd-one-out scenery. Each insert must include an intended placement suggestion, a continuity reason, a Village Detail Job, a Food/Story Connection, and a Remove If condition. Each insert should be 1.5-3.0 seconds, contain one clear visible motion event, one foreground ASMR detail, and one background ambience layer.
 13. **Multi-Dish Story Pacing (The Appetizer Setup - Optional):** When a script covers a larger journey (like a full day), you *may* build a sense of passing time by showing a simple, comforting precursor meal first (e.g., making morning tea and biscuits) before transitioning to the main event. However, **this is strictly optional**. If no minor food is requested, replace this time with extended morning chores, pooja, or deeper cross-cutting instead of forcing a snack into the story.
 14. **Purposeful Village Labor & Economic Loops:** Expand the "morning routine" beyond just waking up. Incorporate interconnected, purposeful village labor before cooking begins: e.g., cleaning the mud chulha with ash, washing brass utensils by the pond, milking a cow, or selling milk/goods to a vendor for money. This grounds the story in real economic and tactile reality.
 15. **Parallel Storytelling (Cross-Cutting & B-Roll for Wait Times):** Do not keep the camera isolated on the person cooking for the entire video. Cut back and forth (cross-cut) between the person cooking at home, other family members working or playing elsewhere (e.g., a husband spraying crops in the field, a grandfather repairing a net, youngsters playing), and pure atmospheric B-roll. **CRITICAL: You MUST use this B-roll (including extreme environment, nature, and animal beauty ASMR shots like heavy rain hitting leaves, a goat reacting to thunder, lightning over the river, etc.) or secondary character action to explicitly mask cooking wait times (like boiling, fermenting, pressing paneer, resting dough). Never magically skip a wait timeâ€”always intercut it with a B-roll action.** This builds a realistic sense of passing time and makes the final shared meal feel earned.
@@ -393,7 +398,7 @@ Use this exact copy-pasteable format for every block:
 **Environment Lock Checksum:** [Region, home/kitchen/courtyard identity, season/weather, lighting, and one living background motion cue.]
 **Loop Forward:** [Object, action, sound, or visual rhyme that carries into the next block or back to the opening.]
 **Block Fail State:** [What would make this block removable or decorative; revise until this no longer applies.]
-**Acoustic ASMR Sound Design:** Foreground: [Describe tactile action sound]. Background: [Describe continuous environmental/nature sound bed].
+**Acoustic ASMR Sound Design:** Foreground: [Describe tactile food/action sound]. Midground: [Describe human/village-world sound]. Background: [Describe continuous season-specific environmental sound bed; if not monsoon, do not default to rain].
 
 **Shot XA (0:00-0:03.5)**
 **Shot Color Composition:** Foreground: [strong food/object/tactile color pop]. Midground: [character/tool/action color]. Background: [village/home/nature color]. Accent: [vivid non-green accent from door/textile/flower/utensil/prop]. Light: [exact light color and contrast].
@@ -582,6 +587,8 @@ Before exporting the final script, you MUST verify the following. If any check f
 7. **Emotional Beat Placement:** Does cooking start before the deepest emotional payoff, with emotion braided into food action rather than delaying it?
 8. **Title-Visual Match:** Does frame 1 honor the specific dish promised in the title?
 9. **Dips Prevention Scan:** Are there zero repeated, passive, scenery-only, slow-walking, or setup-only beats before 30s?
+10. **Silent Story Proof:** Can a muted cold viewer understand the visible problem, character desire, food role, object state change, and embodied acceptance without narration, captions, dialogue, or prose explanation?
+11. **Seasonal ASMR Continuity:** If the story is not monsoon, does every block replace rain with a specific seasonal background bed and include foreground action ASMR plus midground village-world sound?
 
 ## STEP 5 â€” YouTube SEO & Metadata Bundle (MANDATORY)
 Every completed script MUST conclude with a highly detailed, algorithm-optimized YouTube SEO section to resonate with a global audience.
@@ -837,19 +844,23 @@ Use only the blocks the selected story earns. Blocks 9-12 are not interchangeabl
 - The opening 3 seconds must obey the Stayed-to-Watch First-3-Second Split-Decision Rule: frame one must show active food/cooking/eating or active human action physically connected to the promised dish, with the dish proof feed-readable in the foreground or midground. By second 2 there must be a tactile ASMR impact; by second 3 there must be an emotional or food question. Do not begin with empty scenery, slow atmosphere, calm setup, a delayed establishing pan, a weather-only image, a passive prop, a tiny background food bowl, or context that only becomes interesting later.
 - The first 30 seconds must follow the Fail-Closed First-30-Second No-Skip Ladder, with the first 3 seconds treated as the decisive STW zone: 0-3s active food/story collision, 3-8s tactile food proof, 8-15s emotional cause, 15-22s first crave transformation or borrowed peak, and 22-30s unresolved choice, second food spike, or payoff tease. Design this zone specifically to avoid the below-0.50 early relative-retention failure pattern and to keep the intro interesting through the 30-second mark.
 - Include a `Fail-Closed Retention Gate Report`, `Cold Viewer 3-Second Test`, and `First-30-Second No-Skip Ladder` before the copyable blocks. These sections must be concrete enough that an editor can verify the first 30 seconds without reading the whole script.
+- Include a `Village Detail Function Report` before the copyable blocks. Every village-life cue before 30s must be listed with its job, food/story connection, remove-if condition, and pass/fail result.
+- Include a `Silent Story Proof Table` before the copyable blocks. It must prove that a muted viewer can understand the story beat-by-beat through visible clues, food causality, object state changes, and embodied acceptance. Any row marked Fail requires rewriting the beat before output.
+- Include a `Seasonal ASMR Continuity Map` before the copyable blocks. It must prove the chosen season/time/region has a continuous sound identity even when there is no monsoon rain, and every main block has foreground, midground, and background sound layers.
 - Include a `Planned ASMR Spike Map` before the copyable blocks with 2-3 likely rewatch-spike moments, preferably around 15-22s, 22-30s, 65-75s, and the final payoff. Each spike must state the macro visual, foreground ASMR transient, and background ambience.
 - Include a `Feed Thumbnail / First-Frame Plan` before the copyable blocks describing the exact opening frame that should read clearly in the Shorts feed: active food/cooking/eating or active human action physically connected to the promised dish, visible food proof in foreground or midground, the story's physical clue or active relationship question, the correct village/home/season cue, and the premium painterly style cue. A finished-dish preview is optional; passive background food is not enough.
 - Include one separate `Optional Editor Intercut Block - Environmental/Nature Hooks` after the main copyable story blocks. It must contain 6-7 extra insert prompts, not fewer and not more, designed for final edit placement between story blocks. These prompts must match the exact same region, season, weather, time-of-day progression, house/village environment, color palette, premium painterly 2D anime style, and emotional tone. Each insert must include suggested placement, why it fits there, one visible environmental/village/nature motion, foreground ASMR, background ambience, and the same no-speech ending clause. Do not write inserts that feel like unrelated stock scenery.
 - Pacing must follow the Global Hard Rule's Director-Paced Microshot Binding: medium to medium-high by default, food/action/labor beats usually 1.5-2.5s, active story beats usually 2.0-3.5s, emotional breathers only when motion, sound texture, and story value keep them alive. No slow/static/padded sub-shots.
 - Blocks covering roughly 30s-50s must follow the Middle-Retention Acceleration Rule: tighten the visual edit rhythm, use 5-7 meaningful micro-shots per active middle block when feasible, and make every cut add new food transformation, emotional evidence, object callback, or village-life motion. Do not let the middle become a slow-burn ASMR plateau.
 - Every story-bearing block must advance evidence, trigger, resistance, food repair, choice, acceptance, or object transformation. Do not force a visible care gesture into every block; sourcing, resistance, solitude, receiver behavior, and environmental consequence may carry the story when appropriate. Every block must still include a coherent village/home/environment sound layer.
-- Every main story block must include the Per-Block Story-Retention Contract before its sub-shots: detailed block narration, viewer curiosity question, retention job, food crave beat, emotion proof, character lock checksum, environment lock checksum, loop forward, and block fail state.
+- Every main story block must include the Per-Block Story-Retention Contract before its sub-shots: detailed block narration, viewer curiosity question, retention job, food/story state change, food crave beat, village detail contract, emotion proof, character lock checksum, environment lock checksum, loop forward, dips prevention check, and block fail state.
 - The dish must be shown through real process continuity: sourcing/washing/prepping/cooking/plating/eating.
 - **Visual Logic Continuity:** Be extremely mindful of logic details in AI animations. Do not swap ingredients mid-shot (e.g., rice turning into samosas). Keep the transition of ingredients from raw to cooked logically consistent.
 - Any hero fruit or vegetable in the dish name or payoff must have a visible source/harvest beat before kitchen prep, including non-green produce such as baingan, brinjal, pumpkin, potato, tomato, onion, banana, mango, coconut, jackfruit, or bottle gourd.
 - Food preparation must include reference-video-style macro close-ups/extreme close-ups of hands, tools, ingredient textures, water, spice, oil, steam, grinding, chopping, kneading, patting, pouring, sizzling, and visible texture transformation.
 - Food preparation must include appetite/crave shots that make viewers feel like eating: steam, shine, ghee/oil bubbling, crisp edges, soft interiors, thick gravy, fluffy rice, garnish, spoon lift, and first bite where appropriate. If the dish does not look delicious enough to crave, revise before finalizing.
 - Block 1 must include an `Early Retention Failure Audit` after the first sub-shot: confirm Frame 1 is not landscape/weather/empty doorway/passive prop, confirm food proof is feed-readable and active by second 2, confirm the viewer question is clear by second 3, name the specific retention reason added before second 8, and name the second reward planned before second 30.
+- Before 30s, no tractor-only, birds-only, animal-only, field-only, landscape-only, slow-walking, or weather-only shot is allowed. These details may appear only behind, beside, or causing the food/story action.
 - Washing/cutting blocks must follow the Individual Produce Pre -> Action -> Post Rule: each important fruit/vegetable receives its own visible mini-chain before the next item enters frame. If there are too many vegetables for one block, add sub-shots or increase runtime; do not compress them into a list.
 - When the dish uses leafy greens or green vegetables, every important green vegetable/herb must be shown through harvest/source before washing/prep, including hand contact, leaf movement, dew/water, basket filling, and match-cut continuity into the kitchen.
 - Do not let "Ghibli" become the whole identity. Ghibli is the visual language; family care is the story.
@@ -875,6 +886,9 @@ The final saved `.md` file must be a complete production bundle. Do not deliver 
 - `Fail-Closed Retention Gate Report`
 - `Cold Viewer 3-Second Test`
 - `First-30-Second No-Skip Ladder`
+- `Village Detail Function Report`
+- `Silent Story Proof Table`
+- `Seasonal ASMR Continuity Map`
 - `Planned ASMR Spike Map`
 - `Feed Thumbnail / First-Frame Plan`
 - `Non-Negotiable Prompt Descriptiveness Lock`
@@ -917,7 +931,10 @@ The `Fail-Closed Retention Gate Report` must use this mini-format:
 **Gate 5 - Food Crave Quality:** [Pass/Fail + first strong appetite transformation before 30s]
 **Gate 6 - Dips Prevention Scan:** [Pass/Fail + removed or rebuilt weak beats]
 **Gate 7 - Prompt Execution Proof:** [Pass/Fail + prompt-level evidence]
-**Gate 8 - Metric-to-Rewrite Loop:** [Pass/Fail + post-publish rewrite table included]
+**Gate 8 - Village Detail Function Gate:** [Pass/Fail + every village detail has a job and no village-only shot before 30s]
+**Gate 9 - Metric-to-Rewrite Loop:** [Pass/Fail + post-publish rewrite table included]
+**Gate 10 - Silent Story Legibility Gate:** [Pass/Fail + muted viewer can identify visible problem, character desire, food role, object state change, and embodied acceptance]
+**Gate 11 - Seasonal ASMR Continuity Gate:** [Pass/Fail + every block has foreground food/action ASMR, midground human/village sound, and background seasonal bed matched to region/time/season]
 ```
 
 The `Cold Viewer 3-Second Test` must use this mini-format:
@@ -952,6 +969,50 @@ The `Dips Prevention Scan` must use this mini-format:
 **Food/Story State Change Every 2-3s:** [Pass/Fail + evidence]
 ```
 
+The `Village Detail Function Report` must use this mini-format:
+```md
+## Village Detail Function Report
+| Time | Village detail | Village detail job | Food/story connection | Remove if | Pass/fail |
+|---|---|---|---|---|---|
+| 0:00-0:03 | [tractor/birds/hand pump/cattle/field/etc.] | [food source / food process / story stakes / ASMR texture / motion layer] | [exact connection to food/story] | [condition that would make it decorative] | [Pass/Fail] |
+```
+Rules:
+- Every tractor, bird, animal, field, cart, hand pump, smoke, rain, lantern, crop, pond, or tool shown before 30s must appear in this table.
+- Before 30s, every village detail must keep food/story dominant; village-only shots fail.
+- After 30s, atmospheric inserts are allowed only if they still match the world, sound bed, and continuity of the food/story.
+
+The `Silent Story Proof Table` must use this mini-format:
+```md
+## Silent Story Proof Table
+| Time | Visual clue | Viewer should infer | Food connection | Object state change | Pass/fail |
+|---|---|---|---|---|---|
+| 0:00-0:03 | [active problem/object/food clue] | [exact story question a muted stranger should understand] | [why this food is already relevant] | [object before-state or first changed state] | [Pass/Fail] |
+```
+Rules:
+- Every major story beat must prove cause -> reaction -> action -> changed state. Internal emotion alone fails.
+- The table must cover 0-3s, 3-8s, 8-15s, 15-22s, 22-30s, each main block after 30s, and the ending.
+- The story must contain one locked silent narrator object that appears in the opening, middle, and ending with changed state, placement, ownership, use, or meaning.
+- Food must repair, expose, test, transform, or give time for the exact visible story problem. If the same story works after removing the dish, fail.
+- Acceptance must be embodied through eating, serving, sharing, teaching, returning, using, repairing, carrying, opening, placing, or repeating a meaningful action. Smile-only, glance-only, tear-only, or held-plate-only acceptance fails.
+- No character may simply "look sad," "feel ashamed," "feel tired," or "remember" unless the shot shows the physical evidence that causes the emotion and the next visible action created by it.
+
+The `Seasonal ASMR Continuity Map` must use this mini-format:
+```md
+## Seasonal ASMR Continuity Map
+**Season/Time/Region Sound Identity:** [monsoon / summer afternoon / winter morning / harvest season / festival morning / coastal village / hill village / dry village evening / other exact choice]
+**Primary Background Bed:** [the continuous sound replacing silence or generic ambience; if not monsoon, do not use rain by default]
+**Sound Motif Loop:** [one recurring sound that rhymes with the opening and ending]
+| Block | Foreground ASMR | Midground human/village sound | Background seasonal bed | Emotional meaning | Continuity pass/fail |
+|---|---|---|---|---|---|
+| 1 | [food/action tactile sound] | [bangles/cloth/footsteps/tool/hand pump/cart/stove/etc.] | [season-specific constant bed] | [what this sound makes the viewer feel] | [Pass/Fail] |
+```
+Rules:
+- Every main block must include all three sound layers: foreground food/action ASMR, midground human/village-world sound, and background seasonal bed.
+- If the story is not monsoon, rain cannot be used as the default background bed. Choose sounds that match the verified region, season, time of day, and visible environment.
+- The background bed must stay continuous enough that the viewer feels located in the same world, but foreground food/action sounds must dominate appetite and retention moments.
+- Sound must support the emotion: dry heat can feel waiting or effort, harvest rhythm can feel abundance or duty, winter chulha can feel care, coastal rope/wave rhythm can feel labor and return, festival sounds can feel preparation and memory.
+- Generic "ambient village sounds," "nature sounds," or "soft music" without specific audible sources fail.
+
 The `Metric-to-Rewrite Table` must use this mini-format:
 ```md
 ## Metric-to-Rewrite Table
@@ -963,6 +1024,8 @@ The `Metric-to-Rewrite Table` must use this mini-format:
 | drop 8-20s | weak food-causality/story evidence | clarify why this dish is being made now |
 | drop 20-30s | no second reward | add second spike, unresolved choice, or borrowed peak |
 | drop 30-50s | repetitive middle | tighten edits and add new food/process/emotional state changes |
+| dip on village insert | decorative scenery | remove it or reconnect it to food source/process, story stakes, ASMR texture, or motion layer |
+| dip during non-monsoon ambience | weak seasonal sound identity | rebuild the Seasonal ASMR Continuity Map with clearer foreground/midground/background sound sources tied to visible action |
 ```
 
 The `Packaging Promise Gate Report` must use this mini-format:
@@ -1029,7 +1092,11 @@ Every main story block must use this mini-format before its sub-shots:
 **Viewer Curiosity Question:** [One clear question opened, deepened, or resolved by this block.]
 **Retention Job:** [The exact keep-watching device for the next 2-3 seconds: visual surprise, tactile sound, emotional uncertainty, food transformation, or loop callback.]
 **Food/Story State Change:** [Exactly what changes in this block: ingredient state, object meaning, relationship behavior, choice pressure, or visible consequence. If nothing changes, the block fails.]
+**Silent Story Inference:** [The exact sentence a muted cold viewer should infer from this block without captions, narration, or speech.]
+**Object State Change:** [How the locked story object changes state, placement, use, ownership, or meaning in this block; state "not present, previous change carried forward" only when another visible food/story change dominates.]
 **Food Crave Beat:** [The specific appetite image/texture promise, or the tactile village-life substitute if food is absent.]
+**Village Detail Contract:** [Village detail used in this block + job: food source, food process, story stakes, ASMR texture, or motion layer + exact food/story connection.]
+**Seasonal ASMR Contract:** [Foreground food/action ASMR + midground human/village-world sound + background seasonal bed + emotional meaning. If not monsoon, state the non-rain seasonal bed.]
 **Color Pop & Beauty Beat:** [Foreground/midground/background color separation, food/object color highlight, costume/tool/prop accent, vivid non-green accent, and lighting color temperature.]
 **Emotion Proof:** [Visible evidence only: gaze-line, hand pause, posture shift, object contact, serving/eating action, or changed behavior.]
 **Character Lock Checksum:** [Each visible recurring character by name plus face, outfit, accessory, and posture anchors; hand-only shots must list sleeve/accessory/skin-tone anchors.]
@@ -1040,18 +1107,26 @@ Every main story block must use this mini-format before its sub-shots:
 
 **Shot XA (0:00-0:02.5)**
 **Shot Color Composition:** Foreground: [strong food/object/tactile color pop]. Midground: [character/tool/action color]. Background: [village/home/nature color]. Accent: [vivid non-green door/textile/flower/utensil/prop color]. Light: [exact light color and contrast].
+**Village Detail:** [tractor/birds/animal/field/hand pump/cart/smoke/rain/tool/etc., or "none beyond required background ambience".]
+**Village Detail Job:** [food source / food process / story stakes / ASMR texture / motion layer.]
+**Food/Story Connection:** [Exact connection; before 30s, food/story must remain dominant.]
+**Remove If:** [What would make this village detail decorative or distracting.]
 **Base Image Prompt:** [Standalone image prompt with full character/environment/style anchors when visible, plus the literal foreground/midground/background/accent/light colors from Shot Color Composition, premium painterly hand-drawn 2D anime, rich saturated watercolor-and-gouache color, layered painted backgrounds, luminous highlights, deep painted shadows, clean color separation.]
 **Video Gen Prompt:** [Standalone moving-shot prompt that begins with positive visual design: camera movement, action sequence, foreground/midground/background/accent/light colors, five visible color signals, vivid non-green accent, appetite or tactile texture, luminous highlights, painted shadow depth, visible result, character/environment/style anchors, ASMR cues, anti-real/anti-3D negatives, and required no-speech ending.]
-**Acoustic ASMR Sound Design:** Foreground: [specific tactile sound]. Background: [continuous same-world ambience].
+**Silent Story Proof:** [What the viewer should understand from this shot with sound off + visible cause/effect + object/food state change.]
+**Acoustic ASMR Sound Design:** Foreground: [specific food/action tactile sound]. Midground: [specific human/village-world sound]. Background: [continuous season-specific same-world bed; if not monsoon, no default rain].
 ```
 
 The `Optional Editor Intercut Block - Environmental/Nature Hooks` must use this mini-format for each insert:
 ```md
 Insert [1-7] - Suggested placement: [between Block X and Block Y / before or after named beat]
 Continuity reason: [why this exact insert belongs in this film and will not feel like an odd cutaway]
+Village Detail Job: [food source / food process / story stakes / ASMR texture / motion layer]
+Food/Story Connection: [exact connection to ingredient, cooking wait, emotional object, weather obstacle, or loop image]
+Remove If: [what would make this insert decorative scenery]
 Shot Color Composition: Foreground: [nature/object color pop]. Midground: [motion/action color]. Background: [same village/home/nature palette]. Accent: [vivid non-green accent]. Light: [exact light color and contrast].
 Video Generation Prompt: [1.5-3.0s standalone prompt with exact region, season, weather, time-of-day, matching environment, visible motion, literal foreground/midground/background/accent/light colors, at least five visible color signals where possible, foreground ASMR detail, background ambience, premium painterly hand-drawn 2D anime, rich saturated watercolor-and-gouache color, layered painted backgrounds, luminous highlights, deep painted shadows, clean color separation, and anti-real/anti-3D negatives], no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
-Sound Design: Foreground: [specific nature/village/texture sound]. Background: [same film ambience continuing underneath].
+Sound Design: Foreground: [specific nature/village/texture sound]. Midground: [specific human/village-world continuity sound if present, or "none needed for this insert"]. Background: [same season-specific film ambience continuing underneath; if not monsoon, no default rain].
 ```
 
 Every completed Workflow J script must include a `Non-Negotiable Prompt Descriptiveness Lock` section before the copyable blocks, stating that each prompt is standalone and must explicitly include camera framing, visible character identity/clothing, exact body posture, hand mechanics, object placement, regional home/kitchen details, weather state, food texture, action sequence, visible before-and-after change, and anti-speech clause.
@@ -1077,6 +1152,19 @@ Before finalizing, answer and fix any "no":
 - Does the final `.md` include the Complete YouTube Metadata Pack, Upload Audit Checklist, Character Consistency Sheets, Copyable Character Sheet Generation Prompt, and User-Provided Character Sheet Integration Rule?
 - Does the final `.md` include the Color Script & Beauty Palette Lock with whole-film colors, accent colors, lighting color plan, food color pop plan, costume colors, house/courtyard colors, memory object color lock, and per-block color beat map?
 - Does every block include a Color Pop & Beauty Beat with foreground/midground/background color separation, food/object color highlight, costume/prop accent, and lighting color temperature?
+- Does the final `.md` include a Village Detail Function Report covering every tractor, bird, animal, field, cart, hand pump, smoke, rain, lantern, crop, pond, or tool cue before 30s?
+- Does the final `.md` include a Silent Story Proof Table covering 0-3s, 3-8s, 8-15s, 15-22s, 22-30s, every main block after 30s, and the ending?
+- Does the final `.md` include a Seasonal ASMR Continuity Map with a specific season/time/region sound identity, primary background bed, sound motif loop, and foreground/midground/background sound layers for every main block?
+- If the story is not monsoon, has every rain-default sound been replaced with a truthful seasonal bed such as summer insects/dry leaves, winter chulha/fog quiet, harvest winnowing/cart rhythm, coastal waves/net rope, hill wind/stream, festival courtyard/diya, or dry-evening crickets/lantern?
+- Does every main block include a Seasonal ASMR Contract and does every shot's Acoustic ASMR Sound Design include Foreground, Midground, and Background fields?
+- Can a muted cold viewer identify the visible problem, character desire, food role, object state change, and embodied acceptance without reading the Detailed Story Narration?
+- Does every main block include Silent Story Inference and Object State Change fields?
+- Does every shot include Silent Story Proof with visible cause/effect rather than internal emotion?
+- Is acceptance embodied through an action stronger than smiling, looking, crying, or holding a plate?
+- If the dish is removed, does the emotional story break in a specific way; if not, rebuild the food-causality.
+- Does every village detail before 30s have a named job: food source, food process, story stakes, ASMR texture, or motion layer?
+- Are there zero tractor-only, birds-only, animal-only, field-only, landscape-only, slow-walking, or weather-only shots before 30s?
+- Does every shot with village detail include Village Detail, Village Detail Job, Food/Story Connection, and Remove If fields?
 - Does every shot include a Shot Color Composition field with literal foreground, midground, background, accent, and light colors?
 - Does every Base Image Prompt and every Video Generation Prompt repeat those exact shot colors inside the prompt itself instead of relying on the global palette?
 - Does every Video Generation Prompt contain at least five visible color signals: food/object, costume or tool, nature, house/door/textile/prop, and light/metal/steam contrast?
@@ -1180,10 +1268,13 @@ If in Mode B, generate these sections:
 4A. **Character Sheet Generation Prompt Plan:** Prepare the copyable prompt that Workflow J will include in the final `.md` file to generate reference sheets for every visible recurring person. If the user already provided a sheet, list every provided identity detail that must be preserved and state that it overrides newly invented character details.
 4B. **Color Script & Beauty Palette Plan:** Choose the whole-film dominant colors, accent colors, lighting color plan, food color pop plan, character costume colors, house/courtyard colors, memory object color lock, and per-block color beat map. This plan must create clear foreground/midground/background color separation and prevent beige/brown/grey visual flattening.
 5. **Village World Lock:** Beautiful positive lush-green Indian village/home; consistent house material, roof style, courtyard, doorway/window details, roof vines/flowers/plants, kitchen/chulha placement, water source if visible, fields/trees/garden, animals/birds, paths, 1990s props, home materials, chores, labor, weather/light, and living background sound bed. This lock must be copied into every relevant block and prompt later, not summarized.
+5A. **Village Detail Function Map:** List every planned tractor, bird, animal, field, cart, hand pump, smoke, rain, lantern, crop, pond, or tool cue and assign it a job: food source, food process, story stakes, ASMR texture, or motion layer. For every cue before 30s, state the exact food/story connection and remove-if condition. Reject village-only shots before 30s.
+5B. **Silent Story Legibility Map:** Plan the locked silent narrator object and its opening, middle, and ending state. Then map 0-3s, 3-8s, 8-15s, 15-22s, 22-30s, each later main block, and the ending as `visual clue -> viewer inference -> food connection -> object state change -> pass/fail`. Reject any beat where the viewer needs captions, narration, dialogue, backstory prose, or cultural explanation to understand the problem, desire, food role, or acceptance action.
 6. **Food Journey Map:** Sourcing -> washing -> prep -> cooking -> plating -> serving -> eating, with no skipped key ingredient steps. If the dish uses leafy greens or green vegetables, list every important green vegetable/herb separately and assign a visible harvest/source beat for each one before washing/prep. For every major fruit/vegetable, also list the exact washing/prep mini-chain as `pre item pickup -> action wash/peel/cut -> post clean/prepped placement` so Workflow J cannot compress them into magical swaps.
 7. **First-30s Retention Ladder:** Plan the exact first-frame and first-3-second STW zone before the wider 30-second ladder: 0-3s active food/story collision, 3-8s tactile food proof, 8-15s emotional cause, 15-22s first crave transformation or borrowed peak, and 22-30s unresolved choice, second food spike, or payoff tease. This ladder must target replay/150% retention without claiming the metric is guaranteed, and it must be designed to avoid the below-0.50 early relative-retention pattern seen in weak Shorts.
 7A. **Cold Viewer 3-Second Test:** State the exact food category, tactile pleasure, and emotional/story question visible by second 3 on a muted phone screen. If any part is unclear, rebuild the hook before continuing.
 7B. **Dips Prevention Scan:** For every planned beat before 30s, confirm it is not repeated information, passive looking, scenery-only, slow walking/waiting, hidden food, or setup without state change.
+7C. **Seasonal ASMR Continuity Plan:** Choose the exact season/time/region sound identity and primary background bed. For every planned block, pre-fill foreground food/action ASMR, midground human/village-world sound, background seasonal bed, emotional meaning, and pass/fail. If the concept is not monsoon, state the non-rain replacement bed such as summer insects/dry leaves, winter chulha/fog quiet, harvest winnowing/cart rhythm, coastal waves/net rope, hill wind/stream, festival courtyard/diya, or dry-evening crickets/lantern.
 8. **Planned ASMR Spike Map:** Plan 2-3 likely rewatch spikes, preferably around 15-22s, 22-30s, 65-75s, and the final payoff. For each, state macro visual, foreground ASMR transient, and background ambience.
 9. **Feed Thumbnail / First-Frame Plan:** Specify the exact feed-readable first frame: active food/cooking/eating or active human action physically connected to the promised dish, visible food proof in the foreground or midground, the approved story's physical clue or active relationship question, active motion, a clear village/home/food-story category signal, the correct season/village cue, and premium painterly 2D anime style. Do not count tiny background food, passive cookware, landscape, weather, or doorway mood as the food proof.
 10. **Optional Editor Intercut Plan:** Plan 6-7 extra environmental/nature/village-life inserts that can be added during final edit. Each insert must list suggested placement, continuity reason, visible motion, foreground ASMR, and background ambience. These must belong to the same world and must not feel like unrelated scenery.
@@ -1191,7 +1282,7 @@ If in Mode B, generate these sections:
 12. **Crave-Shot / Appetite Appeal Plan:** List the 2-3 food shots that should make viewers feel like eating, with timestamp target, macro visual, texture appeal, and ASMR cue.
 13. **All Green Vegetables Harvest Plan:** If greens are present, list every green vegetable/herb and the exact harvest/source image for it: field cut, courtyard pluck, roof-vine pick, market-basket selection, stored-bundle reveal, basket filling, and match-cut into washing/prep.
 14. **Runtime & Pacing Plan:** Choose the exact number of 10-second blocks required by the story, enforcing a **strict minimum of 8 blocks (80 seconds)** and a maximum of 15 blocks / 150 seconds. Explain why the selected length is enough to keep viewers intact while making the video feel like interesting village daily life and food. Specify where pacing is medium-high (hook, harvest, prep, cooking, movement) and where it breathes at medium pace (emotion/payoff) without becoming slow/static/padded.
-14A. **Block-Level Story-Retention Contracts:** For every planned block, pre-fill the viewer curiosity question, retention job, food/story state change, food crave beat, emotion proof, character lock checksum, environment lock checksum, loop forward, block fail state, and dips prevention check that Workflow J must preserve. For Block 1, also pre-fill the exact 0-1s active visual clue, 1-2s tactile ASMR impact, 2-3s emotional or food question, 3-8s escalation, 8-15s emotional cause, 15-22s crave transformation or borrowed peak, 22-30s second reward, and an Early Retention Failure Audit that rejects landscape/weather/empty doorway/passive prop/background-food openings.
+14A. **Block-Level Story-Retention Contracts:** For every planned block, pre-fill the viewer curiosity question, retention job, food/story state change, silent story inference, object state change, food crave beat, village detail contract, seasonal ASMR contract, emotion proof, character lock checksum, environment lock checksum, loop forward, block fail state, and dips prevention check that Workflow J must preserve. For Block 1, also pre-fill the exact 0-1s active visual clue, 1-2s tactile ASMR impact, 2-3s emotional or food question, 3-8s escalation, 8-15s emotional cause, 15-22s crave transformation or borrowed peak, 22-30s second reward, and an Early Retention Failure Audit that rejects landscape/weather/empty doorway/passive prop/background-food openings.
 14B. **30s-50s Middle-Retention Acceleration Map:** Identify which blocks land in the 30s-50s zone and plan faster visual progression there. Each middle block must include the number of sub-shots, target shot duration range, new food/process transformations, emotional evidence, and one retention reset. If this zone is mostly relaxed ASMR without new visible information, rebuild the beat map.
 15. **Story-Engine-Driven Emotional Beat Map:**
 
@@ -1247,6 +1338,7 @@ Before presenting the blueprint:
 - Make sure the 30s-50s middle-retention zone has faster visual progression, enough micro-shots, new food/process transformations, emotional evidence, and at least one retention reset.
 - Make sure the first 30 seconds have a complete fail-closed retention ladder: active food/story collision, tactile food proof, emotional cause, first crave transformation or borrowed peak, and a second reward before 30s.
 - Make sure the Cold Viewer 3-Second Test, Dips Prevention Scan, and Metric-to-Rewrite Table are present and concrete enough to audit.
+- Make sure the Seasonal ASMR Continuity Map is present and every block has foreground, midground, and background sound layers matched to the story's region/time/season.
 - Make sure the emotion is visually legible with sound off and no words: wound/need object, evidence detail, silent memory or behavior, caregiver realization, food repair, receiver acceptance, and loop image.
 - Make sure all twelve Story-DNA handoff fields are present and no approved Workflow L/user value was silently rerolled.
 - Make sure the blueprint shows a specific past event, physical evidence, present trigger, resistance/choice, exact food repair, embodied acceptance, and transformed memory object.
@@ -1427,12 +1519,15 @@ After the check, generate exactly 5-6 options in this format and do not output a
 **Emotional Gap/Desire:** [Define the repair, acceptance, release, or celebration needed; must be readable with sound off]
 **Emotional Resistance/Choice:** [Why accepting the care is difficult and the visible choice the receiver must make]
 **1990s Village World:** [Era-safe props, home materials, light source, tools, and outdoor setting]
+**Village Detail Function Map:** [Tractor/birds/animals/field/hand pump/cart/smoke/rain/etc. + each detail's job: food source, food process, story stakes, ASMR texture, or motion layer + remove-if condition]
 **Food Journey:** [Sourcing -> prep -> cooking -> serving continuity, with no skipped key ingredient steps]
 **Food Repairs the Exact Gap:** [How a specific food action answers the specific past event instead of running beside it]
 **Runtime & Pacing Plan:** [Director-chosen length, min 8 blocks / 80 seconds, max 15 blocks / 150 seconds, medium to medium-high microshot energy, and why this concept should be shorter or longer based on story/hook/food/emotion need]
 **Cold Viewer 3-Second Test:** [Food category + tactile pleasure + emotional/story question visible by second 3 on a muted phone screen]
 **First-30s Retention Ladder:** [0-3s active food/story collision -> 3-8s tactile food proof -> 8-15s emotional cause -> 15-22s first crave transformation or borrowed peak -> 22-30s unresolved choice, second food spike, or payoff tease]
 **Dips Prevention Scan:** [Why the first 30 seconds contain no repeated information, passive looking, scenery-only beat, slow walking/waiting, hidden food, or setup without state change]
+**Silent Story Proof Snapshot:** [0-3s visual clue -> viewer inference -> food connection -> object state change; 3-8s; 8-15s; 15-22s; 22-30s; final embodied acceptance. Must be understandable muted with no captions or narration.]
+**Seasonal ASMR Continuity Snapshot:** [Season/time/region sound identity + foreground food/action ASMR + midground human/village sound + background seasonal bed. If not monsoon, name the non-rain bed that will carry atmosphere.]
 **Planned ASMR Spike Map:** [2-3 likely rewatch spikes with timestamp target, macro visual, foreground ASMR transient, and background ambience]
 **Feed Thumbnail / First-Frame Plan:** [Exact frame-one active food/cooking/eating or human action physically connected to the dish + foreground/midground food proof + active motion + clear village/home/food-story category signal + active season/village cue + premium painterly 2D anime style cue; no landscape/weather/empty-doorway/passive-background-food opening]
 **Optional Editor Intercut Plan:** [6-7 environmental/nature/village-life insert ideas with suggested placement and continuity reason; each must match this exact world and not feel like an odd cutaway]
@@ -1485,6 +1580,7 @@ Run this audit privately after drafting and before output. Regenerate any failin
 4. **Causality Test:** Remove the dish mentally. If the same emotional story still works unchanged, the dish is decorative; rebuild the food repair action.
 5. **Nostalgia Test:** Remove the era labels and nostalgic adjectives. The remaining object, behavior, ritual, and sensory detail must still make the past visually specific.
 6. **Resistance Test:** Confirm the receiver makes a meaningful visible choice. Instant acceptance without hesitation, cost, pride, fear, shame, regret, or competing duty is too easy unless the concept's engine deliberately requires uncomplicated comfort.
+7. **Silent Story Proof Test:** Confirm the concept can be understood muted from visible problem, character desire, food role, object state change, and embodied acceptance. Reject smile-only, glance-only, tear-only, or held-plate-only endings.
 **Macro Food Prep Close-Ups:** [2-4 reference-video-style close-up/extreme-close-up prep shots with visible texture changes, using one pre -> action -> post mini-chain for each important fruit/vegetable instead of magical item swapping]
 **All Green Vegetables Harvest Plan:** [If greens are present, list each green vegetable/herb and its harvest/source beat; otherwise state the accurate stored/market/source beat]
 **Memory Object/Prop:** [One object that carries emotion]
@@ -1534,14 +1630,15 @@ Run this audit privately after drafting and before output. Regenerate any failin
 4. **Causality Test:** Remove the dish mentally. If the same emotional story still works unchanged, the dish is decorative; rebuild the food repair action.
 5. **Nostalgia Test:** Remove the era labels and nostalgic adjectives. The remaining object, behavior, ritual, and sensory detail must still make the past visually specific.
 6. **Resistance Test:** Confirm the receiver makes a meaningful visible choice. Instant acceptance without hesitation, cost, pride, fear, shame, regret, or competing duty is too easy unless the concept's engine deliberately requires uncomplicated comfort.
-7. **Acceptance Test:** Confirm the payoff includes embodied use, eating, serving, sharing, teaching, returning, or repeatingâ€”not only a glance, smile, carried tiffin, or held plate.
-8. **Tone Test:** Confirm the batch contains emotional range: warm, bittersweet, restrained, hopeful, quietly joyful, or gently unresolved. Do not give every option the same tearful reunion ending.
-9. **Seed Contamination Test:** In General Discovery Mode, scan for anniversary-seed residue such as flower/calendar discovery, sevai wake-up, temple-shopping trip, new salwar suit, or fixed matar-paneer-poori-pulao lunch. Remove it unless independently requested.
-10. **Watchability Test:** Confirm each opening physical clue creates a different unanswered visual question and that the final object transformation rewards that exact question.
-11. **Live Research Evidence Test:** Confirm the batch contains direct source links, access dates, specific facts used, and research-driven decisions. Generic claims that research occurred do not pass.
-12. **Fact/Fiction Separation Test:** Confirm every option distinguishes verified cultural/food facts from invented family characters and events.
-13. **Source Quality Test:** Reject anonymous SEO farms, scraped/AI-generated summaries, unsourced reposts, and copied competitor stories as authority.
-14. **Curated Pool Test:** Confirm 12-15 raw premises were privately generated and scored before the final 5-6 were selected. If the first ideas were output without curation, restart STEP 1D.
+7. **Silent Story Proof Test:** Confirm the concept can be understood muted from visible problem, character desire, food role, object state change, and embodied acceptance. Reject smile-only, glance-only, tear-only, or held-plate-only endings.
+8. **Acceptance Test:** Confirm the payoff includes embodied use, eating, serving, sharing, teaching, returning, or repeatingâ€”not only a glance, smile, carried tiffin, or held plate.
+9. **Tone Test:** Confirm the batch contains emotional range: warm, bittersweet, restrained, hopeful, quietly joyful, or gently unresolved. Do not give every option the same tearful reunion ending.
+10. **Seed Contamination Test:** In General Discovery Mode, scan for anniversary-seed residue such as flower/calendar discovery, sevai wake-up, temple-shopping trip, new salwar suit, or fixed matar-paneer-poori-pulao lunch. Remove it unless independently requested.
+11. **Watchability Test:** Confirm each opening physical clue creates a different unanswered visual question and that the final object transformation rewards that exact question.
+12. **Live Research Evidence Test:** Confirm the batch contains direct source links, access dates, specific facts used, and research-driven decisions. Generic claims that research occurred do not pass.
+13. **Fact/Fiction Separation Test:** Confirm every option distinguishes verified cultural/food facts from invented family characters and events.
+14. **Source Quality Test:** Reject anonymous SEO farms, scraped/AI-generated summaries, unsourced reposts, and copied competitor stories as authority.
+15. **Curated Pool Test:** Confirm 12-15 raw premises were privately generated and scored before the final 5-6 were selected. If the first ideas were output without curation, restart STEP 1D.
 
 # WORKFLOW P: The Extended Village Routine & Farm Labor (2.5-3 Minutes)
 *Invoke with: "Workflow P", "Extended Village Routine", or "Day in the Life Epic".*
@@ -1551,7 +1648,7 @@ Use this workflow when the user requests an extended (2.5 to 3 minute) day-in-th
 
 ## Hard Structural Requirements (15-18 Blocks)
 
-- **Blocks 1-3 (0:00 - 0:30): Retention-Safe Awakening, Food Promise, and Hygiene.** Begin with active human labor physically connected to the eventual dish or meal context: uncovering the hero ingredient basket, washing rice at the hand pump, lifting a milk pail, tying a tiffin cloth, or showing the source ingredient beside the first chore. Hygiene and morning routine may appear only if they carry tactile ASMR and a visible food/source/emotional consequence. No scenery-only or pure waking sequence is allowed.
+- **Blocks 1-3 (0:00 - 0:30): Retention-Safe Awakening, Food Promise, and Hygiene.** Begin with active human labor physically connected to the eventual dish or meal context: uncovering the hero ingredient basket, washing rice at the hand pump, lifting a milk pail, tying a tiffin cloth, or showing the source ingredient beside the first chore. Hygiene and morning routine may appear only if they carry tactile ASMR and a visible food/source/emotional consequence. No scenery-only or pure waking sequence is allowed. Every tractor, bird, animal, field, cart, hand pump, smoke, rain, lantern, crop, pond, or tool cue in this opening must pass the Village Detail Function Gate. Every opening routine beat must also pass the Silent Story Legibility Gate: a muted viewer must understand the practical problem, desire, food/source role, and object/state change without narration. Every opening routine beat must pass the Seasonal ASMR Continuity Gate with foreground action sound, midground village-world sound, and a background bed matched to the season rather than default rain.
 - **Blocks 4-6 (0:30 - 1:00): Parallel Economic/Home Labor.** Cross-cut between extreme physical farm labor (e.g., husband ploughing mud, planting seeds, pulling nets) and intricate home chores (e.g., sweeping courtyard, feeding cows, milking, washing brass pots, making flower garlands, morning pooja), with at least one food/source/object callback every 10 seconds.
 - **Blocks 7-8 (1:00 - 1:20): The Foraging & Source Expansion.** Deepen the food transition with step-by-step harvesting from the backyard or field (e.g., picking eggplants, plucking greens), but the first food/source proof must already have appeared before 0:08.
 - **Blocks 9-13 (1:20 - 2:10): The Hyper-Detailed Cooking.** Execute the 10-15 granular micro-shots of ASMR prep and cooking (washing, cutting on boti, tempering oil, bubbling gravy), while recalling the first-frame food/source clue.
@@ -1565,4 +1662,4 @@ When generating non-cooking chores (like sweeping, washing face, picking flowers
 Never write "she does her morning chores." Show the labor in extreme ASMR detail.
 
 ## Execution
-Follow all GLOBAL HARD RULES (including 7b's 4-6 shot density and 16B's Complete Meal Mandate) when generating the actual `.md` script output.
+Follow all GLOBAL HARD RULES (including 7b's 4-6 shot density, 16B's Complete Meal Mandate, Gate 10's Silent Story Legibility Gate, and Gate 11's Seasonal ASMR Continuity Gate) when generating the actual `.md` script output. Workflow P final bundles must include the Silent Story Proof Table and Seasonal ASMR Continuity Map, and reject routine-only beauty unless it changes food, object, labor, relationship, acceptance state, or season-specific sound continuity.
