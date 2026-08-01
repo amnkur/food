@@ -52,6 +52,11 @@ Before any Workflow A-L concept, blueprint, final script, or future workflow out
 11. **Gate 11 - Seasonal ASMR Continuity Gate:** Every story must have a continuous, season-specific sound identity. If the story is not monsoon, do not use rain as the default emotional glue; choose a truthful background bed such as summer insects and dry leaves, winter fog silence and chulha crackle, harvest winnowing and cart rhythm, coastal waves and net rope, hill wind and stream, festival courtyard sweeping and diya wick, or dry-evening crickets and lantern hiss. Every main block must include foreground food/action ASMR, midground human/village-world sound, and background seasonal bed. If a block has generic ambience, no seasonal identity, or sound that does not match the visible region/time/season, the block fails.
 12. **Gate 12 - Comment Urge Gate:** Every output must design one pinned comment that makes viewers want to answer from their own memory, not merely react to the video. The pinned comment must ask exactly one easy, personal, globally answerable question tied to the dish, memory object, relationship action, or seasonal ASMR motif. It must support a 1-word, 1-line, or simple choice answer and must not ask for likes, subscriptions, generic opinions, or heavy confession. If the question could fit any video unchanged, or if it requires regional knowledge to answer, it fails.
 13. **Gate 13 - Food Selection Performance Gate:** Every selected dish, veg dish, or full meal must earn its place through performance scoring before story generation. Score it on frame-1 crave, global category readability, texture transformations, color contrast, food-story causality, full-meal satisfaction, search/suggestion value, ASMR sound value, novelty, and production reliability. Reject any dish below 8/10 overall, below 8/10 on frame-1 crave, or below 8/10 on food-story causality unless the user explicitly requires that dish. Prefer a `hero crave item + complete meal context` structure when possible, such as puffed poori + aloo sabzi + pickle, paneer curry + naan/roti + rice, dal tadka + rice + ghee tempering, or pav bhaji + buttered pav. Example dishes and props are illustrative only; do not reuse examples unless fresh research and the scorecard prove they beat stronger alternatives for this exact story.
+14. **Gate 14 - Emotional Desire & Felt Story Gate:** Every story must contain a felt human desire that is visible before the midpoint and paid off through food action. The emotion does not need to be sad; it may be joy, pride, belonging, relief, playful mischief, celebration, tenderness, nostalgia, dignity, trust, reunion, or bittersweet acceptance. Plot mechanics such as "token returned," "box opened," "letter found," or "food delivered" are not enough unless the viewer can also understand what a person wants today, what they fear losing or hope to prove, what food action expresses the emotion, and what embodied ending action makes the feeling land. If the emotional core can be summarized only as duty, routine, service, memory, promise, or loyalty without a specific visible desire, the story fails and must be rebuilt.
+15. **Gate 15 - Village Life Emotional Documentary Gate:** In addition to object/memory-driven food stories, the workflow must also consider village-life documentary stories where the emotional engine begins from a living day/event: storm, harvest, field labor, market trip, roof leak, family workday, festival preparation, school/work routine, neighbor help, community meal, or cozy rainy home life. These are allowed to be broader than one memory object, but they still must pass STW and retention: frame 1 must show active food/source/human-food action or a village action physically tied to the promised dish, food/source proof must be readable by 0:08, the first 30 seconds must add new food/process/emotional/world state changes every 2-3 seconds, and the ending must pay off through eating, serving, sharing, packing, returning, teaching, or completing a food-linked routine. Reject any documentary-style concept that is only beautiful village scenery, labor montage, weather mood, travel vlog, or generic day-in-life without a food promise and felt human desire.
+16. **Gate 16 - Current Festival & Seasonal Opportunity Gate:** During any researched Workflow L/K/J run, check current date, upcoming 0-60 day Indian festivals, regional harvest events, school/work calendar moments, monsoon/winter/summer food occasions, and globally understandable seasonal hooks. Rank them by date proximity, food relevance, visual ritual value, emotional universality, search/suggestion opportunity, global clarity, production reliability, and STW/retention potential. Use a festival/event only if it scores high enough to beat ordinary non-event concepts on the same food/story gates. Never force a festival because it is nearby; reject festival decoration if the event does not change the food journey, emotional desire, village activity, title/thumbnail promise, or final payoff.
+17. **Gate 17 - B-Roll Editorial Strategy Gate:** Every Workflow K blueprint and Workflow J final bundle must include a `B-Roll Editorial Strategy Map`. B-roll is a flexible editorial tool, not a hard character requirement. It may use environment, food source, village labor, parallel spouse/family/neighbor action, another character's food-related task, emotional reaction, ASMR texture, or transition motion only when it improves STW, retention reset, wait-time masking, silent story clarity, food/source continuity, emotional breath, or sound texture. If a block is stronger without B-roll, state `none - main action stronger`. Reject decorative scenery, unrelated romance/family filler, random character montage, background-only motion, or any B-roll that delays food proof before 0:08.
+18. **Gate 18 - Physical Silent Drama Gate:** Every story must contain a visible, filmable dramatic engine that a muted cold viewer can understand through physical cause-and-effect alone. A story fails if its emotion depends mainly on someone "noticing," "remembering," "feeling seen," "missing old days," "realizing," "quietly understanding," or a past event explained only in narration. A story passes only when the screen shows: a visible problem by 0:03, a physical clue by 0:08, food-linked action responding to the problem, a complication/reversal/choice before 0:30, and a changed object/person/food state at the ending. At least one must-watch engine must be present: visible dilemma, mistake, reversal, deadline, public or family pressure, practical obstacle, secret action, role switch, unexpected sacrifice, food rescue, or choice with cost. If the story cannot be proven in the `Physical Silent Story Proof Table`, rebuild the premise before Workflow K or J continues.
 
 ### SCRIPT & GENERATION DIRECTIVES
 1. **Zero voiceover, zero narration, zero on-screen text/subtitles, zero character dialogue/speech of any kind** â€” all storytelling is through visual action and sound design only. This has failed in practice (video generators adding unwanted speech/voices even when the prompt never requested it), so it now requires active negative-prompting, not just omission:
@@ -168,7 +173,7 @@ Before any Workflow A-L concept, blueprint, final script, or future workflow out
    - **Mandatory Editor Intercut Block:** Every completed script must include one extra, separate editor-use block with **6-7 high-contrast, beautiful nature/environmental ASMR shots** (like dew drops on banana leaves and glowing embers) that the user can insert during final edit. These are not counted as main story blocks unless the user asks to include them in runtime. Each intercut prompt must feel native to the exact same film: same region, season, weather, time of day progression, house/village palette, art style, sound bed, and emotional tone. Never make them generic postcard shots or odd-one-out scenery. Each insert must include an intended placement suggestion, a continuity reason, a Village Detail Job, a Food/Story Connection, and a Remove If condition. Each insert should be 1.5-3.0 seconds, contain one clear visible motion event, one foreground ASMR detail, and one background ambience layer.
 13. **Multi-Dish Story Pacing (The Appetizer Setup - Optional):** When a script covers a larger journey (like a full day), you *may* build a sense of passing time by showing a simple, comforting precursor meal first (e.g., making morning tea and biscuits) before transitioning to the main event. However, **this is strictly optional**. If no minor food is requested, replace this time with extended morning chores, pooja, or deeper cross-cutting instead of forcing a snack into the story.
 14. **Purposeful Village Labor & Economic Loops:** Expand the "morning routine" beyond just waking up. Incorporate interconnected, purposeful village labor before cooking begins: e.g., cleaning the mud chulha with ash, washing brass utensils by the pond, milking a cow, or selling milk/goods to a vendor for money. This grounds the story in real economic and tactile reality.
-15. **Parallel Storytelling (Cross-Cutting & B-Roll for Wait Times):** Do not keep the camera isolated on the person cooking for the entire video. Cut back and forth (cross-cut) between the person cooking at home, other family members working or playing elsewhere (e.g., a husband spraying crops in the field, a grandfather repairing a net, youngsters playing), and pure atmospheric B-roll. **CRITICAL: You MUST use this B-roll (including extreme environment, nature, and animal beauty ASMR shots like heavy rain hitting leaves, a goat reacting to thunder, lightning over the river, etc.) or secondary character action to explicitly mask cooking wait times (like boiling, fermenting, pressing paneer, resting dough). Never magically skip a wait timeâ€”always intercut it with a B-roll action.** This builds a realistic sense of passing time and makes the final shared meal feel earned.
+15. **Parallel Storytelling (Cross-Cutting & B-Roll for Wait Times):** Do not keep the camera isolated on one cooking angle when the story or process needs time to pass. Use cross-cutting between the main food action, food-source action, village labor, environmental ASMR texture, or another character's meaningful parallel action when it strengthens story clarity, STW, retention, or cooking realism. A spouse, family member, neighbor, vendor, worker, or youngster may appear only when their action changes food/source state, relationship behavior, practical pressure, emotional evidence, or wait-time masking; never add them as decorative romance or filler. **CRITICAL: You MUST mask real cooking wait times (like boiling, fermenting, pressing paneer, resting dough, slow simmering, or rice cooking) with earned B-roll or secondary action instead of magically skipping them. If the main action is already stronger and no wait needs masking, write `none - main action stronger` in the B-Roll Editorial Strategy Map.** This builds a realistic sense of passing time and makes the final shared meal feel earned.
 16. **Ingredient Journey Continuity Rule:** If an ingredient is introduced in the story (e.g., harvesting mint and coriander, or pulling potatoes from a bag), it cannot "magically" skip steps to end up chopped, ground, or cooked later. You must explicitly track its physical journey. Do not selectively show the chopping of only one ingredient (like onions) and ignore the others. Every key ingredient introduced must have its own dedicated 3-step action (Washing -> Prep -> Cooking) shown on screen.
    - **Hero Produce Source Rule & Lush Green Farm Harvest:** Any fruit or vegetable named in the dish title or major food payoff must receive a visible source beat before kitchen prep. You MUST include a dedicated mid-shot or wide-shot showing a lush green backyard farm or vibrant natural environment during this harvest beat. Show the character physically interacting with the lush green crops. Then show the same item continuing into washing, cutting, and cooking. Do not let a hero ingredient first appear magically on a brass plate or cutting board.
    - **Individual Produce Pre -> Action -> Post Rule:** Washing, peeling, cutting, and transferring fruits/vegetables must not be written as a compressed list where one item appears and another magically replaces it. For each important fruit/vegetable, show its own complete mini-chain inside the prompt or sub-shot: `pre/setup` (the specific item is picked up from basket/soil/bowl) -> `action` (water runs over it, hand rotates it, mud/sap/grit releases, knife peels/cuts it) -> `post/result` (the same item is placed into the clean bowl/cutting board/pot). Only after that result may the next item enter frame. If the dish has many vegetables, add more micro-shots or extend the runtime rather than compressing them into one magical washing/cutting montage.
@@ -251,7 +256,7 @@ Before any title, thumbnail, description, hashtag set, backend tag set, pinned c
 1. **Title Gate - Three-Lane Pack:** Every final output must include 6 A/B title candidates across exactly three lanes: Broad Shorts Feed Curiosity (2), Subscriber Emotional Story (2), and Search/Identity Hybrid (2). The Recommended Upload Title must name its chosen lane and why. Fail if the title is dish-only, emotion-only, clickbait, too regional without global descriptor, overstuffed with emoji, or reveals the full ending.
 2. **Title Promise Match Gate:** The Recommended Upload Title must match the thumbnail, frame 1, first 3 seconds, and first 30 seconds. If the title promises a dish, ingredient, weather, relationship, object, or emotional question that is not visible early, it fails.
 3. **Global Search Clarity Gate:** Title and first 180 description characters must contain one exact primary keyword, one globally legible dish/category descriptor, one channel identity cluster (`Ghibli style`, `Indian village cooking`, or `ASMR cooking`), and one emotional/story signal.
-4. **Thumbnail Gate:** Thumbnail prompt must show active food/cooking/eating or active human-food connection, one emotional object/question, clear dish/category signal, 4-5 separable color signals, and no text dependency. Fail if it is landscape, face-only, finished-dish-only with no story, story-prop-only with no food, too dark, too tiny, or cluttered.
+4. **Thumbnail Gate:** Thumbnail prompt must show active food/cooking/eating or active human-food connection, one emotional object/question, clear dish/category signal, at least five separable color signals, vivid high contrast, and no text dependency. The default target is a bright, positive, beautiful colorful YouTube Shorts grid cover: gorgeous/handsome expressive Indian characters, warm family/village emotion, large appetizing food in the foreground, lush or region-truthfully vibrant background, saturated costume contrast, glowing steam/light, and clean phone-readable composition. Use cheerful daylight, golden-hour warmth, bright courtyard light, or cozy lantern/chulha glow with visible saturated colors; do not default to dark cinematic mood. Fail if it is landscape, face-only, finished-dish-only with no story, story-prop-only with no food, too dark, too tiny, dull beige/brown, low contrast, cluttered, emotionally cold, grey/blue gloomy, over-shadowed, or visually less attractive than a premium family-food anime thumbnail grid.
 5. **Description Gate:** The first 180 characters must be a search-readable sentence, not emoji-first mood copy. It must contain the primary keyword, exact dish or global dish descriptor, story hook, and format identity. The full description must stay unique to the video and must not keyword-stuff.
 6. **Hashtag Gate:** Use 5-8 strong hashtags. Start with `#shorts`, then mix format, visual identity, category, dish, and true mood/season. Do not use 15 weak hashtags, unrelated trending tags, or region-only tags that hide the global food category.
 7. **Backend Tag Gate:** Backend tags are support, not the main discovery engine. Use them for exact title phrase, dish spellings/misspellings, dish variant, `ghibli style cooking`, `ghibli style indian food`, `indian village cooking`, `asmr cooking`, mood/season, and wrong-spelling variants. Keep under 500 characters and do not rely on backend tags to rescue weak title/thumbnail/description.
@@ -795,12 +800,14 @@ Check out our channel playlist for more cozy Ghibli-style cooking loops and trad
 ### High-CTR Viral Thumbnail Image Prompts (MANDATORY REQUIREMENT)
 Every completed script production bundle MUST include copyable, standalone Thumbnail Image Generation Prompts in both **9:16 (Vertical Shorts Feed)** and **16:9 (Horizontal Video)** aspect ratios.
 
-Thumbnail prompts must be hyper-engaging, colorful, lush-green, and high-contrast:
-- **Composition:** Active food/cooking/eating or active human-food connection, high visual intrigue, appetite appeal peak (e.g. steam rising from charred leaf, cheese pull, oil sizzle over glowing embers), and one emotional object/question.
-- **5-Color High Contrast Palette:** Moody environment background color, lush emerald natural foliage, glowing amber heat/light, rich dish color pop, and character costume contrast.
+Thumbnail prompts must be hyper-engaging, colorful, lush-green or region-truthfully vibrant, bright-positive, high-contrast, and at least 90 words each:
+- **Shorts Grid Beauty Lock:** Default to a bright, positive, beautiful colorful family-food anime thumbnail like a high-performing Shorts grid tile: expressive gorgeous/handsome Indian faces, warm smiles or clear emotional gaze, vibrant sarees/kurtas/odhnis, lush village greenery or vivid regional backdrop, bright food foreground, steam/glow, clean painterly linework, and a joyful/cozy emotional read. Use pure macro food only when it is more clickable than showing people.
+- **Composition:** Active food/cooking/eating or active human-food connection, high visual intrigue, appetite appeal peak (e.g. steam rising from charred leaf, cheese pull, oil sizzle over glowing embers), one emotional object/question, and foreground/midground/background separation that remains readable as a tiny phone thumbnail. Prefer 1-3 visible people arranged around or behind the food when it strengthens warmth and click appeal; never let faces shrink the food.
+- **Positive Brightness Palette:** Use cheerful daylight, golden-hour warmth, bright courtyard light, glowing kitchen steam, or warm chulha/lantern glow that keeps faces and food clearly visible. The frame must feel happy, inviting, lively, and colorful, not dark, sad, grey, moody, or over-shadowed.
+- **5-Color High Contrast Palette:** Bright sky/courtyard or warm glowing background color, lush emerald natural foliage or a truthful regional nature color, glowing amber heat/light, rich dish color pop, character costume contrast, plus one vivid non-green accent such as turquoise door paint, ruby chilli oil, marigold cloth, brass shine, cobalt enamel, vermilion thread, royal blue sari, coral/pink dupatta, or saffron odhni.
 - **Promise Match:** Thumbnail must truthfully match the Recommended Upload Title, frame 1, first 3 seconds, and first 30 seconds.
 - **Identity Locks:** Must repeat full `@` tag anchors, age-appropriate beauty locks, full hair/beard locks, and environment locks in premium painterly 2D Ghibli anime watercolor style.
-- **No Text Overlay:** Keep thumbnail image prompts free of embedded text so AI image generators create clean art keyframes.
+- **Negative Guardrails:** Keep thumbnail image prompts free of embedded text so AI image generators create clean art keyframes; explicitly reject dull beige/brown monotone, low contrast, dark unreadable frames, grey/blue gloomy lighting, moody cinematic shadows, over-shadowed faces, face-only frames, prop-only frames, passive scenery, cold emotionless faces, plain average faces, muddy food, tiny food, photorealism, 3D CGI, Pixar, DreamWorks, and Disney 3D.
 
 ### Hashtag Rules
 - Use 5-8 strong hashtags, not 15 weak ones.
@@ -824,6 +831,8 @@ Before finalizing metadata, include this checklist and make every item pass:
 - [ ] Opening seconds contain a feed-readable village/home/food-story frame without forcing a finished-dish preview.
 - [ ] First 10 seconds follow the anti-drop chain: active visual curiosity -> tactile ASMR hook -> emotional question.
 - [ ] Planned ASMR Spike Map includes 2-3 timestamped spike moments with macro visual, foreground ASMR transient, and background ambience.
+- [ ] B-Roll Editorial Strategy Map passes: every suggested insert has placement, purpose, food/story connection, character use if any, duration, sound layer, use-only-if, and remove-if; unused blocks say `none - main action stronger`.
+- [ ] Physical Silent Story Proof Table passes: visible problem by 0:03, physical clue by 0:08, pressure/obstacle by 0:15, complication/reversal/choice before 0:30, changed ending state, and named must-watch engine are all physically understandable without words.
 - [ ] Food Selection Performance Scorecard passes: selected veg dish/full meal has 8+/10 overall, 8+/10 frame-1 crave, 8+/10 food-story causality, and a clear hero crave item.
 - [ ] Food Discovery Pool evidence is present when inherited from Workflow L: rank among 30-40 researched candidates, category lane, and proof the dish was not chosen from examples/defaults.
 - [ ] No recipe-tutorial keywords are used in backend tags.
@@ -859,20 +868,25 @@ Use only the blocks the selected story earns. Blocks 9-12 are not interchangeabl
 ## STEP 5 - Mandatory Scene Rules
 - Every visible character must be Indian and described with the beauty standard required by the Global Hard Rules.
 - Every visible character and every style lock must use the Premium Painterly 2D Anime Beauty Lock, not a flat 90s look and not Pixar/3D CGI: beautiful hand-drawn Indian facial design, attractive elegant features, luminous painted skin, detailed textile folds, and explicit anti-CGI negatives.
+- The `Character Consistency Sheets` section must be production-grade, not a short paragraph. Every named character must have a gorgeous/handsome vibrant identity lock with face geometry, eyes, eyebrows, nose, lips, cheekbones, jawline, skin glow, hairstyle, body build, posture, exact outfit fabric/colors, jewelry/accessories, footwear, hand-only identifiers, expression range, regional phenotype, premium painterly 2D anime beauty lock, and negative drift guardrails. If a character sheet could still generate a plain, dull, generic, average, flat, non-Indian, or low-detail face, the final script fails before copyable blocks.
+- The `Feed Thumbnail / First-Frame Plan` and metadata thumbnail prompt must be a full premium image-generation prompt, not a short note. It must be 9:16 Shorts-ready, high contrast, vibrant, colorful, phone-readable, appetite-forward, and built with foreground/midground/background separation, at least five visible color signals, one vivid non-green accent, exact food texture, active human-food action, clear story question, premium hand-painted 2D anime style, and negative prompts against text, low contrast, dull beige/brown monotone, photorealism, CGI, and passive scenery.
 - No spoken dialogue, no character speech, no subtitles unless the user explicitly asks for caption-story format.
 - The opening 3 seconds must obey the Stayed-to-Watch First-3-Second Split-Decision Rule: frame one must show active food/cooking/eating or active human action physically connected to the promised dish, with the dish proof feed-readable in the foreground or midground. By second 2 there must be a tactile ASMR impact; by second 3 there must be an emotional or food question. Do not begin with empty scenery, slow atmosphere, calm setup, a delayed establishing pan, a weather-only image, a passive prop, a tiny background food bowl, or context that only becomes interesting later.
 - The first 30 seconds must follow the Fail-Closed First-30-Second No-Skip Ladder, with the first 3 seconds treated as the decisive STW zone: 0-3s active food/story collision, 3-8s tactile food proof, 8-15s emotional cause, 15-22s first crave transformation or borrowed peak, and 22-30s unresolved choice, second food spike, or payoff tease. Design this zone specifically to avoid the below-0.50 early relative-retention failure pattern and to keep the intro interesting through the 30-second mark.
 - Include a `Fail-Closed Retention Gate Report`, `Cold Viewer 3-Second Test`, and `First-30-Second No-Skip Ladder` before the copyable blocks. These sections must be concrete enough that an editor can verify the first 30 seconds without reading the whole script.
 - Include a `Village Detail Function Report` before the copyable blocks. Every village-life cue before 30s must be listed with its job, food/story connection, remove-if condition, and pass/fail result.
 - Include a `Silent Story Proof Table` before the copyable blocks. It must prove that a muted viewer can understand the story beat-by-beat through visible clues, food causality, object state changes, and embodied acceptance. Any row marked Fail requires rewriting the beat before output.
+- Include a `Physical Silent Story Proof Table` before the copyable blocks. It must prove the story has a visible problem, physical clue, food-linked response, complication/reversal/choice before 30s, and changed ending state. Any row marked Fail requires rebuilding the premise, not merely rewriting the narration.
 - Include a `Seasonal ASMR Continuity Map` before the copyable blocks. It must prove the chosen season/time/region has a continuous sound identity even when there is no monsoon rain, and every main block has foreground, midground, and background sound layers.
 - Include a `Planned ASMR Spike Map` before the copyable blocks with 2-3 likely rewatch-spike moments, preferably around 15-22s, 22-30s, 65-75s, and the final payoff. Each spike must state the macro visual, foreground ASMR transient, and background ambience.
+- Include a `B-Roll Editorial Strategy Map` before the copyable blocks. It must tell the editor where B-roll helps, what exact insert to use, whether another character helps, what retention/story/ASMR job it performs, and when to remove it. If a block is stronger without B-roll, explicitly write `none - main action stronger` rather than inventing filler.
 - Include a `Feed Thumbnail / First-Frame Plan` before the copyable blocks describing the exact opening frame that should read clearly in the Shorts feed: active food/cooking/eating or active human action physically connected to the promised dish, visible food proof in foreground or midground, the story's physical clue or active relationship question, the correct village/home/season cue, and the premium painterly style cue. A finished-dish preview is optional; passive background food is not enough.
 - Include one separate `Optional Editor Intercut Block - Environmental/Nature Hooks` after the main copyable story blocks. It must contain 6-7 extra insert prompts, not fewer and not more, designed for final edit placement between story blocks. These prompts must match the exact same region, season, weather, time-of-day progression, house/village environment, color palette, premium painterly 2D anime style, and emotional tone. Each insert must include suggested placement, why it fits there, one visible environmental/village/nature motion, foreground ASMR, background ambience, and the same no-speech ending clause. Do not write inserts that feel like unrelated stock scenery.
 - Pacing must follow the Global Hard Rule's Director-Paced Microshot Binding: medium to medium-high by default, food/action/labor beats usually 1.5-2.5s, active story beats usually 2.0-3.5s, emotional breathers only when motion, sound texture, and story value keep them alive. No slow/static/padded sub-shots.
 - Blocks covering roughly 30s-50s must follow the Middle-Retention Acceleration Rule: tighten the visual edit rhythm, use 5-7 meaningful micro-shots per active middle block when feasible, and make every cut add new food transformation, emotional evidence, object callback, or village-life motion. Do not let the middle become a slow-burn ASMR plateau.
 - Every story-bearing block must advance evidence, trigger, resistance, food repair, choice, acceptance, or object transformation. Do not force a visible care gesture into every block; sourcing, resistance, solitude, receiver behavior, and environmental consequence may carry the story when appropriate. Every block must still include a coherent village/home/environment sound layer.
 - Every main story block must include the Per-Block Story-Retention Contract before its sub-shots: detailed block narration, viewer curiosity question, retention job, food/story state change, food crave beat, village detail contract, emotion proof, character lock checksum, environment lock checksum, loop forward, dips prevention check, and block fail state.
+- The main production blocks must be delivered inside one copy-pasteable fenced markdown section named `Copyable Production Blocks`. Use four backticks for the outer fence (````md) so the whole block section can be copied cleanly as markdown. Do not leave final blocks as loose prose outside the fence.
 - The dish must be shown through real process continuity: sourcing/washing/prepping/cooking/plating/eating.
 - **Visual Logic Continuity:** Be extremely mindful of logic details in AI animations. Do not swap ingredients mid-shot (e.g., rice turning into samosas). Keep the transition of ingredients from raw to cooked logically consistent.
 - Any hero fruit or vegetable in the dish name or payoff must have a visible source/harvest beat before kitchen prep, including non-green produce such as baingan, brinjal, pumpkin, potato, tomato, onion, banana, mango, coconut, jackfruit, or bottle gourd.
@@ -908,11 +922,14 @@ The final saved `.md` file must be a complete production bundle. Do not deliver 
 - `Sub-Shot Count Plan`
 - `Village Detail Function Report`
 - `Silent Story Proof Table`
+- `Physical Silent Story Proof Table`
 - `Seasonal ASMR Continuity Map`
 - `Food Selection Performance Scorecard`
 - `Planned ASMR Spike Map`
+- `B-Roll Editorial Strategy Map`
 - `Feed Thumbnail / First-Frame Plan`
 - `Non-Negotiable Prompt Descriptiveness Lock`
+- `Copyable Production Blocks`
 - `Video Generation Prompts`
 - `Sound Design`
 - `Retention Reason`
@@ -925,6 +942,29 @@ The final saved `.md` file must be a complete production bundle. Do not deliver 
 - `Final Consistency Audit`
 
 The `Complete YouTube Metadata Pack` must include the Recommended Upload Title, 6 A/B title candidates split into Broad Shorts Feed Curiosity (2), Subscriber Emotional Story (2), and Search/Identity Hybrid (2), primary keyword, first-180-character description signal, full description, backend tags under 500 characters, 5-8 hashtags, pinned comment, 3 creator reply starters, and wrong-audience avoidance notes. It must obey the Metadata System above, including one dish only, no tutorial/review misrouting unless explicitly requested, and the Comment Trigger Contract below.
+
+The `Character Consistency Sheets` section must use this mini-format for every named recurring person:
+```md
+## Character Consistency Sheets
+
+### @Name
+**Role & Relationship Function:** [caregiver/receiver/elder/partner/etc. + what story job they perform]
+**Beauty Descriptor:** [super beautiful Indian woman / extremely handsome Indian man / extremely charming and beautiful Indian youth / dignified beautiful Indian elder + region]
+**Age, Build, and Posture:** [exact age range, height/build, posture, gait, body-language anchor]
+**Regional Phenotype & Skin Glow:** [specific region/community visual identity, warm luminous skin tone, painterly skin shading]
+**Face Geometry:** [face shape, cheekbones, jawline, chin, forehead, profile]
+**Eyes, Brows, Nose, Lips:** [exact eye shape/color, eyebrow shape, nose bridge/tip, lip shape; no generic face]
+**Hair & Grooming:** [hair texture, style, parting/braid/bun/beard/moustache; fixed across all prompts]
+**Exact Outfit Lock:** [garment names, fabric, pattern, colors, wear state, drape/folds]
+**Jewelry, Accessories, Footwear:** [all recurring visible items and where they sit]
+**Hand-Only Identifiers:** [skin tone, sleeve edge, bangles/ring/thread/scars/tool grip so hand shots keep identity]
+**Expression & Emotion Range:** [3-5 visible expressions/postures this character may use without drifting]
+**Premium Painterly 2D Anime Lock:** [gorgeous/handsome vibrant Indian face, elegant regional features, luminous watercolor skin, detailed textile folds, visible ink-and-paint linework, rich saturated color]
+**Negative Drift Guardrails:** no plain/average/generic face, no dull clothing, no flat 90s anime, no non-Indian features, no photorealism, no 3D CGI, no Pixar/DreamWorks/Disney 3D, no glossy plastic skin, no changed hairstyle, no missing accessories.
+**Recurring Prompt Checksum:** [one compact sentence that must be copied into every visible-person Base Image Prompt and Video Gen Prompt]
+```
+
+Any character sheet under 120 words for a main character fails. Supporting/background characters may be shorter, but must still preserve Indian regional identity, beauty standard, clothing palette, and no-speech behavior.
 
 The `Color Script & Beauty Palette Lock` must use this mini-format:
 ```md
@@ -959,6 +999,11 @@ The `Fail-Closed Retention Gate Report` must use this mini-format:
 **Gate 11 - Seasonal ASMR Continuity Gate:** [Pass/Fail + every block has foreground food/action ASMR, midground human/village sound, and background seasonal bed matched to region/time/season]
 **Gate 12 - Comment Urge Gate:** [Pass/Fail + pinned comment asks exactly one easy, personal, globally answerable memory question tied to dish/object/relationship/ASMR motif]
 **Gate 13 - Food Selection Performance Gate:** [Pass/Fail + dish/full meal scores 8+/10 overall, 8+/10 frame-1 crave, and 8+/10 food-story causality or user-required override is stated]
+**Gate 14 - Emotional Desire & Felt Story Gate:** [Pass/Fail + named emotion lane, what the character wants today, what they fear losing or hope to prove, the food action that expresses it, and the embodied ending action that makes viewers feel it]
+**Gate 15 - Village Life Emotional Documentary Gate:** [Pass/Fail + if documentary-style, identify the living day/event, food/source proof by 0:08, first-30s state changes, and food-linked ending payoff; if not documentary-style, state "not applicable"]
+**Gate 16 - Current Festival & Seasonal Opportunity Gate:** [Pass/Fail + current/near event research checked, top ranked event opportunity if any, why used or rejected, and how it changes food/story/packaging/retention]
+**Gate 17 - B-Roll Editorial Strategy Gate:** [Pass/Fail + B-Roll Editorial Strategy Map included, every suggested insert has placement/purpose/food-story connection/use-only-if/remove-if, and any unused block states "none - main action stronger"]
+**Gate 18 - Physical Silent Drama Gate:** [Pass/Fail + visible problem by 0:03, physical clue by 0:08, food-linked response, complication/reversal/choice before 0:30, changed ending state, and named must-watch engine]
 ```
 
 The `Cold Viewer 3-Second Test` must use this mini-format:
@@ -1019,6 +1064,22 @@ Rules:
 - Food must repair, expose, test, transform, or give time for the exact visible story problem. If the same story works after removing the dish, fail.
 - Acceptance must be embodied through eating, serving, sharing, teaching, returning, using, repairing, carrying, opening, placing, or repeating a meaningful action. Smile-only, glance-only, tear-only, or held-plate-only acceptance fails.
 - No character may simply "look sad," "feel ashamed," "feel tired," or "remember" unless the shot shows the physical evidence that causes the emotion and the next visible action created by it.
+
+The `Physical Silent Story Proof Table` must use this mini-format:
+```md
+## Physical Silent Story Proof Table
+**Named Must-Watch Engine:** [visible dilemma / mistake / reversal / deadline / public or family pressure / practical obstacle / secret action / role switch / unexpected sacrifice / food rescue / choice with cost]
+**Internal-Emotion Rejection Check:** [Confirm the story does not depend on invisible noticing, remembering, feeling seen, missing old days, realizing, or narrated backstory.]
+
+| Beat | What viewer sees physically | What viewer understands without words | Food connection | Pass/Fail |
+|---|---|---|---|---|
+| 0-3s visible problem | [concrete action/problem in frame, not a mood] | [clear inference] | [dish/source proof visible] |  |
+| 3-8s physical clue | [object/body/food evidence] | [why it matters] | [food/source action] |  |
+| 8-15s pressure/obstacle | [practical or emotional pressure shown physically] | [what could go wrong] | [food starts becoming answer] |  |
+| 15-30s complication/reversal/choice | [new visible turn before 30s] | [why viewer must stay] | [food action escalates] |  |
+| Ending changed state | [changed object/person/food action] | [what changed emotionally] | [eating/serving/sharing/packing/teaching/returning proves it] |  |
+```
+If this table cannot be filled with visible actions a stranger can understand without narration, captions, dialogue, or cultural explanation, do not continue to copyable blocks. Rebuild the premise. Weak physical engines include "he notices," "she feels seen," "he remembers," "she misses," "they understand," "old promise returns," or "festival feeling" unless the screen shows a concrete problem, physical clue, choice, and changed ending state.
 
 The `Seasonal ASMR Continuity Map` must use this mini-format:
 ```md
@@ -1110,12 +1171,33 @@ The `Packaging Promise Gate Report` must use this mini-format:
 **Title Gate:** [Pass/Fail + chosen lane for Recommended Upload Title: Broad Shorts Feed Curiosity / Subscriber Emotional Story / Search Identity Hybrid]
 **Title Promise Match:** [Pass/Fail + exact match between title, thumbnail, frame 1, first 3 seconds, and first 30 seconds]
 **Global Search Clarity:** [Pass/Fail + primary keyword, global dish/category descriptor, channel identity cluster, emotional/story signal]
-**Thumbnail Gate:** [Pass/Fail + active food/human-food connection, emotional object/question, dish signal, 4-5 color signals, no text dependency]
+**Thumbnail Gate:** [Pass/Fail + active food/human-food connection, emotional object/question, dish signal, at least five visible color signals, high contrast, no text dependency]
 **Description Gate:** [Pass/Fail + first 180 characters contain primary keyword, dish/category, story hook, and format identity]
 **Hashtag Gate:** [Pass/Fail + 5-8 exact relevant hashtags covering format, identity, category, dish, and true mood/season]
 **Backend Tag Gate:** [Pass/Fail + under-500-character supportive tag stack with exact phrase, dish spellings, Ghibli/Indian village/ASMR, mood/season]
 **Global Suggestion Routing:** [Pass/Fail + routes to emotional Indian village cooking ASMR, not tutorial/review/vlog/generic animation]
 ```
+
+The `Feed Thumbnail / First-Frame Plan` must use this mini-format and must include a copyable premium image prompt:
+```md
+## Feed Thumbnail / First-Frame Plan
+**Shorts Grid Beauty Lock:** [How this thumbnail matches a beautiful colorful family-food anime Shorts grid: expressive gorgeous/handsome Indian faces if useful, bright food foreground, vibrant costumes, lush/region-vivid background, warm family emotion, clean painterly color]
+**Positive Brightness Palette:** [cheerful daylight / golden-hour warmth / bright courtyard light / glowing kitchen steam / warm chulha or lantern glow; explain why the frame feels happy, inviting, lively, and not dark or gloomy]
+**Thumbnail Story Question:** [one visual question a cold viewer understands instantly]
+**Active Food/Human-Food Action:** [exact hand/body/food action visible in the thumbnail; no passive plate-only or face-only frame]
+**Hero Food Texture:** [crack, steam, ghee shine, sauce pour, puff, crisp edge, spoon lift, tearing, bubbling, grinding, etc.]
+**People & Emotion Composition:** [0-3 visible people, their beauty descriptors, expression/gaze, and how they create warmth without shrinking the food]
+**Foreground:** [largest readable object/action, with color]
+**Midground:** [character/action/story object, with color]
+**Background:** [village/home/season cue, with color]
+**Five Visible Color Signals:** [food/object + costume/tool + nature + house/door/textile/prop + light/metal/steam contrast]
+**Vivid Non-Green Accent:** [turquoise door, ruby chilli oil, marigold cloth, cobalt enamel, brass shine, vermilion thread, etc.]
+**Phone-Readability Check:** [why it works as a tiny Shorts feed image]
+**Thumbnail Negative Guardrails:** no text, no logo, no dull beige/brown monotone, no low contrast, no dark unreadable frame, no grey/blue gloomy lighting, no moody cinematic shadows, no over-shadowed faces, no passive scenery, no face-only frame, no prop-only frame, no cold emotionless faces, no plain average faces, no muddy food, no tiny food, no photorealism, no 3D CGI, no Pixar/DreamWorks/Disney 3D.
+**Thumbnail Image Gen Prompt:** 9:16 vertical Shorts thumbnail, bright positive beautiful colorful family-food anime Shorts grid cover, [one vivid sentence naming exact Indian dish and active food/human-food action], [expressive gorgeous/handsome Indian character faces and warm family/village emotion if useful], [cheerful daylight or golden-hour warmth or bright courtyard light or warm glowing kitchen steam], [foreground/midground/background color separation], [five color signals], [vivid non-green accent], [appetite texture], [visible story question], bright food foreground, vibrant saree/kurta/odhni costume contrast, lush or region-truthfully vibrant village background, glowing steam and warm light, premium hand-painted 2D anime, rich saturated watercolor-and-gouache, luminous highlights, clean bright painted shadows, clean high-contrast phone-readable composition, no text, no logo, no photorealism, no 3D CGI, no Pixar, no Disney 3D, no dull beige/brown monotone, no low contrast, no dark gloomy frame, no moody cinematic shadows, no passive scenery, no plain faces, no tiny food.
+```
+
+If the thumbnail prompt is under 90 words, lacks active food/human-food action, lacks five visible color signals, lacks the Shorts Grid Beauty Lock, lacks the Positive Brightness Palette, has dull/plain faces, or could be mistaken for a passive food poster, it fails and must be regenerated.
 
 The `Packaging Analytics Rewrite Table` must be included inside the `Packaging Promise Gate Report`:
 ```md
@@ -1160,6 +1242,20 @@ Every video prompt must end with:
 ```md
 no dialogue, no speech, characters do not talk, no subtitles, no voiceover.
 ```
+
+The `Copyable Production Blocks` section must wrap all main story blocks in one outer four-backtick markdown fence so the user can click/copy the full production section cleanly:
+````md
+## Copyable Production Blocks
+```md
+### Block 1 (00:00-00:10) - [Block Title]
+[all required block fields and sub-shots]
+
+### Block 2 (00:10-00:20) - [Block Title]
+[all required block fields and sub-shots]
+```
+````
+
+Do not place the final production blocks only as ordinary loose markdown outside this section. The copyable fenced section must preserve headings, bold fields, shot labels, base image prompts, video generation prompts, silent story proof, and ASMR sound design exactly as markdown.
 
 The `Sub-Shot Count Plan` must use this mini-format before copyable blocks:
 ```md
@@ -1224,6 +1320,22 @@ Video Generation Prompt: [1.5-3.0s standalone prompt with exact region, season, 
 Sound Design: Foreground: [specific nature/village/texture sound]. Midground: [specific human/village-world continuity sound if present, or "none needed for this insert"]. Background: [same season-specific film ambience continuing underneath; if not monsoon, no default rain].
 ```
 
+The `B-Roll Editorial Strategy Map` must use this mini-format:
+```md
+## B-Roll Editorial Strategy Map
+| Block | Suggested Placement | B-Roll Type | Suggested Visual | Purpose | Food/Story Connection | Character Use | Duration | Sound Layer | Use Only If | Remove If |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Block 1 | none / after Shot 1B / between Shot 1C and Shot 1D | food-source / parallel character / emotional reaction / environment / wait-time mask / transition | [specific visible action, not generic scenery] | STW / retention reset / wait-time mask / emotional breath / ASMR spike / silent story clarity / source continuity | [exact connection to dish, source, story object, relationship action, practical pressure, or payoff] | [none / spouse / family member / neighbor / vendor / worker / youngster; not mandatory] | [1.5-4s] | [foreground action sound + midground world sound + background seasonal bed] | [exact edit condition where it improves the block] | [decorative failure condition that means cut it] |
+```
+
+B-roll rules:
+- B-roll is recommended strategically, not automatically. If the main food/story action is stronger, write `none - main action stronger`.
+- Another character may appear only if their action changes story state, food/source state, practical pressure, relationship behavior, emotional evidence, wait-time masking, or retention rhythm. Do not add spouse/husband/wife/family presence just for romance, cuteness, or filler.
+- Before 0:08, B-roll must include active food proof, food-source proof, or a physically connected action that makes the promised dish clearer.
+- During cooking waits, use B-roll to make real time feel earned without magical skips.
+- Every B-roll suggestion must match the same region, season, palette, character locks if visible, no-speech rule, and foreground/midground/background ASMR bed.
+- Every B-roll row must have a `Use Only If` and `Remove If` condition so the editor can cut weak inserts without harming the story.
+
 Every completed Workflow J script must include a `Non-Negotiable Prompt Descriptiveness Lock` section before the copyable blocks, stating that each prompt is standalone and must explicitly include camera framing, visible character identity/clothing, exact body posture, hand mechanics, object placement, regional home/kitchen details, weather state, food texture, action sequence, visible before-and-after change, and anti-speech clause.
 
 ## STEP 7 - Subscriber Conversion Audit
@@ -1234,7 +1346,7 @@ Before finalizing, answer and fix any "no":
 - Does the metadata include 6 A/B title candidates across Broad Shorts Feed Curiosity, Subscriber Emotional Story, and Search/Identity Hybrid, plus one Recommended Upload Title with audience-route reasoning?
 - Does the Recommended Upload Title preserve a curiosity gap without misleading the viewer or revealing the entire story?
 - Does the Packaging Promise Gate Report prove the Recommended Upload Title, thumbnail prompt, frame 1, first 3 seconds, first 30 seconds, and first 180 description characters all promise the same video?
-- Does the thumbnail prompt show active food/cooking/eating or active human-food connection, one emotional object/question, clear dish/category signal, 4-5 separable color signals, and no text dependency?
+- Does the thumbnail prompt use the full `Feed Thumbnail / First-Frame Plan` mini-format, include a 90+ word `Thumbnail Image Gen Prompt`, Shorts Grid Beauty Lock, Positive Brightness Palette, active food/human-food action, hero food texture, expressive gorgeous/handsome Indian faces when useful, warm family/village emotion, foreground/midground/background separation, at least five visible color signals, one vivid non-green accent, high contrast, no text dependency, and negative guardrails against dull color, gloomy lighting, moody cinematic shadows, plain faces, tiny food, photorealism, CGI, and passive scenery?
 - Does the first 180-character description signal include the primary keyword, global dish/category descriptor, channel identity cluster, and story signal before emojis or atmospheric prose?
 - Do hashtags stay at 5-8 relevant tags and avoid unrelated trending, region-only, or tag-pile behavior?
 - Do backend tags stay under 500 characters and support exact phrase, dish spellings, Ghibli/Indian village/ASMR identity, and mood/season without pretending tags are the main discovery engine?
@@ -1251,13 +1363,20 @@ Before finalizing, answer and fix any "no":
 - Does every cooking action follow the selected coherent variant without invented ingredients, reordered steps, missing required preparation, or incompatible regional mixing?
 - Are verified cultural facts clearly separated from fictional story elements, with source conflicts and research-driven changes disclosed?
 - Does the final `.md` include the Complete YouTube Metadata Pack, Upload Audit Checklist, Character Consistency Sheets, Copyable Character Sheet Generation Prompt, and User-Provided Character Sheet Integration Rule?
+- Do all main Character Consistency Sheets pass the production-grade beauty/detail gate: gorgeous/handsome vibrant Indian identity, detailed face geometry, eyes/brows/nose/lips, hairstyle, outfit fabric/colors, jewelry/accessories, hand identifiers, regional phenotype, premium painterly 2D anime lock, and negative drift guardrails?
+- Are all main character sheets at least 120 words each, and would they prevent a plain, dull, generic, average, flat, non-Indian, or low-detail face?
 - Does the final `.md` include a Sub-Shot Count Plan proving every 10-second block has 4-6 visible sub-shots, every 20-second block has 8-12 visible sub-shots, and every extended sub-shot above 2.5s has a clear feasibility reason?
+- Does the final `.md` include `Copyable Production Blocks` with all main blocks inside one fenced markdown section using an outer four-backtick fence, so the user can click/copy the full production block markdown cleanly?
 - Does the final `.md` include the Color Script & Beauty Palette Lock with whole-film colors, accent colors, lighting color plan, food color pop plan, costume colors, house/courtyard colors, memory object color lock, and per-block color beat map?
 - Does every block include a Color Pop & Beauty Beat with foreground/midground/background color separation, food/object color highlight, costume/prop accent, and lighting color temperature?
 - Does the final `.md` include a Village Detail Function Report covering every tractor, bird, animal, field, cart, hand pump, smoke, rain, lantern, crop, pond, or tool cue before 30s?
 - Does the final `.md` include a Silent Story Proof Table covering 0-3s, 3-8s, 8-15s, 15-22s, 22-30s, every main block after 30s, and the ending?
+- Does the final `.md` include a Physical Silent Story Proof Table with a named must-watch engine, visible problem by 0:03, physical clue by 0:08, pressure/obstacle by 0:15, complication/reversal/choice before 0:30, and changed ending state?
+- Does the story avoid depending on invisible noticing, remembering, feeling seen, missing old days, realizing, or narrated backstory unless the screen shows physical evidence, action consequence, and a changed ending state?
 - Does the final `.md` include a Seasonal ASMR Continuity Map with a specific season/time/region sound identity, primary background bed, sound motif loop, and foreground/midground/background sound layers for every main block?
 - Does the final `.md` include a Food Selection Performance Scorecard scoring frame-1 crave, global readability, texture transformations, color contrast, food-story causality, full-meal satisfaction, search/suggestion value, ASMR sound value, novelty, and production reliability?
+- Does the final `.md` include a B-Roll Editorial Strategy Map that marks every block as either a purposeful B-roll opportunity or `none - main action stronger`, and does every suggested insert list placement, purpose, food/story connection, character use if any, duration, sound layer, use-only-if, and remove-if?
+- If spouse, family, neighbor, vendor, worker, or youngster B-roll appears, does it improve story clarity, retention, STW, wait-time masking, food/source continuity, emotional evidence, or ASMR texture instead of functioning as filler?
 - Does the selected dish/full meal score 8+/10 overall, 8+/10 on frame-1 crave, and 8+/10 on food-story causality, or clearly state a user-required override and upgrade plan?
 - If the concept came through Workflow L, does it preserve the Food Discovery Pool Rank, Food Category Lane, and Research-Backed Food Freshness proof so the dish was not chosen from examples/defaults?
 - If the food is veg or soft/subtle, has it been upgraded with a legitimate texture companion or complete meal context without confusing the one-dish metadata target?
@@ -1283,7 +1402,11 @@ Before finalizing, answer and fix any "no":
 - If live research was unavailable, did the workflow stop for explicit fallback approval and avoid claiming the result was researched or authentic?
 - Is there a recurring family-story pattern that could become a series?
 - Would the viewer want another story from the same home/family world?
+- Does the final story pass the Emotional Desire & Felt Story Gate: named primary emotion lane, visible want today, visible fear/hope, food action expressing the feeling, and embodied ending payoff stronger than a routine object return?
+- If the story is documentary-style or hybrid, does it pass the Village Life Emotional Documentary Gate: living day/event, practical pressure, active village-world motion, food/source proof by 0:08, first-30s state changes every 2-3 seconds, and food-linked embodied payoff without becoming scenery-only or travel-vlog-like?
+- If the story uses or rejects a current/near festival or seasonal event, does it pass the Current Festival & Seasonal Opportunity Gate: current date checked, next 0-60 day event pool researched, exact event date/range and sources recorded, impact ranked, and event used only if it improves food/story/title/thumbnail/comments/retention?
 - Would a viewer understand the exact emotion, the food's role, and the story with sound off and no words; if not, revise using the Silent Story & Emotion Legibility Audit.
+- Would the story still be interesting if the viewer skipped all prose narration and watched only the physical problem, clue, obstacle, choice, food response, and changed ending state?
 - Does the description avoid "vegetarian only" if the dish can include fish/chicken/egg?
 - Does the ending make the channel feel warm enough to subscribe to, not just watch once?
 - Do the 30s-50s blocks avoid a slow-burn ASMR plateau by adding faster visual edits, new food transformations, emotional evidence, and retention resets?
@@ -1354,7 +1477,7 @@ If the request is actually discovery, do not use a separate Workflow K option sc
 ## STEP 3 - Blueprint Output Format
 If in Mode B, generate these sections:
 
-1. **Story Core:** Theme, emotional promise, relationship, caregiver and receiver roles, emotional story engine, specific past event, physical evidence, present-day trigger, unspoken wound/care need, emotional resistance or difficult choice, weather/time, region, dish, exact food-repair action, memory-object identity and transformation, embodied receiver acceptance, ending emotional tone, final payoff, loop image, and one-sentence silent audience test.
+1. **Story Core:** Theme, story mode, emotional promise, primary emotion lane, felt desire proof, relationship or village-world group, caregiver and receiver roles if applicable, emotional story engine, specific past event or living day/event, physical evidence or practical pressure, present-day trigger, unspoken wound/care need, emotional resistance or difficult choice, weather/time, region, dish, exact food-repair action or food journey through the day, memory-object identity and transformation or documentary recurring motif, embodied receiver/community acceptance, ending emotional tone, final payoff, loop image, and one-sentence silent audience test.
 1A. **Story-DNA Preservation Check:** Reproduce the thirteen locked handoff fields and state whether each was inherited from Workflow L/user input or completed because it was missing. Do not silently alter an approved value.
 2. **Channel Positioning Fix:** Explain how this idea supports "Indian village food stories that feel like home" instead of dish-only ASMR.
 3. **Research Basis Used:** For every source, include source title, named author/institution when available, direct link, access date, fact used, and the blueprint decision changed by that fact. Separate verified facts from fictional story elements.
@@ -1384,6 +1507,10 @@ If in Mode B, generate these sections:
 5B. **Silent Story Legibility Map:** Plan the locked silent narrator object and its opening, middle, and ending state. Then map 0-3s, 3-8s, 8-15s, 15-22s, 22-30s, each later main block, and the ending as `visual clue -> viewer inference -> food connection -> object state change -> pass/fail`. Reject any beat where the viewer needs captions, narration, dialogue, backstory prose, or cultural explanation to understand the problem, desire, food role, or acceptance action.
 5C. **Food Selection Performance Plan:** Before locking the dish, complete the Food Selection Performance Scorecard. If the user asks veg, score veg dishes and full meals by frame-1 crave, global readability, texture transformations, color contrast, food-story causality, full-meal satisfaction, search/suggestion value, ASMR sound value, novelty, and production reliability. Reject any dish below 8/10 overall, below 8/10 on frame-1 crave, or below 8/10 on food-story causality unless user-required. Prefer a hero crave item plus complete meal context when it strengthens global appetite without confusing metadata.
 5D. **Food Discovery Pool Verification:** If Workflow K receives a concept without a Food Discovery Pool Rank, Food Category Lane, and Research-Backed Food Freshness note from Workflow L, pause dish lock and privately build the missing 30-40 item food opportunity pool first. Do not accept a repeated/default dish or an example dish unless it wins through fresh source-backed scoring against stronger veg/full-meal alternatives.
+5E. **Emotional Desire Verification:** If Workflow K receives a concept without Primary Emotion Lane and Felt Desire Proof, pause blueprint lock and repair the premise before planning blocks. State what the character wants today, what they fear losing or hope to prove, what visible food action expresses the emotion, and what embodied ending action makes the viewer feel joy, pride, belonging, relief, playful mischief, celebration, tenderness, nostalgia, dignity, trust, reunion, or bittersweet acceptance.
+5F. **Village Life Documentary Verification:** If the selected concept uses Village Life Emotional Documentary Mode or resembles stormy village life, harvest-to-table, market-to-home, field-work meal, festival-prep, roof-leak kitchen, community meal, or cozy rainy day routine, preserve that mode instead of forcing it into an old-object wound. Plan the living day/event, practical pressure, food/source proof by 0:08, village labor/routine state changes every 2-3 seconds before 30s, food journey through the day, and food-linked embodied payoff. Reject documentary mode if it becomes scenery-only, weather-only, travel-vlog, labor montage, or food appears too late.
+5G. **Current Festival & Seasonal Opportunity Verification:** If Workflow L selected or mentioned a festival/current event, verify the exact date/range, region/community, associated foods/rituals, and source links before locking the blueprint. If Workflow L did not check current events, perform the 0-60 day event opportunity pool research before continuing. Use the event only if it improves food relevance, village activity, emotional desire, title/thumbnail promise, comments, and retention. Otherwise state `current event researched but rejected` and proceed with the stronger non-event concept.
+5H. **Physical Silent Drama Verification:** Before locking the blueprint, identify the story's named must-watch engine and fill a preliminary Physical Silent Story Proof: 0-3s visible problem, 3-8s physical clue, 8-15s pressure/obstacle, 15-30s complication/reversal/choice, and ending changed state. Reject or rebuild any premise whose drama is only "noticing," "remembering," "feeling seen," "missing old days," "realizing," "festival mood," or explained backstory. The viewer must be able to understand what is wrong, what could be lost, why the food matters, and what changed through physical action alone.
 6. **Food Journey Map:** Sourcing -> washing -> prep -> cooking -> plating -> serving -> eating, with no skipped key ingredient steps. If the dish uses leafy greens or green vegetables, list every important green vegetable/herb separately and assign a visible harvest/source beat for each one before washing/prep. For every major fruit/vegetable, also list the exact washing/prep mini-chain as `pre item pickup -> action wash/peel/cut -> post clean/prepped placement` so Workflow J cannot compress them into magical swaps.
 7. **First-30s Retention Ladder:** Plan the exact first-frame and first-3-second STW zone before the wider 30-second ladder: 0-3s active food/story collision, 3-8s tactile food proof, 8-15s emotional cause, 15-22s first crave transformation or borrowed peak, and 22-30s unresolved choice, second food spike, or payoff tease. This ladder must target replay/150% retention without claiming the metric is guaranteed, and it must be designed to avoid the below-0.50 early relative-retention pattern seen in weak Shorts.
 7A. **Cold Viewer 3-Second Test:** State the exact food category, tactile pleasure, and emotional/story question visible by second 3 on a muted phone screen. If any part is unclear, rebuild the hook before continuing.
@@ -1392,6 +1519,7 @@ If in Mode B, generate these sections:
 8. **Planned ASMR Spike Map:** Plan 2-3 likely rewatch spikes, preferably around 15-22s, 22-30s, 65-75s, and the final payoff. For each, state macro visual, foreground ASMR transient, and background ambience.
 9. **Feed Thumbnail / First-Frame Plan:** Specify the exact feed-readable first frame: active food/cooking/eating or active human action physically connected to the promised dish, visible food proof in the foreground or midground, the approved story's physical clue or active relationship question, active motion, a clear village/home/food-story category signal, the correct season/village cue, and premium painterly 2D anime style. Do not count tiny background food, passive cookware, landscape, weather, or doorway mood as the food proof.
 10. **Optional Editor Intercut Plan:** Plan 6-7 extra environmental/nature/village-life inserts that can be added during final edit. Each insert must list suggested placement, continuity reason, visible motion, foreground ASMR, and background ambience. These must belong to the same world and must not feel like unrelated scenery.
+10A. **B-Roll Editorial Strategy Map:** For every planned block, decide whether B-roll should be used, what exact insert would help, and why it improves the story. Include food-source, wait-time masking, parallel spouse/family/neighbor action, emotional reaction, village labor, environment, or transition B-roll only when it improves retention, STW, silent story clarity, cooking realism, food/source continuity, emotional breath, or ASMR texture. If a block is better without B-roll, state `none - main action stronger`. Every suggested insert must include placement, purpose, food/story connection, character use if any, duration, sound layer, use-only-if, and remove-if.
 11. **Macro Food Prep Close-Up Plan:** List the reference-video-style close-up/extreme-close-up food-prep shots that must appear: hands, tools, ingredient textures, water, spice, oil, steam, grinding, chopping, kneading, patting, pouring, sizzling, and the exact visible texture transformations. For produce washing/cutting, list one pre -> action -> post chain per important fruit/vegetable rather than grouping them in a single line.
 12. **Crave-Shot / Appetite Appeal Plan:** List the 2-3 food shots that should make viewers feel like eating, with timestamp target, macro visual, texture appeal, and ASMR cue.
 13. **All Green Vegetables Harvest Plan:** If greens are present, list every green vegetable/herb and the exact harvest/source image for it: field cut, courtyard pluck, roof-vine pick, market-basket selection, stored-bundle reveal, basket filling, and match-cut into washing/prep.
@@ -1512,6 +1640,7 @@ Before generating ideas, perform a live web research pass. "Research" means actu
 
 Research:
 - region-specific Indian village seasons, landscapes, household rhythms, and weather
+- current date context, upcoming 0-60 day Indian festivals, regional harvest calendars, school/work calendar moments, seasonal food occasions, and globally understandable current hooks that could improve timing, search, suggestion, comments, or emotional relevance
 - real family, food, hospitality, departure, harvest, school, work, festival, preservation, and caregiving customs relevant to the candidate regions
 - traditional dishes across veg, egg, fish, chicken, sweets, snacks, preserved foods, and drinks
 - village occupations, labor methods, household chores, markets, transport, water sources, and food-sharing practices
@@ -1524,6 +1653,7 @@ Source standards:
 - Avoid anonymous SEO recipe farms, scraped summaries, AI-generated pages, unsourced social reposts, and competitor story scripts.
 - Research cultural building blocks, not ready-made plots. Never copy an existing creator's story, sequence, title, emotional reveal, or memory object.
 - Record source title, direct link, access date, the specific fact used, and which concept decision it changed.
+- For current festivals/events, record the exact event date or date range, region/community, source title/link, access date, associated foods/rituals, whether it is upcoming/current/recent, and why it is or is not worth using for this batch.
 - Separate **Verified Cultural/Food Facts** from **Fictional Story Invention**. Never present an invented family event as a documented custom.
 
 Research-honesty fallback:
@@ -1561,12 +1691,22 @@ Before choosing a title, dish, weather, or retention device, build every concept
 
 `Specific Past Event -> Physical Evidence -> Present-Day Trigger -> Emotional Gap/Desire -> Food Repair Action -> Emotional Resistance or Difficult Choice -> Embodied Receiver Acceptance -> Transformed Memory Object -> Loop Image`
 
+This is not the only permitted story shape. The workflow must also consider a **Village Life Emotional Documentary** shape when it better serves warmth, retention, and the reference style:
+
+`Living Day/Event -> Food/Source Promise -> Village Labor/Routine Pressure -> Felt Human Desire -> Food Journey Through the Day -> Public/Home/Family Movement -> Shared Food Payoff -> Warm Loop Image`
+
+Use this mode for stormy village life, harvest days, field work, market trips, roof leaks, family workdays, festival preparation, school/work routines, neighbor help, community meals, cozy rainy home life, and beautiful labor-to-meal stories. It does not need one dominant old object, but it must still have a visible food-linked desire, practical pressure, state changes, and embodied food payoff. Do not turn this into a travel vlog, scenery reel, or labor montage; food/source proof must be readable by 0:08 and every pre-30s village beat must move food, labor, relationship, weather pressure, or viewer curiosity forward.
+
 ### Specific Lived-Incident First Gate
 Before any option title, dish-title pairing, or polished concept name is allowed, privately write a one-sentence lived incident in this exact checksum form:
 
 `In [specific year/season/day/event], [specific person] did [specific visible action] with/for [specific other person] using [specific object/food/tool], but [specific mistake/sacrifice/interruption/choice] happened; today [specific trigger] brings back [specific physical evidence], so [specific dish action] must repair/test/continue it, and acceptance is proven when [specific embodied action].`
 
-If this sentence cannot be filled with concrete nouns and visible actions, the concept fails before title generation. Do not title a vibe. Title the evidence.
+If this sentence cannot be filled with concrete nouns and visible actions, the concept fails before title generation, unless the concept is explicitly using Village Life Emotional Documentary Mode. In that case, use this documentary checksum instead:
+
+`On [specific day/season/weather/community event], [specific people] must complete [specific village labor/routine/journey] so [specific dish/meal] can be made/shared for [specific emotional reason], but [specific practical pressure] threatens it; the viewer stays because [first-frame food/source/action question], [0:08 food/source proof], [midpoint food/labor transformation], and [final embodied eating/serving/sharing/packing action] prove the day mattered.`
+
+Do not title a vibe. Title the evidence or the living day/event.
 
 Requirements:
 - **Specific Past Event:** Use one concrete incident, family habit, promise, embarrassment, sacrifice, departure, celebration, or unfinished ritual. Ban vague backstory such as "they shared many memories" or "she misses childhood."
@@ -1574,6 +1714,7 @@ Requirements:
 - **Prop-First Penalty:** A premise is prop-first when the title, opening, and story can be summarized as "old object + emotion + dish." Generic vessels, brass bowls, tiffins, boxes, dents, cracks, written lists, hidden gifts, and unsent letters receive a maximum 6/10 on story specificity and novelty unless the first 3 seconds show the prop physically causing food action, relationship behavior, or a visible choice. Not banned, just harder to win.
 - **Present-Day Trigger:** Make something happen now that reactivates the past. Weather alone is atmosphere, not a trigger.
 - **Emotional Gap/Desire:** Define what must be repaired, accepted, forgiven, continued, released, or celebrated. This is not always a "sad wound." It can be joyful, nostalgic, or fun (e.g., recreating a nostalgic 90s memory, a full fun day of village life, a playful argument, a child trying to prove they are grown up). The need must be understandable with sound off.
+- **Emotional Desire Proof:** Choose one primary emotion lane: joy, pride, belonging, relief, playful mischief, celebration, tenderness, nostalgia, dignity, trust, reunion, or bittersweet acceptance. Then prove four things in visible action: what the person wants today, what they fear losing or hope to prove, what tiny food action expresses that feeling, and what final embodied action makes viewers feel the payoff. A concept with only a plot object, delivery task, returned token, routine, or service habit fails.
 - **Food Repair Action:** The sourcing, preparation, packing, serving, or eating of the hero dish must directly answer the exact wound. A dish that merely accompanies the emotional plot fails.
 - **Resistance or Choice:** Give the receiver a tender reason not to accept the care immediately, such as pride, shame, fear of leaving, misunderstood sacrifice, an unresolved promise, or a painful association. Do not invent a villain merely to create conflict.
 - **Embodied Acceptance:** Prove the repair through an observable action in the setting where the wound matters: opening, eating, serving, returning, teaching, sharing, or repeating the caregiver's gesture. Looking at or carrying the food alone is insufficient.
@@ -1584,21 +1725,23 @@ Requirements:
 ## STEP 1C - Private Story-DNA Diversity Matrix
 Before writing any option, privately assign a different value to each option for:
 
-1. central relationship
-2. emotional story engine
-3. specific past event and wound
-4. region and village landscape
-5. hero dish family
-6. weather/time atmosphere
-7. village occupation or daily-life context
-8. memory-object category
-9. emotional resistance or difficult choice
-10. embodied acceptance action
-11. ending emotional tone
+1. story mode: memory-object food story / village-life emotional documentary / hybrid
+2. central relationship or village-world group
+3. emotional story engine
+4. specific past event and wound OR living day/event and practical pressure
+5. region and village landscape
+6. hero dish family
+7. weather/time atmosphere
+8. village occupation or daily-life context
+9. memory-object category or documentary recurring motif
+10. emotional resistance or difficult choice
+11. embodied acceptance action
+12. ending emotional tone
 
 No two options may share more than two of these major Story-DNA values. Treat closely synonymous values as the same value: "returns tired from work" and "comes home exhausted from labor" are duplicates, as are "mother comforts child with food" and "mother cooks to cheer up child."
 
 Across a General Discovery batch, include:
+- at least one **Village Life Emotional Documentary** option when the user asks broadly, references village-life examples, or wants "also these" style concepts
 - at least one **role-reversal** story
 - at least one **repaired shame or regret** story
 - at least one **promise, broken ritual, or inheritance-through-action** story
@@ -1606,22 +1749,27 @@ Across a General Discovery batch, include:
 - at least one concept that does not use rain, illness, tiredness, or a simple return-home premise
 - at least three different dish families across the batch; for example grain/bread, lentil/vegetable, fish/egg/meat, sweet, snack, preserved food, or drink
 
-Useful emotional story engines include hidden sacrifice, repaired shame, restored ritual, fulfilled promise, role reversal, last ordinary day, unexpected return, inheritance through action, restrained reconciliation, and learning the truth behind an old family habit. Use the engine only as structure; make its incident and evidence culturally and personally specific.
+Useful emotional story engines include hidden sacrifice, repaired shame, restored ritual, fulfilled promise, role reversal, last ordinary day, unexpected return, inheritance through action, restrained reconciliation, learning the truth behind an old family habit, storm-to-meal survival, harvest-to-table warmth, community labor payoff, market-to-home journey, roof-leak kitchen improvisation, field-work meal relief, festival-prep joy, and cozy rainy day routine. Use the engine only as structure; make its incident, living day/event, evidence, and food payoff culturally and personally specific.
 
 ### Food Discovery Pool Gate
 Before creating raw premises, privately research and build a **30-40 item food opportunity pool** across at least 8 category lanes: crispy/fried/puffing, creamy curry/paneer/kofta, dal/rice comfort meals, bread + curry meals, steamed/reveal foods, chaat/snack plates, festival sweets, harvest/seasonal meals, millet/rural grain meals, and regional thalis/full meals. Each candidate must include region/community, veg/full-meal status, hero crave item, complete meal context if useful, global category translation, texture/ASMR spikes, source/harvest reality, search/suggestion route, and production risks.
 
 Score each food candidate with the Food Selection Performance Gate before pairing it with story. Only foods scoring 8+/10 overall, 8+/10 frame-1 crave, and 8+/10 food-story causality may enter STEP 1D unless the user explicitly requires a weaker dish with an upgrade plan. Every raw premise must cite the candidate's Food Discovery Pool Rank and Food Category Lane.
 
+### Current Festival & Seasonal Opportunity Pool Gate
+Before creating raw premises, privately research and build a **current/near event opportunity pool** for the next 0-60 days from the current date, plus any major event happening today/recently that still affects viewer interest. Include Indian festivals, regional harvest events, seasonal food windows, school/work calendar moments, monsoon/winter/summer village-life occasions, and globally understandable current hooks. Each candidate must include exact date or date range, region/community, verified source links, associated foods/rituals, visual village-life opportunities, emotional desire lane, likely search/suggestion route, global readability, and production risks.
+
+Rank each event candidate from 1-10 on: date proximity, topic interest/search timing, food relevance, visual ritual value, village-life richness, emotional universality, global clarity, comment potential, STW/retention usefulness, and production reliability. A festival/event may enter STEP 1D only if it scores 8+/10 overall and changes the food journey, emotional desire, title/thumbnail promise, or ending payoff. If no event beats ordinary concepts, state that current events were researched and rejected rather than forcing one.
+
 ### No Example Contamination Rule
 Examples in this workflow are illustrative only. Do not choose dishes, props, title shapes, or story objects because they appear in examples or previous outputs. Dishes such as litti chokha, pongal, pakhala, puttu, patishapta, or props such as brass tiffins, cracked bowls, dented boxes, old lists, hidden gifts, and unsent letters are not banned, but they must win through fresh research, Food Discovery Pool ranking, and story-specific scoring against stronger alternatives.
 
 ## STEP 1D - Private Quality Tournament and Curated Shortlist
-Do not write the first 5-6 ideas that occur. Privately generate **25 raw premises** from the researched Food Discovery Pool and researched cultural/story building blocks. Each raw premise must already name a relationship, specific lived-incident checksum, physical evidence, present trigger, hero dish, Food Discovery Pool Rank, Food Category Lane, hero crave item, global category translation, full-meal context if useful, food-repair action, resistance/choice, acceptance action, and transformed object. Reject any raw premise that sounds like a polished title before it proves the incident or selects a performance-worthy food.
+Do not write the first 5-6 ideas that occur. Privately generate **25 raw premises** from the researched Food Discovery Pool, Current Festival & Seasonal Opportunity Pool, and researched cultural/story building blocks. Each raw premise must already name a story mode, relationship or village-world group, named must-watch engine, specific lived-incident checksum or documentary checksum, 0-3s visible problem, 3-8s physical clue, 8-15s pressure/obstacle, 15-30s complication/reversal/choice, ending changed state, physical evidence or living day/event pressure, present trigger or current/near event hook, hero dish, Food Discovery Pool Rank, Food Category Lane, Current Event/Festival Opportunity Rank if used, hero crave item, global category translation, full-meal context if useful, food-repair action or food journey through the day, resistance/choice or practical pressure, acceptance action, and transformed object or warm loop image. Reject any raw premise that sounds like a polished title before it proves the incident/day/event, selects a performance-worthy food, states why the viewer stays, and passes physical silent drama.
 
 Score every raw premise from 1-10 on:
 1. cultural believability supported by the research
-2. emotional specificity and causal clarity
+2. emotional specificity, felt desire, and causal clarity
 3. food repairing the exact emotional gap/desire
 4. silent visual legibility
 5. nostalgia-object strength and transformation
@@ -1635,6 +1783,10 @@ Score every raw premise from 1-10 on:
 13. production reliability: AI can render the food, object, hand actions, and setting without likely confusion
 14. story-first title and opening mystery
 15. food discovery freshness: the selected dish came from the researched 30-40 item pool, beat adjacent food alternatives, and was not chosen from examples/defaults
+16. emotional desire strength: the viewer can feel a specific joy, pride, belonging, relief, playful mischief, celebration, tenderness, nostalgia, dignity, trust, reunion, or bittersweet acceptance through visible food action
+17. village-life documentary retention: if using documentary mode, the living day/event creates practical pressure, active village-world motion, food/source proof by 0:08, first-30s state changes, and a food-linked payoff without becoming scenery-only
+18. current festival/seasonal opportunity: if using a current or near event, the event is source-backed, timely, food-relevant, visually rich, globally understandable, and improves title/thumbnail/retention rather than acting as decoration
+19. physical silent drama: visible problem by 0:03, physical clue by 0:08, pressure/obstacle by 0:15, complication/reversal/choice before 0:30, named must-watch engine, and ending changed state that can be understood with sound off
 
 Run the tournament in this order:
 1. Remove any raw premise with a hard-fail below.
@@ -1643,10 +1795,14 @@ Run the tournament in this order:
 4. From the top 10, choose the final 5-6 using diversity only as a tie-breaker after quality.
 5. The Recommended Lead Concept must be the highest total score unless a lower-ranked concept has a clearly stronger strategic reason; state that reason.
 
-Hard-fail any premise that scores below 8 in story specificity, food performance potential, first-30-second retention engine, silent visual legibility, or food-story causality. Nothing is banned only because it resembles a previous idea; any dish, object, or trope may survive if it honestly beats stronger alternatives and passes every gate.
+Hard-fail any premise that scores below 8 in story specificity, food performance potential, first-30-second retention engine, silent visual legibility, physical silent drama, or food-story causality. Nothing is banned only because it resembles a previous idea; any dish, object, or trope may survive if it honestly beats stronger alternatives and passes every gate.
 
 Reject any premise that:
 - scores below 8 in cultural believability, food-to-gap causality, silent legibility, lived-incident specificity, food performance potential, first-30-second retention engine, or originality
+- scores below 8 in emotional desire strength or cannot answer what the character wants today, fears losing or hopes to prove, and how food makes the feeling visible
+- scores below 8 in physical silent drama, lacks a named must-watch engine, lacks a visible problem by 0:03, lacks a physical clue by 0:08, lacks a complication/reversal/choice before 0:30, or depends on internal noticing/remembering/feeling without physical evidence
+- uses Village Life Emotional Documentary Mode but scores below 8 in documentary retention, lacks food/source proof by 0:08, or could be summarized as scenery/labor/weather without a food-linked emotional payoff
+- uses a festival/current event but scores below 8 in current festival/seasonal opportunity, lacks verified date/source, or does not change food journey, emotional desire, title/thumbnail promise, or final payoff
 - scores below 8 in prop-first avoidance or title-shape strength
 - scores below 8 overall in food performance, below 8 in frame-1 crave, or below 8 in food-story causality unless it is a user-required dish with a clear upgrade plan
 - lacks Food Discovery Pool Rank, Food Category Lane, or Research-Backed Food Freshness proof
@@ -1667,10 +1823,14 @@ After the check, generate exactly 5-6 options in this format and do not output a
 </diversity_check>
 
 <quality_tournament_snapshot>
-Generated a 30-40 item Food Discovery Pool privately across at least 8 food lanes, then generated 25 raw premises from ranked food candidates. Hard-failed weak concepts on story specificity, food performance, first-30s retention, silent clarity, food-story causality, cultural believability, food discovery freshness, and production reliability. Final 5-6 were chosen from the top 10; diversity was used only after quality.
+Generated a 30-40 item Food Discovery Pool privately across at least 8 food lanes, then generated 25 raw premises from ranked food candidates. Hard-failed weak concepts on story specificity, food performance, first-30s retention, silent clarity, physical silent drama, food-story causality, cultural believability, food discovery freshness, and production reliability. Final 5-6 were chosen from the top 10; diversity was used only after quality.
 </quality_tournament_snapshot>
 
 ## Option [Number] - [Relatable Concept Name]
+**Story Mode:** [memory-object food story / village-life emotional documentary / hybrid]
+**Living Day/Event or Memory Trigger:** [for documentary mode: storm/harvest/field labor/market/festival/family routine/etc. + practical pressure; for memory mode: exact present trigger]
+**Current Event/Festival Opportunity Rank:** [Rank from current/near event pool + event date/range + use/reject reason; state "not used - researched and beaten by non-event concept" when applicable]
+**Festival/Seasonal Impact Proof:** [How the event changes food journey, emotional desire, village activity, title/thumbnail promise, comments, or retention; if it is only decoration, reject]
 **Final Title Seed:** [Specific story/nostalgia hook] + [specific Indian regional dish] | Ghibli-style Cozy Village ASMR #shorts #ghiblistyle
 **Curiosity Title A/B Angle:** [Broad-feed curiosity version that withholds one story answer + subscriber-emotional version that names the warmer story promise]
 **Title-Shape Tournament Winner:** [action-led / food-led / relationship-choice-led / object-led with reason it beat the other shapes]
@@ -1691,7 +1851,12 @@ Generated a 30-40 item Food Discovery Pool privately across at least 8 food lane
 **Weather/Mood:** [Sound-first weather as emotional tone]
 **Central Relationship:** [Exactly one primary relationship]
 **Emotional Story Engine:** [One engine that is structurally different from the other options]
+**Named Must-Watch Engine:** [visible dilemma / mistake / reversal / deadline / public or family pressure / practical obstacle / secret action / role switch / unexpected sacrifice / food rescue / choice with cost]
+**Primary Emotion Lane:** [joy / pride / belonging / relief / playful mischief / celebration / tenderness / nostalgia / dignity / trust / reunion / bittersweet acceptance]
+**Felt Desire Proof:** [What the main person wants today + what they fear losing or hope to prove + what tiny food action expresses it + what ending action makes viewers feel it]
+**Physical Silent Drama Proof:** [0-3s visible problem + 3-8s physical clue + 8-15s pressure/obstacle + 15-30s complication/reversal/choice + ending changed state; must be understandable without words]
 **Specific Lived-Incident Checksum:** [In specific year/season/day/event, specific person did specific visible action with/for specific other person using specific object/food/tool, but specific mistake/sacrifice/interruption/choice happened; today specific trigger brings back specific physical evidence, so specific dish action repairs/tests/continues it, and acceptance is proven by specific embodied action.]
+**Village Life Documentary Checksum:** [If documentary/hybrid: On specific day/season/weather/community event, specific people complete specific village labor/routine/journey so specific dish/meal can be made/shared for specific emotional reason, but specific practical pressure threatens it; viewer stays through first-frame food/source/action question, 0:08 food/source proof, midpoint food/labor transformation, and final embodied food-linked action. If memory-object mode, state "not applicable."]
 **Specific Past Event:** [One concrete incident, promise, sacrifice, ritual, embarrassment, departure, or family habit]
 **Physical Evidence:** [The visible object mark, placement, or repeated behavior proving that past]
 **Present-Day Trigger:** [The event happening now that reactivates the past; weather alone is insufficient]
@@ -1707,10 +1872,12 @@ Generated a 30-40 item Food Discovery Pool privately across at least 8 food lane
 **First-30s Retention Ladder:** [0-3s active food/story collision -> 3-8s tactile food proof -> 8-15s emotional cause -> 15-22s first crave transformation or borrowed peak -> 22-30s unresolved choice, second food spike, or payoff tease]
 **Dips Prevention Scan:** [Why the first 30 seconds contain no repeated information, passive looking, scenery-only beat, slow walking/waiting, hidden food, or setup without state change]
 **Silent Story Proof Snapshot:** [0-3s visual clue -> viewer inference -> food connection -> object state change; 3-8s; 8-15s; 15-22s; 22-30s; final embodied acceptance. Must be understandable muted with no captions or narration.]
+**Physical Silent Story Proof Snapshot:** [Named must-watch engine + visible problem by 0:03 + physical clue by 0:08 + complication/reversal/choice before 0:30 + changed object/person/food state at ending]
 **Seasonal ASMR Continuity Snapshot:** [Season/time/region sound identity + foreground food/action ASMR + midground human/village sound + background seasonal bed. If not monsoon, name the non-rain bed that will carry atmosphere.]
 **Planned ASMR Spike Map:** [2-3 likely rewatch spikes with timestamp target, macro visual, foreground ASMR transient, and background ambience]
 **Feed Thumbnail / First-Frame Plan:** [Exact frame-one active food/cooking/eating or human action physically connected to the dish + foreground/midground food proof + active motion + clear village/home/food-story category signal + active season/village cue + premium painterly 2D anime style cue; no landscape/weather/empty-doorway/passive-background-food opening]
 **Optional Editor Intercut Plan:** [6-7 environmental/nature/village-life insert ideas with suggested placement and continuity reason; each must match this exact world and not feel like an odd cutaway]
+**B-Roll Editorial Strategy Hint:** [2-4 best B-roll opportunities with placement, purpose, food/story connection, and whether another character helps; if not useful, state "none - main action stronger"]
 **Macro Food Prep Close-Ups:** [2-4 reference-video-style close-up/extreme-close-up prep shots with visible texture changes, using one pre -> action -> post mini-chain for each important fruit/vegetable instead of magical item swapping]
 **All Green Vegetables Harvest Plan:** [If greens are present, list each green vegetable/herb and its harvest/source beat; otherwise state the accurate stored/market/source beat]
 **Food Selection Strategy:** [single hero dish / hero crave item + complete meal context / full thali / festival meal / snack-to-meal arc]
@@ -1766,6 +1933,7 @@ Run this audit privately after drafting and before output. Regenerate any failin
 5. **Nostalgia Test:** Remove the era labels and nostalgic adjectives. The remaining object, behavior, ritual, and sensory detail must still make the past visually specific.
 6. **Resistance Test:** Confirm the receiver makes a meaningful visible choice. Instant acceptance without hesitation, cost, pride, fear, shame, regret, or competing duty is too easy unless the concept's engine deliberately requires uncomplicated comfort.
 7. **Silent Story Proof Test:** Confirm the concept can be understood muted from visible problem, character desire, food role, object state change, and embodied acceptance. Reject smile-only, glance-only, tear-only, or held-plate-only endings.
+7A. **Physical Silent Drama Test:** Confirm the option has a named must-watch engine and can fill the Physical Silent Story Proof Snapshot: visible problem by 0:03, physical clue by 0:08, pressure/obstacle by 0:15, complication/reversal/choice before 0:30, and ending changed state. Reject any option whose drama is only "he notices," "she feels seen," "they remember," "old memory returns," "festival feeling," or "food shows care" without a physically visible dilemma, mistake, reversal, deadline, pressure, obstacle, secret action, role switch, unexpected sacrifice, food rescue, or choice with cost.
 8. **Prop-First Failure Test:** Reject any concept whose appeal depends mainly on an old object, dent, crack, brass vessel, tiffin, box, list, hidden gift, or unsent letter unless that prop physically causes the frame-1 action, food causality, and final embodied acceptance.
 **Macro Food Prep Close-Ups:** [2-4 reference-video-style close-up/extreme-close-up prep shots with visible texture changes, using one pre -> action -> post mini-chain for each important fruit/vegetable instead of magical item swapping]
 **All Green Vegetables Harvest Plan:** [If greens are present, list each green vegetable/herb and its harvest/source beat; otherwise state the accurate stored/market/source beat]
@@ -1828,6 +1996,9 @@ Run this audit privately after drafting and before output. Regenerate any failin
 15. **Source Quality Test:** Reject anonymous SEO farms, scraped/AI-generated summaries, unsourced reposts, and copied competitor stories as authority.
 16. **Quality Tournament Test:** Confirm 25 raw premises were privately generated, hard-failed weak entries, ranked by total score, narrowed to the top 10, and only then selected into the final 5-6 with diversity as a tie-breaker after quality. If the first ideas were output without tournament curation, restart STEP 1D.
 17. **Food Discovery Pool Test:** Confirm a 30-40 item food pool was privately researched before the 25 raw premises, at least 8 category lanes were represented, every final option includes Food Discovery Pool Rank, Food Category Lane, and Research-Backed Food Freshness, and no selected food was chosen from examples/defaults without winning fresh scoring.
+18. **Village Life Documentary Inclusion Test:** For broad/reference-style requests, confirm at least one option uses Village Life Emotional Documentary Mode or a hybrid mode. Reject that option if it lacks a living day/event, practical pressure, food/source proof by 0:08, first-30s state changes, and a food-linked embodied payoff. Do not force all options into object/memory puzzle shapes.
+19. **Current Festival & Seasonal Opportunity Test:** Confirm the current/near event opportunity pool was researched for the next 0-60 days, ranked, and either used only when it beat non-event alternatives or explicitly rejected with a reason. Reject any festival/event concept without exact date/range, source-backed ritual/food facts, event impact on food/story/thumbnail/title/retention, and a clear reason it belongs now.
+20. **B-Roll Strategy Test:** Confirm each option includes a B-Roll Editorial Strategy Hint with 2-4 useful opportunities or `none - main action stronger`. Reject any B-roll idea that is only decorative scenery, unrelated character montage, or spouse/family filler without food/story connection, retention reset, wait-time masking, silent story clarity, emotional proof, or ASMR value.
 
 # WORKFLOW P: The Extended Village Routine & Farm Labor (2.5-3 Minutes)
 *Invoke with: "Workflow P", "Extended Village Routine", or "Day in the Life Epic".*
