@@ -202,27 +202,27 @@
     *   **Visual Prompt:** (masterpiece, highly detailed), wide shot, looking out the open window of the classroom at the sunny blue sky, palm trees swaying slightly, 2D Ghibli anime style.
     *   **Audio/ASMR:** Soft wind blowing.
 
-### BLOCK 8 (1:10 - 1:20): The Procurement Hook (Malpua)
-**Detailed Block Narration:** @Teacher stops at a sweet vendor. The Care-Beat setup.
+### BLOCK 8 (1:10 - 1:20): The Procurement Hook (Silver Payal)
+**Detailed Block Narration:** @Teacher stops at a village silversmith. The non-food Care-Beat setup.
 
 *   **Shot 50 (1.5s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), wide exterior shot, school day ending, @Teacher riding his bicycle away from the school, 2D Ghibli anime style.
     *   **Audio/ASMR:** Bicycle bell ringing loudly.
 *   **Shot 51 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher stops his bicycle in front of a rustic roadside sweet vendor. The vendor is frying sweets in a massive iron wok, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Bicycle brakes squeaking + loud sizzling of oil.
+    *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher stops his bicycle in front of a rustic village silversmith's stall, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Bicycle brakes squeaking.
 *   **Shot 52 (1.2s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), macro close-up, hyper-realistic golden, lacy Malpua (sweet pancakes) floating in boiling sugar syrup in a deep brass pan, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Thick, bubbling sound of hot syrup.
+    *   **Visual Prompt:** (masterpiece, highly detailed), macro close-up, a pair of intricately carved, heavy silver *Payal* (traditional Punjabi anklets) resting on a piece of dark velvet cloth, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Delicate, high-pitched jingling of silver bells.
 *   **Shot 53 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, the vendor using tongs to place three dripping, hyper-realistic hot Malpuas onto a piece of newspaper, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Wet slop of syrup hitting paper.
+    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, the silversmith gently places the silver anklets into a small, rustic wooden box, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Soft thud of heavy silver hitting wood.
 *   **Shot 54 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, the vendor folds the newspaper into a tight packet and hands it to @Teacher, who is smiling, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Crisp rustling and folding of dry newspaper.
+    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher hands over some crumpled rupee notes and takes the small wooden box, smiling warmly, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Rustle of paper money.
 *   **Shot 55 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Teacher carefully placing the warm paper packet of Malpua into his brown canvas bag to protect it, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Canvas bag unzipping and rustling.
+    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Teacher carefully placing the small wooden box deep into the pocket of his Kurta to protect it, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Fabric rustling against wood.
 *   **Shot 56 (1.3s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), wide shot, @Teacher riding away on his bike. Above him, dark grey storm clouds begin to rapidly gather, blocking the sun, 2D Ghibli anime style.
     *   **Audio/ASMR:** Low, ominous rumble of thunder.
@@ -302,33 +302,33 @@
     *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, heavy raindrops hammering relentlessly against the brass bell of the bicycle, 2D Ghibli anime style.
     *   **Audio/ASMR:** Rapid metallic *ping-ping-ping* of rain hitting metal.
 
-### BLOCK 12 (1:50 - 2:00): Craving Bubble #1
-**Detailed Block Narration:** The Craving Hook forces the audience to remember the food while he struggles.
+### BLOCK 12 (1:50 - 2:00): The Anticipation Hook (Creative Manifestation)
+**Detailed Block Narration:** Escaping the thought bubble trope. Using auditory and visual metaphor to build the craving while he struggles.
 
 *   **Shot 78 (1.5s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher takes shelter under a large banyan tree, shaking the water off his arms, shivering in the cool blue lighting, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Wet fabric slapping against skin + heavy rain.
+    *   **Audio/ASMR:** Wet fabric slapping against skin + deafening, heavy rain.
 *   **Shot 79 (1.5s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), POV shot, looking out from under the tree at the heavy, relentless sheets of blue rain hitting the muddy road, 2D Ghibli anime style.
     *   **Audio/ASMR:** Loud splashing and drumming of rain hitting mud.
 *   **Shot 80 (1.2s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher rubbing his stomach gently, shivering from the damp chill, looking hungry, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Fabric rubbing + shivering breath.
+    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Teacher closes his eyes tightly, shivering from the cold, 2D Ghibli anime style.
+    *   **Audio/ASMR:** (Audio Transition): The loud, chaotic splashing sound of the rain seamlessly morphs into the aggressive, loud, crackling *SIZZLE* of dough deep-frying in hot oil.
 *   **Shot 81 (1.2s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Teacher touches his canvas bag, ensuring the Malpua packet is still dry inside, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Soft rustle of dry canvas.
+    *   **Visual Prompt:** (masterpiece, highly detailed), wide shot, looking up at the sky. The swirling, dark grey storm clouds briefly form the unmistakable, perfectly round shape of a massive puffed Bhatura, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Sizzling oil sound continues echoing in his mind.
 *   **Shot 82 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher looks up with a smile, a classic white 2D anime thought bubble *pops* into existence above his head, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Cartoonish *POP* sound effect.
+    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher opens his eyes, a determined, eager smile breaking through his shivering, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Sizzling sound snaps back to the reality of roaring rain.
 *   **Shot 83 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), macro inside the thought bubble, a highly detailed hyper-realistic steaming plate of deep, dark Punjabi Chole curry with a massive puffed golden Bhatura, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Sizzling oil sound echoing in his imagination.
+    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Teacher's hand reaches into his wet Kurta pocket and firmly grips the small, dry wooden box holding the silver *Payal*, drawing warmth from it, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Soft clink of silver bells muffled inside wood.
 *   **Shot 84 (1.6s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher decisively pushing his bike back out into the rain, determined to get home, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Wet splashing footsteps running.
+    *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher decisively pushing his bike back out into the freezing rain, determined to get home, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Wet splashing footsteps running into the storm.
 
 ### BLOCK 13 (2:00 - 2:10): Homecoming & The Care-Beat
-**Detailed Block Narration:** Arriving home and delivering the researched Procurement Care-Beat (the Malpua).
+**Detailed Block Narration:** Arriving home and delivering the researched non-food Care-Beat (the silver Payal).
 
 *   **Shot 85 (1.5s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), wide exterior shot, @Teacher approaches the glowing @Rainlit-Home, warm yellow light spilling from the windows into the blue rain, 2D Ghibli anime style.
@@ -343,13 +343,13 @@
     *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Caregiver smiling warmly, stepping out of the glowing kitchen, holding out a dry, thick white cotton towel, 2D Ghibli anime style.
     *   **Audio/ASMR:** Soft rustle of the towel.
 *   **Shot 89 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher holds his hand up to stop the towel. He reaches into his wet canvas bag and pulls out the perfectly dry paper packet of Malpua, handing it to her, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Crisp rustle of dry paper against wet canvas.
+    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Teacher holds his hand up to stop the towel. He reaches into his wet pocket and pulls out the perfectly dry, small wooden box, handing it to her, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Wet fingers gripping dry wood.
 *   **Shot 90 (1.2s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Caregiver's hands gently taking the paper packet, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Soft paper crinkling.
+    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Caregiver opens the wooden box. The intricate silver *Payal* (anklets) gleam in the warm firelight, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Beautiful, clear, high-pitched jingling of silver bells.
 *   **Shot 91 (1.6s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Caregiver looks at the sweets and then up at him, a deeply touched, radiant smile spreading across her face, 2D Ghibli anime style.
+    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, @Caregiver looks at the silver anklets and then up at him, her eyes welling with tears, a deeply touched, radiant smile spreading across her face, 2D Ghibli anime style.
     *   **Audio/ASMR:** Soft, happy sigh.
 
 ### BLOCK 14 (2:10 - 2:20): Active Waiting (Care Beat)
@@ -471,8 +471,8 @@
     *   **Visual Prompt:** (masterpiece, highly detailed), medium shot, @Teacher nods his head slowly, deeply satisfied. @Caregiver sits across from him, opening the paper packet of Malpua, smiling brightly, 2D Ghibli anime style.
     *   **Audio/ASMR:** A deep, resonant, completely satisfied "Mmmmm."
 *   **Shot 125 (1.5s):** 
-    *   **Visual Prompt:** (masterpiece, highly detailed), close-up, the rain-streaked wooden window from the inside, raindrops trickling down the glass, cool blue light outside, 2D Ghibli anime style.
-    *   **Audio/ASMR:** Rhythmic, soothing drumming of rain on glass.
+    *   **Visual Prompt:** (masterpiece, highly detailed), extreme close-up, @Caregiver's ankle, now wearing the beautiful silver *Payal*. She taps her foot happily while eating, 2D Ghibli anime style.
+    *   **Audio/ASMR:** Gentle, happy jingling of silver bells.
 *   **Shot 126 (1.3s):** 
     *   **Visual Prompt:** (masterpiece, highly detailed), wide exterior shot, the @Rainlit-Home glowing warmly in the dark, heavy blue rainstorm, fade to black.
     *   **Audio/ASMR:** Heavy, roaring monsoon rain fading slowly out.
@@ -486,19 +486,19 @@
 - **Saturation:** Punched up reds/greens.
 
 ## Thumbnail Image Prompt
-`9:16 vertical framing, masterpiece, highly detailed. 2D Ghibli anime @Teacher, wearing a traditional white cotton Kurta Pajama, soaked from the rain, stands at the threshold of a rustic wooden door, smiling warmly as he hands a dry brown paper packet of Malpua sweets to 2D Ghibli anime @Caregiver. Floating above his head is a 2D anime thought bubble containing a massive, highly detailed hyper-realistic anime golden puffed Bhatura and a bowl of dark, spicy Punjabi Chole curry. The background is a premium hand-painted 2D Ghibli anime style interior with warm glowing firelight contrasting with the cool, pale blue rainy village exterior.`
+`9:16 vertical framing, masterpiece, highly detailed. 2D Ghibli anime @Teacher, wearing a traditional white cotton Kurta Pajama, soaked from the rain, stands at the threshold of a rustic wooden door, smiling warmly as he hands a small wooden box revealing gleaming silver *Payal* (anklets) to 2D Ghibli anime @Caregiver. The background is a premium hand-painted 2D Ghibli anime style interior with warm glowing firelight contrasting with the cool, pale blue rainy village exterior.`
 
 ## Complete YouTube Metadata Pack
 **Recommended Title:** Authentic Punjabi Chole Bhature on a Rainy Day 🌧️ #ghiblistyle
 **Title A/B Options:** 
-- The Teacher's Return: Chole Bhature & Malpua ☔
+- The Teacher's Gift: Chole Bhature & Silver Payal ☔
 - Sunday Special Chole Bhature in the Rain ⛈️
 **Description:** 
-Making incredibly authentic Punjabi Chole Bhature from scratch on a beautiful rainy day. 🌧️ Starting with soaking the chickpeas overnight and boiling them with a secret tea & amla potli for that deep, rich color. After a heavy rainstorm, the teacher brings home hot Malpua, and we fry massive, golden bhature until perfectly puffed. Nothing beats the comfort of coming home from the rain to this Sunday special. 
+Making incredibly authentic Punjabi Chole Bhature from scratch on a beautiful rainy day. 🌧️ Starting with soaking the chickpeas overnight and boiling them with a secret tea & amla potli for that deep, rich color. After a heavy rainstorm, the teacher brings home a beautiful gift of silver *Payal* (anklets), and we fry massive, golden bhature until perfectly puffed. Nothing beats the comfort of coming home from the rain to this Sunday special. 
 #ghiblistyle #asmr #shorts #cooking #rainyday #villagecooking #pureveg #cholebhature #punjabifood
 **Category:** Entertainment / Food
-**Backend Tags:** chole bhature, punjabi food, authentic chole recipe, rainy day cooking, anime cooking, ghibli style food, asmr cooking, indian street food, pure veg, village cooking, malpua
-**Pinned Comment:** What is your favorite memory of eating Chole Bhature on a rainy Sunday? Have you ever tried it with Malpua? Let me know below! 👇
+**Backend Tags:** chole bhature, punjabi food, authentic chole recipe, rainy day cooking, anime cooking, ghibli style food, asmr cooking, indian street food, pure veg, village cooking, silver payal
+**Pinned Comment:** What is your favorite memory of eating Chole Bhature on a rainy Sunday? Let me know below! 👇
 
 ## Quality Checklist
 - [x] **Food is strictly 100% Pure Vegetarian.** 

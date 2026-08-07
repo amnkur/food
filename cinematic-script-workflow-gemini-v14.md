@@ -96,13 +96,13 @@ Every script must contain these 4 dynamic Lego Blocks:
    * **The State:** The actual passage of time (e.g., sleeping peacefully, stars moving across the night sky).
    * **Waking Up:** The physical resolution (e.g., stretching, yawning, morning light hitting the face).
 3. **The Pattern Interrupt (The Storm):** A sudden, intense rainstorm that traps the away-person or interrupts a chore (e.g., saving drying laundry from the rain).
-4. **The Craving Thought-Bubble:** The away-person envisions the completed dish, creating a massive retention spike before they dash home.
+4. **The Anticipation Hook (Creative Manifestation):** The away-person envisions the completed dish to create a massive retention spike before they dash home. You may use a thought bubble, but it must be presented in a unique, highly creative, or sensory way so our channel stands out. For example: the sound of the rain morphing into the sound of frying oil as the thought bubble appears, the bubble reflecting in a rain puddle, seeing the shape of the food in the storm clouds, or touching the nostalgic care-gift to trigger the visual memory of the meal.
 
 ## 5. The In-Between Hook Engine (Micro-Retention)
 
 To keep retention high between major cooking blocks, you MUST use cross-cutting to insert these specific micro-hooks:
 
-1. **The Procurement Care-Beat (Live Researched):** The away-person must stop on their journey to buy a small, hyper-specific cultural item. **You MUST use `search_web`** to find a regionally and seasonally accurate item related to the dish's origin (e.g., buying a specific local fruit like *Jamun*, or a regional sweet). When they arrive home drenched, they hand this researched item to the caregiver as a wordless act of love.
+1. **The Procurement Care-Beat (Live Researched Nostalgia):** The away-person must stop on their journey to buy a small, hyper-specific cultural gift. **You MUST use `search_web`** to find a deeply nostalgic, regionally accurate item. It does NOT have to be food. It can be an emotional, non-food item (e.g., buying *payal* / silver anklets, a specific color of glass bangles, a fresh *gajra*, or a nostalgic regional toy) that carries deep cultural weight. When they arrive home drenched, they hand this researched item to the caregiver as a wordless act of love.
 2. **The Nostalgic Micro-Chore (Live Researched):** When cross-cutting away from the kitchen, show the character performing a highly tactile, non-cooking rural chore. **You MUST use `search_web`** to find an authentic daily chore specific to that region's village life (e.g., harvesting a specific local crop, traditional grooming, drawing water). Do not use generic "working" shots.
 3. **The Parallel Contrast:** Deliberately time the cross-cuts to contrast the harsh, wet, cold reality of the storm outside with the warm, cozy, glowing firelight of the kitchen inside. This spikes the audience's desire for the character to reach the safety of home.
 
