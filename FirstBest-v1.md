@@ -184,10 +184,17 @@ Rendering: Premium 2D Ghibli anime style for characters/backgrounds. Hyper-reali
 ## Brightness & Grade Contract
 ## Thumbnail Image Prompt
 ## Complete YouTube Metadata Pack
-## Quality Checklist
-```
+(Follow the Global SEO Protocol below)
 
-## 12. Quality Checklist (DOs and DON'Ts)
+## 12. Global SEO & Search Ranking Protocol
+To ensure the video dominates both the Shorts Feed AND Global YouTube Search, every script must conclude with a highly engineered Metadata Pack:
+
+1. **Live Keyword Research:** You MUST use `search_web` to find the top high-volume YouTube search queries for the chosen dish, including both authentic Indian terms (e.g., *Dhaba style Chole*) and Global/Western search terms (e.g., *Indian Chickpea Curry*, *Spicy Vegan Recipe*).
+2. **The Hybrid Title:** Combine a curiosity hook with a high-volume global search keyword. (e.g., `The Teacher's Gift in the Rain 🌧️ - Authentic Punjabi Chole Bhature (Indian Chickpea Curry) | ASMR Cooking`)
+3. **The "Invisible" Search Block:** At the very bottom of the description, include a "Queries Solved" block packed with the researched keywords to ensure YouTube's algorithm indexes the video for search.
+4. **Global Search Bridges:** Ensure tags and description naturally weave in broad Western entry points (e.g., `#vegan`, `#asmrcooking`, `#indianstreetfood`, `#rainyday`) alongside the authentic regional terms.
+
+## 13. Quality Checklist (DOs and DON'Ts)
 
 **DO:**
 - [ ] **Food is strictly 100% Pure Vegetarian.**
